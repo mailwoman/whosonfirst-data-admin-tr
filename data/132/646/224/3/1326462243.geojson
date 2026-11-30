@@ -26,6 +26,12 @@
     "lbl:bbox":"43.10078,39.92104,43.14078,39.96104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327735507534: \"38259e7f-33f7-4f17-9deb-56de9b81f6aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302897
+        "gn:id":302897,
+        "ovtr:id":"38259e7f-33f7-4f17-9deb-56de9b81f6aa"
     },
     "wof:country":"TR",
     "wof:geomhash":"07005c78baf06828a8fa2d0924232257",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326462243,
-    "wof:lastmodified":1566581965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukari Pamuktas",
     "wof:parent_id":890463323,
     "wof:placetype":"locality",

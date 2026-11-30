@@ -26,6 +26,12 @@
     "lbl:bbox":"31.79001,39.14096,31.83001,39.18096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190101717540: \"61c6018b-1298-45b6-9150-d15b200f2328\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8238261
+        "gn:id":8238261,
+        "ovtr:id":"61c6018b-1298-45b6-9150-d15b200f2328"
     },
     "wof:country":"TR",
     "wof:geomhash":"0cacd7d8d32abcb4bcecdd2be75d7d9a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259827143,
-    "wof:lastmodified":1566587380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elagoz Yaylasi",
     "wof:parent_id":1108709539,
     "wof:placetype":"locality",

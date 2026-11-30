@@ -26,6 +26,12 @@
     "lbl:bbox":"32.76385,36.96219,32.80385,37.00219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367130952980: \"d9bf833f-f795-442a-98ff-f625aee24f8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7867551
+        "gn:id":7867551,
+        "ovtr:id":"d9bf833f-f795-442a-98ff-f625aee24f8a"
     },
     "wof:country":"TR",
     "wof:geomhash":"7a245966e60652c0bd796b35bc22b720",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259399291,
-    "wof:lastmodified":1566587235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeni Konak",
     "wof:parent_id":1108709555,
     "wof:placetype":"locality",

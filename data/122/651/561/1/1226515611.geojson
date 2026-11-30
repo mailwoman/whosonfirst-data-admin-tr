@@ -26,6 +26,12 @@
     "lbl:bbox":"32.03358,40.67418,32.07358,40.71418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015181944110: \"e0418d41-4809-498e-b3d9-3f551a4008e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737243
+        "gn:id":737243,
+        "ovtr:id":"e0418d41-4809-498e-b3d9-3f551a4008e1"
     },
     "wof:country":"TR",
     "wof:geomhash":"f592da605467fed10203787b080fff3c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226515611,
-    "wof:lastmodified":1566587697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarisayik",
     "wof:parent_id":890461653,
     "wof:placetype":"locality",

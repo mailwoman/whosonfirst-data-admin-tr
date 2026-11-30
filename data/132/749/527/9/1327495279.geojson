@@ -26,6 +26,12 @@
     "lbl:bbox":"35.11822,40.47119,35.15822,40.51119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809441761201: \"2ce949d5-0e72-4a8a-b3d3-875464814e90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751712
+        "gn:id":751712,
+        "ovtr:id":"2ce949d5-0e72-4a8a-b3d3-875464814e90"
     },
     "wof:country":"TR",
     "wof:geomhash":"ee9b33b529210da1319ce00bd39ae2c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327495279,
-    "wof:lastmodified":1566581791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikorucek",
     "wof:parent_id":1108709717,
     "wof:placetype":"locality",

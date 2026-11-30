@@ -26,6 +26,12 @@
     "lbl:bbox":"35.61517,38.42408,35.65517,38.46408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727785306179: \"5a82eb07-8cbb-444f-b44b-e8393ccc6283\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310995
+        "gn:id":310995,
+        "ovtr:id":"5a82eb07-8cbb-444f-b44b-e8393ccc6283"
     },
     "wof:country":"TR",
     "wof:geomhash":"d763c3d3bbbf488af47b82cc74e3158d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259931459,
-    "wof:lastmodified":1566587450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabakli",
     "wof:parent_id":890462519,
     "wof:placetype":"locality",

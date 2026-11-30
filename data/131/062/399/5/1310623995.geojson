@@ -26,6 +26,12 @@
     "lbl:bbox":"37.38878,40.18335,37.42878,40.22335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269301946492: \"215b6698-1888-4be1-9939-90a65bfddf61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691143
+        "gn:id":7691143,
+        "ovtr:id":"215b6698-1888-4be1-9939-90a65bfddf61"
     },
     "wof:country":"TR",
     "wof:geomhash":"334415fb011558f8fefb280518bcaa23",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310623995,
-    "wof:lastmodified":1566585514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarioren",
     "wof:parent_id":890463229,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.28051,40.9575,31.32051,40.9975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682926215833: \"2c0cc7b2-4059-4fee-bbc9-de81fbdd6024\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749860
+        "gn:id":749860,
+        "ovtr:id":"2c0cc7b2-4059-4fee-bbc9-de81fbdd6024"
     },
     "wof:country":"TR",
     "wof:geomhash":"d843cd0043b63d7f2e96eaa3652a62af",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327055593,
-    "wof:lastmodified":1566581851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camli",
     "wof:parent_id":1108709961,
     "wof:placetype":"locality",

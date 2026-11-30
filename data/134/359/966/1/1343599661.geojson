@@ -26,6 +26,12 @@
     "lbl:bbox":"34.11449,39.39481,34.15449,39.43481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467138496307: \"770847a9-f00c-4f3a-bc3d-358462a14464\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321341
+        "gn:id":321341,
+        "ovtr:id":"770847a9-f00c-4f3a-bc3d-358462a14464"
     },
     "wof:country":"TR",
     "wof:geomhash":"813fd5e57c9a4f1dfec1f3a3b0a9ddc8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343599661,
-    "wof:lastmodified":1566582534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamurlu Besler",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

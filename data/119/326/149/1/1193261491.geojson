@@ -26,6 +26,12 @@
     "lbl:bbox":"32.4692,40.81376,32.5092,40.85376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095039020883: \"878b08f2-90a1-43bf-845d-db163855f624\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195973
+        "gn:id":8195973,
+        "ovtr:id":"878b08f2-90a1-43bf-845d-db163855f624"
     },
     "wof:country":"TR",
     "wof:geomhash":"49bcbd03338acb5110b3216c7913d229",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193261491,
-    "wof:lastmodified":1566585061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarioglu",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.81099,37.35539,28.85099,37.39539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549660340053: \"cb5b26c7-abd0-4168-986c-243a19518b50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10181772
+        "gn:id":10181772,
+        "ovtr:id":"cb5b26c7-abd0-4168-986c-243a19518b50"
     },
     "wof:country":"TR",
     "wof:geomhash":"41263ef8573dfb238ed257f061b11d1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276189421,
-    "wof:lastmodified":1566583815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habibler",
     "wof:parent_id":1108709615,
     "wof:placetype":"locality",

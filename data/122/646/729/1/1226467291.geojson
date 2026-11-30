@@ -26,6 +26,12 @@
     "lbl:bbox":"29.28472,38.3,29.32472,38.34",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592500233192: \"b441d40b-7214-4dbc-a90c-f1339bf89d04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320194
+        "gn:id":320194,
+        "ovtr:id":"b441d40b-7214-4dbc-a90c-f1339bf89d04"
     },
     "wof:country":"TR",
     "wof:geomhash":"7bd913ebfc81243e8e3289362474c1ec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467291,
-    "wof:lastmodified":1566587989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkayali",
     "wof:parent_id":1108709949,
     "wof:placetype":"locality",

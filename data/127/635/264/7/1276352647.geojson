@@ -26,6 +26,12 @@
     "lbl:bbox":"35.51702,36.67046,35.55702,36.71046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632061812131: \"fdee6b4c-0530-4e47-b6c9-90bdeb1b7894\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310798
+        "gn:id":310798,
+        "ovtr:id":"fdee6b4c-0530-4e47-b6c9-90bdeb1b7894"
     },
     "wof:country":"TR",
     "wof:geomhash":"b1d5b4498f7e0bbe97e6e5dbdb1a1dd9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276352647,
-    "wof:lastmodified":1566583904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaldirim",
     "wof:parent_id":1108710001,
     "wof:placetype":"locality",

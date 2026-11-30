@@ -26,6 +26,12 @@
     "lbl:bbox":"34.59881,41.82276,34.63881,41.86276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671052171831: \"3fcf830d-e214-40ee-92b1-ce81ed8d4349\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742553
+        "gn:id":742553,
+        "ovtr:id":"3fcf830d-e214-40ee-92b1-ce81ed8d4349"
     },
     "wof:country":"TR",
     "wof:geomhash":"66810e9f6a091ce56d4b93a4e13d8b4a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293309239,
-    "wof:lastmodified":1566583056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koseyakasi",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

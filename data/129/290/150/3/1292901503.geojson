@@ -26,6 +26,12 @@
     "lbl:bbox":"35.05778,40.93275,35.09778,40.97275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368912389035: \"ffcc7ba9-e7aa-4b89-b44d-ee344601827d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697649
+        "gn:id":7697649,
+        "ovtr:id":"ffcc7ba9-e7aa-4b89-b44d-ee344601827d"
     },
     "wof:country":"TR",
     "wof:geomhash":"ea755f55562d959b7e9ba40ceb0821c3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292901503,
-    "wof:lastmodified":1566583549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guvenozu",
     "wof:parent_id":1108709531,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.20205,40.15468,31.24205,40.19468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260508364364: \"6ed0c9f7-73d6-4604-b100-9e6eec9efc06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8199741
+        "gn:id":8199741,
+        "ovtr:id":"6ed0c9f7-73d6-4604-b100-9e6eec9efc06"
     },
     "wof:country":"TR",
     "wof:geomhash":"8756c0d5ef4a1152c69558fe42065e88",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292929547,
-    "wof:lastmodified":1566583149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikavacik",
     "wof:parent_id":890464031,
     "wof:placetype":"locality",

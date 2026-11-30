@@ -26,6 +26,12 @@
     "lbl:bbox":"31.96437,41.24608,32.00437,41.28608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864094112277: \"e22c09f8-9a87-463d-8690-a9ba4d2e6a4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041645
+        "gn:id":8041645,
+        "ovtr:id":"e22c09f8-9a87-463d-8690-a9ba4d2e6a4a"
     },
     "wof:country":"TR",
     "wof:geomhash":"7c7602a1f38ba5740b0e782081e603d6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242794469,
-    "wof:lastmodified":1566587023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakircilar",
     "wof:parent_id":890464313,
     "wof:placetype":"locality",

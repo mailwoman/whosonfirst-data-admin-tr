@@ -26,6 +26,12 @@
     "lbl:bbox":"36.98087,38.13392,37.02087,38.17392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500557374707: \"5b867f97-8698-4cb7-b49d-3b3d8b7ba7a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7590483
+        "gn:id":7590483,
+        "ovtr:id":"5b867f97-8698-4cb7-b49d-3b3d8b7ba7a3"
     },
     "wof:country":"TR",
     "wof:geomhash":"45d77ccbd56dc0461fa72cac01ac2793",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242802445,
-    "wof:lastmodified":1566586696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazidere",
     "wof:parent_id":1108709245,
     "wof:placetype":"locality",

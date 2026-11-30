@@ -26,6 +26,12 @@
     "lbl:bbox":"34.36695,40.5055,34.40695,40.5455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467537962935: \"a3b44f16-43b8-4bb6-927e-98e1e38763ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7745894
+        "gn:id":7745894,
+        "ovtr:id":"a3b44f16-43b8-4bb6-927e-98e1e38763ea"
     },
     "wof:country":"TR",
     "wof:geomhash":"31b35a058712b032a2542422aa1d49ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259347753,
-    "wof:lastmodified":1566587490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambarci",
     "wof:parent_id":1108709947,
     "wof:placetype":"locality",

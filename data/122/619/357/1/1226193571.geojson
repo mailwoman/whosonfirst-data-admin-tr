@@ -26,6 +26,12 @@
     "lbl:bbox":"36.34325,38.73924,36.38325,38.77924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973710214743: \"1b16150a-52c6-4cd5-9297-d31935206745\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11007226
+        "gn:id":11007226,
+        "ovtr:id":"1b16150a-52c6-4cd5-9297-d31935206745"
     },
     "wof:country":"TR",
     "wof:geomhash":"ced52a325a5521f9a9c8c0b9020b7e17",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226193571,
-    "wof:lastmodified":1566587608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukpotuklu",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

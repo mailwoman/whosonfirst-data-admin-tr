@@ -26,6 +26,12 @@
     "lbl:bbox":"39.23315,41.01298,39.27315,41.05298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693818493492: \"96708ff5-7d4d-4f48-a61d-4ef3c37a95f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8305152
+        "gn:id":8305152,
+        "ovtr:id":"96708ff5-7d4d-4f48-a61d-4ef3c37a95f2"
     },
     "wof:country":"TR",
     "wof:geomhash":"f483d8f48a52818ed73197aad5b9896f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276467007,
-    "wof:lastmodified":1566584126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camlik",
     "wof:parent_id":890460231,
     "wof:placetype":"locality",

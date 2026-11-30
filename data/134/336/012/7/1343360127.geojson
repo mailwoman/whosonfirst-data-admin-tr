@@ -26,6 +26,12 @@
     "lbl:bbox":"30.45826,38.48623,30.49826,38.52623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949005424614: \"daf44593-a7ee-478e-a6d4-d591f7c2d59d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322829
+        "gn:id":322829,
+        "ovtr:id":"daf44593-a7ee-478e-a6d4-d591f7c2d59d"
     },
     "wof:country":"TR",
     "wof:geomhash":"ac0fb51e5b613389ed7d954b8dafca95",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343360127,
-    "wof:lastmodified":1636499817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydin",
     "wof:parent_id":890463725,
     "wof:placetype":"locality",

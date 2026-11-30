@@ -26,6 +26,12 @@
     "lbl:bbox":"36.63082,40.59514,36.67082,40.63514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387341759145: \"4b5108b2-b02e-4ab4-883c-42cfe4541134\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746129
+        "gn:id":746129,
+        "ovtr:id":"4b5108b2-b02e-4ab4-883c-42cfe4541134"
     },
     "wof:country":"TR",
     "wof:geomhash":"cbda2918c6c52d8264792204ffa6a59c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276790325,
-    "wof:lastmodified":1566584165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacibuku",
     "wof:parent_id":1108709485,
     "wof:placetype":"locality",

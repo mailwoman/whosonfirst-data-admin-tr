@@ -26,6 +26,12 @@
     "lbl:bbox":"42.75365,40.85014,42.79365,40.89014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767822987098: \"bbc8a48f-4f8b-4376-a6ab-e8157376f53e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746470
+        "gn:id":746470,
+        "ovtr:id":"bbc8a48f-4f8b-4376-a6ab-e8157376f53e"
     },
     "wof:country":"TR",
     "wof:geomhash":"93431ae0eb0c55f5e83cccd02fd3b603",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1226168219,
-    "wof:lastmodified":1566587668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulistan",
     "wof:parent_id":1108709521,
     "wof:placetype":"locality",

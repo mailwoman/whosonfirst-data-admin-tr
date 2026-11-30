@@ -26,6 +26,12 @@
     "lbl:bbox":"37.15656,40.84504,37.19656,40.88504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800433771196: \"288cf30b-c74f-4b68-a435-a7c1d3f9bd5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748061
+        "gn:id":748061,
+        "ovtr:id":"288cf30b-c74f-4b68-a435-a7c1d3f9bd5b"
     },
     "wof:country":"TR",
     "wof:geomhash":"968ebdf9e50f2415ba43d92d2b447524",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242794459,
-    "wof:lastmodified":1566587031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Divaniturk",
     "wof:parent_id":890462041,
     "wof:placetype":"locality",

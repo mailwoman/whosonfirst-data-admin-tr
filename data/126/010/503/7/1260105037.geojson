@@ -26,6 +26,12 @@
     "lbl:bbox":"32.64788,37.13001,32.68788,37.17001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099352707581: \"37959400-ba59-4a35-a63d-65cf5f037f8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308702
+        "gn:id":308702,
+        "ovtr:id":"37959400-ba59-4a35-a63d-65cf5f037f8c"
     },
     "wof:country":"TR",
     "wof:geomhash":"528cd83ad66068d8a366afa1a59f4156",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260105037,
-    "wof:lastmodified":1566585206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayaagzi",
     "wof:parent_id":1108709537,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.84183,37.07118,38.88183,37.11118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112868494869: \"3ef2cc46-974c-47b3-a0ed-cb079ac23393\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312689
+        "gn:id":312689,
+        "ovtr:id":"3ef2cc46-974c-47b3-a0ed-cb079ac23393"
     },
     "wof:country":"TR",
     "wof:geomhash":"8341ad50e8b98a8fcc39388c427e7843",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343278451,
-    "wof:lastmodified":1566582772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hancagiz",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

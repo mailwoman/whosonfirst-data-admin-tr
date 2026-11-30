@@ -26,6 +26,12 @@
     "lbl:bbox":"36.92649,39.04001,36.96649,39.08001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381366872953: \"112f8f5b-01cb-48fc-a49e-d9ced02761d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296387
+        "gn:id":296387,
+        "ovtr:id":"112f8f5b-01cb-48fc-a49e-d9ced02761d0"
     },
     "wof:country":"TR",
     "wof:geomhash":"02f8d6d2af9c826b13cfb293b4b6e612",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226259485,
-    "wof:lastmodified":1566587910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarihuyuk",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

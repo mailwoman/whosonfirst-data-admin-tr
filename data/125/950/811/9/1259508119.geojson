@@ -26,6 +26,12 @@
     "lbl:bbox":"35.55862,39.95177,35.59862,39.99177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751406069487: \"a60f2b09-b0f5-4740-996a-9ca25071b2e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319935
+        "gn:id":319935,
+        "ovtr:id":"a60f2b09-b0f5-4740-996a-9ca25071b2e0"
     },
     "wof:country":"TR",
     "wof:geomhash":"58eee87e00cb2a907b520a0f502308c7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259508119,
-    "wof:lastmodified":1566587388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakir",
     "wof:parent_id":1108710049,
     "wof:placetype":"locality",

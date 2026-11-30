@@ -26,6 +26,12 @@
     "lbl:bbox":"34.2652,39.50079,34.3052,39.54079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540388920971: \"8811d704-e155-463f-a676-6dd664d536eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312508
+        "gn:id":312508,
+        "ovtr:id":"8811d704-e155-463f-a676-6dd664d536eb"
     },
     "wof:country":"TR",
     "wof:geomhash":"33de01013d1a1c9324512ebb35c7b0ed",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343399201,
-    "wof:lastmodified":1566582256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagihaciahmetli",
     "wof:parent_id":1108710071,
     "wof:placetype":"locality",

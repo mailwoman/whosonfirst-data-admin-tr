@@ -26,6 +26,12 @@
     "lbl:bbox":"35.39175,41.51195,35.43175,41.55195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630015400924: \"3f5565fe-2293-41a7-b445-d17e6dd05fbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698239
+        "gn:id":7698239,
+        "ovtr:id":"3f5565fe-2293-41a7-b445-d17e6dd05fbe"
     },
     "wof:country":"TR",
     "wof:geomhash":"8d9c7d72583f1b8accbd2e42ef5fcf6b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343485157,
-    "wof:lastmodified":1566582442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mutafli",
     "wof:parent_id":1108709967,
     "wof:placetype":"locality",

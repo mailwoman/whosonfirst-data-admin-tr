@@ -26,6 +26,12 @@
     "lbl:bbox":"36.34214,40.63567,36.38214,40.67567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122621446555: \"5a28af0a-c697-40cf-b113-dbe1043e15ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10351052
+        "gn:id":10351052,
+        "ovtr:id":"5a28af0a-c697-40cf-b113-dbe1043e15ad"
     },
     "wof:country":"TR",
     "wof:geomhash":"ef795919f43aa37ca54557c7f986050e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276332211,
-    "wof:lastmodified":1566583832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilipinar",
     "wof:parent_id":890461583,
     "wof:placetype":"locality",

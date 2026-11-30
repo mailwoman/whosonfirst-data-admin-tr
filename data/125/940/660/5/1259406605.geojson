@@ -26,6 +26,12 @@
     "lbl:bbox":"27.17806,41.3,27.21806,41.34",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517098618637: \"7a60bf1f-0447-4720-b6de-d81bbfa65dcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742363
+        "gn:id":742363,
+        "ovtr:id":"7a60bf1f-0447-4720-b6de-d81bbfa65dcd"
     },
     "wof:country":"TR",
     "wof:geomhash":"d716ca781630a0b1585a7bbb4bbf3e53",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259406605,
-    "wof:lastmodified":1566587354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkarakarli",
     "wof:parent_id":1108709583,
     "wof:placetype":"locality",

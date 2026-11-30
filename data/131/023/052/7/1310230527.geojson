@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37547,41.14902,35.41547,41.18902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747646013049: \"24a642e5-6607-4345-a261-3dcf2a587570\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738134
+        "gn:id":738134,
+        "ovtr:id":"24a642e5-6607-4345-a261-3dcf2a587570"
     },
     "wof:country":"TR",
     "wof:geomhash":"8caf46a6ee4b365e8e40a8587138c80a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310230527,
-    "wof:lastmodified":1566585401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaginozu",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

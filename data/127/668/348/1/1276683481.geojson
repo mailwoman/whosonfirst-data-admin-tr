@@ -26,6 +26,12 @@
     "lbl:bbox":"32.10368,41.55268,32.14368,41.59268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950987985941: \"f3a2476c-7f8b-4ffe-ab05-8f4e340f2928\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":750171,
+        "ovtr:id":"f3a2476c-7f8b-4ffe-ab05-8f4e340f2928",
         "wk:page":"B%C3%BCy%C3%BCkk%C4%B1z%C4%B1lkum%2C_Bart%C4%B1n"
     },
     "wof:country":"TR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1276683481,
-    "wof:lastmodified":1566583934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkizilkum",
     "wof:parent_id":1108709723,
     "wof:placetype":"locality",

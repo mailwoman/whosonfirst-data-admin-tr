@@ -26,6 +26,12 @@
     "lbl:bbox":"30.14821,40.26233,30.18821,40.30233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242280337522: \"eda0285e-b6d5-4f27-938e-8a004e190462\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750146
+        "gn:id":750146,
+        "ovtr:id":"eda0285e-b6d5-4f27-938e-8a004e190462"
     },
     "wof:country":"TR",
     "wof:geomhash":"bc2e9fdcf03386b68816b0b51c1ac051",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242664833,
-    "wof:lastmodified":1566586775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyuksusuz",
     "wof:parent_id":890463491,
     "wof:placetype":"locality",

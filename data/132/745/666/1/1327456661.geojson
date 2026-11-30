@@ -26,6 +26,12 @@
     "lbl:bbox":"32.5774,41.17759,32.6174,41.21759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124761825862: \"2afe2f5a-07f9-4f21-b3af-db4e9458df4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751924
+        "gn:id":751924,
+        "ovtr:id":"2afe2f5a-07f9-4f21-b3af-db4e9458df4a"
     },
     "wof:country":"TR",
     "wof:geomhash":"cdbe6914ea64e2839cbe39b7ec02337e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327456661,
-    "wof:lastmodified":1566582134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aricik",
     "wof:parent_id":890462641,
     "wof:placetype":"locality",

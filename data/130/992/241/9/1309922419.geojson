@@ -26,6 +26,12 @@
     "lbl:bbox":"37.1458,41.04909,37.1858,41.08909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958380178498: \"cf46d798-e2e1-484b-887c-0bdf3a7d75a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7579891
+        "gn:id":7579891,
+        "ovtr:id":"cf46d798-e2e1-484b-887c-0bdf3a7d75a0"
     },
     "wof:country":"TR",
     "wof:geomhash":"30d5ddea7daaa50fb88bc2acd7f6ebfa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309922419,
-    "wof:lastmodified":1566586112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hizarbasigunluk",
     "wof:parent_id":890463343,
     "wof:placetype":"locality",

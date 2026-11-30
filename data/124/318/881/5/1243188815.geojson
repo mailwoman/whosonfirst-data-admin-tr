@@ -26,6 +26,12 @@
     "lbl:bbox":"34.61948,41.8262,34.65948,41.8662",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765254764348: \"1ca04818-b264-4a3e-b8e0-f83a1da32ccb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10313724
+        "gn:id":10313724,
+        "ovtr:id":"1ca04818-b264-4a3e-b8e0-f83a1da32ccb"
     },
     "wof:country":"TR",
     "wof:geomhash":"66d696f529199f8e08e1550586911584",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243188815,
-    "wof:lastmodified":1566587106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mustafa Kemalpasa",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

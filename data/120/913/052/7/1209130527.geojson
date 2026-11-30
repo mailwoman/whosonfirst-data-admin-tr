@@ -26,6 +26,12 @@
     "lbl:bbox":"32.12452,37.26093,32.16452,37.30093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800199755292: \"61133ae7-07ea-4faf-b810-33485fe95e25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7867518
+        "gn:id":7867518,
+        "ovtr:id":"61133ae7-07ea-4faf-b810-33485fe95e25"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a184fa127768cd539f241dd360a3bfe",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209130527,
-    "wof:lastmodified":1566584529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuk Oz",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

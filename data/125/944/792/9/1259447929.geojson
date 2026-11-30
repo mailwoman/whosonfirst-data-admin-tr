@@ -26,6 +26,12 @@
     "lbl:bbox":"34.98785,40.23432,35.02785,40.27432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512394057771: \"f477ed2f-7705-4150-930c-ce5a38d3024e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743377
+        "gn:id":743377,
+        "ovtr:id":"f477ed2f-7705-4150-930c-ce5a38d3024e"
     },
     "wof:country":"TR",
     "wof:geomhash":"62d091d24df23ca16f48cb572509250a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259447929,
-    "wof:lastmodified":1566587555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilavuz",
     "wof:parent_id":1108709273,
     "wof:placetype":"locality",

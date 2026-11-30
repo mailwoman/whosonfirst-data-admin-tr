@@ -26,6 +26,12 @@
     "lbl:bbox":"33.49667,37.74667,33.53667,37.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898555464360: \"fd78a8fb-f576-4289-a673-3867b41e0458\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315347
+        "gn:id":315347,
+        "ovtr:id":"fd78a8fb-f576-4289-a673-3867b41e0458"
     },
     "wof:country":"TR",
     "wof:geomhash":"42216f687bc8937952be825a70bf419a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242703417,
-    "wof:lastmodified":1566586995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eseli Yaylasi",
     "wof:parent_id":890460133,
     "wof:placetype":"locality",

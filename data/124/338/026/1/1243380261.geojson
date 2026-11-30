@@ -26,6 +26,12 @@
     "lbl:bbox":"34.82293,39.93724,34.86293,39.97724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148539546740: \"b2265d61-6b9c-4c98-8f00-bee25910840a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298774
+        "gn:id":298774,
+        "ovtr:id":"b2265d61-6b9c-4c98-8f00-bee25910840a"
     },
     "wof:country":"TR",
     "wof:geomhash":"fac1d23d87de681e969cb574d53c6165",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243380261,
-    "wof:lastmodified":1566586623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turkmensarilar",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

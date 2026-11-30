@@ -26,6 +26,12 @@
     "lbl:bbox":"32.51976,41.43607,32.55976,41.47607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859828824899: \"1e056028-29e0-4ded-902a-50ebad3655a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029374
+        "gn:id":8029374,
+        "ovtr:id":"1e056028-29e0-4ded-902a-50ebad3655a5"
     },
     "wof:country":"TR",
     "wof:geomhash":"b200c6702e7e10c97f65ce18ba1f2c60",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259700515,
-    "wof:lastmodified":1566587341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akorensokuler",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

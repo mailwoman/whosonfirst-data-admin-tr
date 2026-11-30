@@ -26,6 +26,12 @@
     "lbl:bbox":"35.05772,36.92951,35.09772,36.96951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094453236245: \"a494b7fb-6709-4151-ac79-132cbaceaaa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322071
+        "gn:id":322071,
+        "ovtr:id":"a494b7fb-6709-4151-ac79-132cbaceaaa5"
     },
     "wof:country":"TR",
     "wof:geomhash":"43fa1fadbf2acbadb9b1b0084740caf2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293449057,
-    "wof:lastmodified":1566583668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baltali",
     "wof:parent_id":890463423,
     "wof:placetype":"locality",

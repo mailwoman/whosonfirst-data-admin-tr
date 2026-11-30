@@ -26,6 +26,12 @@
     "lbl:bbox":"30.9647,40.82941,31.0047,40.86941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915572851362: \"5e350ebb-eb12-418d-b26e-d0ec562557f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140665
+        "gn:id":8140665,
+        "ovtr:id":"5e350ebb-eb12-418d-b26e-d0ec562557f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"a82a2a18284af11dfa9e2c2dbe02a697",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209640865,
-    "wof:lastmodified":1566584387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakabasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

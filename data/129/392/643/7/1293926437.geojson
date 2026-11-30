@@ -26,6 +26,12 @@
     "lbl:bbox":"33.06736,41.91684,33.10736,41.95684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732183584416: \"4b0ebcf4-3eb3-4d01-8d2d-5044c7ea5ff6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740369
+        "gn:id":740369,
+        "ovtr:id":"4b0ebcf4-3eb3-4d01-8d2d-5044c7ea5ff6"
     },
     "wof:country":"TR",
     "wof:geomhash":"f50cd44a4fd0d93a20bb601cea0e39e7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293926437,
-    "wof:lastmodified":1566583411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakalli",
     "wof:parent_id":890462849,
     "wof:placetype":"locality",

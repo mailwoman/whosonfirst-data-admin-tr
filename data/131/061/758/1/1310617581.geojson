@@ -26,6 +26,12 @@
     "lbl:bbox":"37.23818,40.11099,37.27818,40.15099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976958755622: \"8e710267-361b-4ede-8be8-82d195006eaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7590383
+        "gn:id":7590383,
+        "ovtr:id":"8e710267-361b-4ede-8be8-82d195006eaa"
     },
     "wof:country":"TR",
     "wof:geomhash":"990f2eb1110cfe9e9c54f90d73ecbaff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310617581,
-    "wof:lastmodified":1566585742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caltili",
     "wof:parent_id":890463517,
     "wof:placetype":"locality",

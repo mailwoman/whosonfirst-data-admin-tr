@@ -26,6 +26,12 @@
     "lbl:bbox":"32.85715,40.95193,32.89715,40.99193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997658325240: \"cb544a9e-a9f6-4c20-bd8d-03054e15d8f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737146
+        "gn:id":737146,
+        "ovtr:id":"cb544a9e-a9f6-4c20-bd8d-03054e15d8f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"2ac0af76e04432e5492d3789b63381c9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293123755,
-    "wof:lastmodified":1566583297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurukoren",
     "wof:parent_id":890464155,
     "wof:placetype":"locality",

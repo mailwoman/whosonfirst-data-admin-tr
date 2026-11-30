@@ -27,6 +27,12 @@
     "lbl:bbox":"38.76333,39.14667,38.80333,39.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759179100827: \"bd9edd07-1e85-424a-8791-42eb51115725\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324822
+        "gn:id":324822,
+        "ovtr:id":"bd9edd07-1e85-424a-8791-42eb51115725"
     },
     "wof:country":"TR",
     "wof:geomhash":"aab9a081a469ff261bff7fc0da1df8fd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242802495,
-    "wof:lastmodified":1566586704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akcayurt",
     "wof:parent_id":1108710059,
     "wof:placetype":"locality",

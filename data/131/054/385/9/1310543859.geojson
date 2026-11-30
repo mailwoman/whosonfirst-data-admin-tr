@@ -26,6 +26,12 @@
     "lbl:bbox":"33.95963,41.78128,33.99963,41.82128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400856287924: \"5b6060bb-0b24-4cdf-a35b-a2bf97e6bef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742584
+        "gn:id":742584,
+        "ovtr:id":"5b6060bb-0b24-4cdf-a35b-a2bf97e6bef8"
     },
     "wof:country":"TR",
     "wof:geomhash":"54e40edea38d07d1d9db91597ec79e60",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310543859,
-    "wof:lastmodified":1566585534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sehoglu",
     "wof:parent_id":1108709399,
     "wof:placetype":"locality",

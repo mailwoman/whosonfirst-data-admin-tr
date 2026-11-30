@@ -26,6 +26,12 @@
     "lbl:bbox":"36.44667,37.51333,36.48667,37.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729992869166: \"14213e00-7dca-4040-a9a0-a65363d612b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324194
+        "gn:id":324194,
+        "ovtr:id":"14213e00-7dca-4040-a9a0-a65363d612b2"
     },
     "wof:country":"TR",
     "wof:geomhash":"9cba35fa589315865127ba56d3b674b7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259996149,
-    "wof:lastmodified":1566587284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alanli",
     "wof:parent_id":890464105,
     "wof:placetype":"locality",

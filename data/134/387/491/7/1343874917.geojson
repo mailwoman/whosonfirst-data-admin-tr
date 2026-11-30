@@ -26,6 +26,12 @@
     "lbl:bbox":"36.76323,40.74417,36.80323,40.78417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970994952859: \"db4784c1-576f-480a-a49b-f79795286329\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691085
+        "gn:id":7691085,
+        "ovtr:id":"db4784c1-576f-480a-a49b-f79795286329"
     },
     "wof:country":"TR",
     "wof:geomhash":"aad3ea782fd27f5feb6bf4420b252726",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343874917,
-    "wof:lastmodified":1566582811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandirli",
     "wof:parent_id":1108709485,
     "wof:placetype":"locality",

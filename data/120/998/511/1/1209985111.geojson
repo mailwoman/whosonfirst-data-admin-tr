@@ -26,6 +26,12 @@
     "lbl:bbox":"26.44906,41.79378,26.48906,41.83378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966433087778: \"f0e7be80-3d0c-448a-ad89-d9e3d42c2a66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750183
+        "gn:id":750183,
+        "ovtr:id":"f0e7be80-3d0c-448a-ad89-d9e3d42c2a66"
     },
     "wof:country":"TR",
     "wof:geomhash":"f083f631d88ec5ee6519cfd3f9de34a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209985111,
-    "wof:lastmodified":1566584320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukismailce",
     "wof:parent_id":890461029,
     "wof:placetype":"locality",

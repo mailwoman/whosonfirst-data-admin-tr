@@ -26,6 +26,12 @@
     "lbl:bbox":"30.16694,40.25765,30.20694,40.29765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337448252034: \"c1dc1edf-e02f-40f1-8055-4b59f2870d6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742336
+        "gn:id":742336,
+        "ovtr:id":"c1dc1edf-e02f-40f1-8055-4b59f2870d6d"
     },
     "wof:country":"TR",
     "wof:geomhash":"e07e112928a76302e0ec20cd320ce3d8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259570301,
-    "wof:lastmodified":1566587417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuksusuz",
     "wof:parent_id":890463491,
     "wof:placetype":"locality",

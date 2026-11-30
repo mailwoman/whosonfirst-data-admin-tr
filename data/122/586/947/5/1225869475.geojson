@@ -26,6 +26,12 @@
     "lbl:bbox":"32.08636,41.52597,32.12636,41.56597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708317416525: \"a3a87dde-eb39-455d-9593-37e939a39b3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739993
+        "gn:id":739993,
+        "ovtr:id":"a3a87dde-eb39-455d-9593-37e939a39b3e"
     },
     "wof:country":"TR",
     "wof:geomhash":"1af0f7ff722c5c5952c2bd8ab2aa0eb4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225869475,
-    "wof:lastmodified":1566587808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarmasik",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

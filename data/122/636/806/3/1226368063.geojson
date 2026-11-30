@@ -26,6 +26,12 @@
     "lbl:bbox":"39.87102,37.21007,39.91102,37.25007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422368798227: \"984e4a75-8d65-44ba-b94e-8dcd9c97eb47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11237365
+        "gn:id":11237365,
+        "ovtr:id":"984e4a75-8d65-44ba-b94e-8dcd9c97eb47"
     },
     "wof:country":"TR",
     "wof:geomhash":"d076575d4f4ee8f635ddf35887591b52",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226368063,
-    "wof:lastmodified":1566588117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiltirik",
     "wof:parent_id":890461923,
     "wof:placetype":"locality",

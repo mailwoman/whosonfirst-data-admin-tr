@@ -26,6 +26,12 @@
     "lbl:bbox":"31.58137,41.23429,31.62137,41.27429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376326777644: \"e03feef3-ebe1-4d7a-8b5f-4f82005024b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8042628
+        "gn:id":8042628,
+        "ovtr:id":"e03feef3-ebe1-4d7a-8b5f-4f82005024b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"0c359df08daac1afb48d16df33f510ee",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209029485,
-    "wof:lastmodified":1566584650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazicilar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

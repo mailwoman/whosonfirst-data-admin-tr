@@ -26,6 +26,12 @@
     "lbl:bbox":"29.60927,39.77043,29.64927,39.81043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012372896589: \"eecec062-603a-4119-bf5d-9dfcfc02b765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10007345
+        "gn:id":10007345,
+        "ovtr:id":"eecec062-603a-4119-bf5d-9dfcfc02b765"
     },
     "wof:country":"TR",
     "wof:geomhash":"b79aa1565de90d15e85341292aab358e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293415545,
-    "wof:lastmodified":1566583228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakilkoy",
     "wof:parent_id":1108709455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.71889,39.71278,30.75889,39.75278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867378591751: \"41248330-c585-4e6a-a35d-778b4ae3eab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310059
+        "gn:id":310059,
+        "ovtr:id":"41248330-c585-4e6a-a35d-778b4ae3eab5"
     },
     "wof:country":"TR",
     "wof:geomhash":"ce454543b5e2507b8465afbb5b42bf13",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343427627,
-    "wof:lastmodified":1566582787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurukkarapinar",
     "wof:parent_id":1108709773,
     "wof:placetype":"locality",

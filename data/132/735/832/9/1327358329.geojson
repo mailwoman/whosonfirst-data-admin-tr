@@ -26,6 +26,12 @@
     "lbl:bbox":"29.26333,39.24667,29.30333,39.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984850622729: \"d5a35b60-73e9-4964-803c-e057ba319eba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307668
+        "gn:id":307668,
+        "ovtr:id":"d5a35b60-73e9-4964-803c-e057ba319eba"
     },
     "wof:country":"TR",
     "wof:geomhash":"fb78bad6e9369749ff6f68692a93f49e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327358329,
-    "wof:lastmodified":1566581889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirgil",
     "wof:parent_id":1108709479,
     "wof:placetype":"locality",

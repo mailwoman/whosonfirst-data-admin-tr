@@ -26,6 +26,12 @@
     "lbl:bbox":"27.81379,41.32271,27.85379,41.36271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486634359652: \"55342149-5351-4e56-a7b5-a7b88a76f790\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738258
+        "gn:id":738258,
+        "ovtr:id":"55342149-5351-4e56-a7b5-a7b88a76f790"
     },
     "wof:country":"TR",
     "wof:geomhash":"39e8d6c1915936b7bbce863dd59e5d61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226359117,
-    "wof:lastmodified":1566587763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uzunhaci",
     "wof:parent_id":890463263,
     "wof:placetype":"locality",

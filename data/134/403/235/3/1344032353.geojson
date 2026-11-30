@@ -26,6 +26,12 @@
     "lbl:bbox":"34.49322,40.44042,34.53322,40.48042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501627668706: \"2ed5d62d-71fa-497d-bc9d-bf872386c7d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751609
+        "gn:id":751609,
+        "ovtr:id":"2ed5d62d-71fa-497d-bc9d-bf872386c7d6"
     },
     "wof:country":"TR",
     "wof:geomhash":"290de458027812b3268ec6d4f71ebb56",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344032353,
-    "wof:lastmodified":1566582766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asiliarmut",
     "wof:parent_id":1108709947,
     "wof:placetype":"locality",

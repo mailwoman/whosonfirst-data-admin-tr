@@ -26,6 +26,12 @@
     "lbl:bbox":"36.25534,36.05765,36.29534,36.09765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938931850319: \"e0337fd6-706d-4778-88e6-7290a894e199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298777
+        "gn:id":298777,
+        "ovtr:id":"e0337fd6-706d-4778-88e6-7290a894e199"
     },
     "wof:country":"TR",
     "wof:geomhash":"a8f44a81cc9095aedbe5f79eeef9c8f0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260096845,
-    "wof:lastmodified":1566585125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuerkmenmezraasi",
     "wof:parent_id":1108709283,
     "wof:placetype":"locality",

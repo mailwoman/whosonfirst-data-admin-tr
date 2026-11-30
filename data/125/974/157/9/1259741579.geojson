@@ -26,6 +26,12 @@
     "lbl:bbox":"26.19106,40.7002,26.23106,40.7402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124400201616: \"97838d9f-49c3-4d9a-9a70-d5f62a693f66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745591
+        "gn:id":745591,
+        "ovtr:id":"97838d9f-49c3-4d9a-9a70-d5f62a693f66"
     },
     "wof:country":"TR",
     "wof:geomhash":"765e871c1d2f52b2b35387d7f7fe1eed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259741579,
-    "wof:lastmodified":1566587499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hisarli",
     "wof:parent_id":1108709483,
     "wof:placetype":"locality",

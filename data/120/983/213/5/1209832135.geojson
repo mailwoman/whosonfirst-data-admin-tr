@@ -26,6 +26,12 @@
     "lbl:bbox":"36.41805,39.58312,36.45805,39.62312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997115529481: \"37adf14e-a667-41a0-b786-e151df093ad8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320314
+        "gn:id":320314,
+        "ovtr:id":"37adf14e-a667-41a0-b786-e151df093ad8"
     },
     "wof:country":"TR",
     "wof:geomhash":"b43329d9d73568ff0ae6074b1afb9651",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1209832135,
-    "wof:lastmodified":1566584419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avren",
     "wof:parent_id":890461429,
     "wof:placetype":"locality",

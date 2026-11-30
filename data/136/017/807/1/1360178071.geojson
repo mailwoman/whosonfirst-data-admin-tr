@@ -26,6 +26,12 @@
     "lbl:bbox":"31.6906,37.15686,31.7306,37.19686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510900248416: \"467f5192-e393-4bc1-a326-366664af868a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8072980
+        "gn:id":8072980,
+        "ovtr:id":"467f5192-e393-4bc1-a326-366664af868a"
     },
     "wof:country":"TR",
     "wof:geomhash":"76ddbf024b687defaf08e2b8b97a63ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360178071,
-    "wof:lastmodified":1566585940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cinardibi",
     "wof:parent_id":890464323,
     "wof:placetype":"locality",

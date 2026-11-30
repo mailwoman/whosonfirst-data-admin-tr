@@ -26,6 +26,12 @@
     "lbl:bbox":"28.82202,38.44166,28.86202,38.48166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998415996411: \"d351ec47-7e5c-4d51-bc16-8820ef5db206\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10002692
+        "gn:id":10002692,
+        "ovtr:id":"d351ec47-7e5c-4d51-bc16-8820ef5db206"
     },
     "wof:country":"TR",
     "wof:geomhash":"9fb18293df8fc6454e7fd2fba303a596",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259500075,
-    "wof:lastmodified":1566587395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alahabali",
     "wof:parent_id":1108709467,
     "wof:placetype":"locality",

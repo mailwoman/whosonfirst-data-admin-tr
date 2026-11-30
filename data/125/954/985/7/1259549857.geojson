@@ -26,6 +26,12 @@
     "lbl:bbox":"26.56564,39.54025,26.60564,39.58025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891171958053: \"dddbeb67-f722-415c-854c-3faa78d63d4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503273
+        "gn:id":7503273,
+        "ovtr:id":"dddbeb67-f722-415c-854c-3faa78d63d4d"
     },
     "wof:country":"TR",
     "wof:geomhash":"edc121d090dcd3bc75ed7ac921e0678d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259549857,
-    "wof:lastmodified":1566587207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukcetmi",
     "wof:parent_id":890463243,
     "wof:placetype":"locality",

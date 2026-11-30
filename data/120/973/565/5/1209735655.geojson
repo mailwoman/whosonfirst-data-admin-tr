@@ -26,6 +26,12 @@
     "lbl:bbox":"31.69818,37.00472,31.73818,37.04472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925135732311: \"2e6110db-9ac0-4d99-af33-ca7c0b8fe65a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301720
+        "gn:id":301720,
+        "ovtr:id":"2e6110db-9ac0-4d99-af33-ca7c0b8fe65a"
     },
     "wof:country":"TR",
     "wof:geomhash":"b5bf652d280885e6a4762d7ecbd981a4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209735655,
-    "wof:lastmodified":1566584720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarihalliler",
     "wof:parent_id":890464323,
     "wof:placetype":"locality",

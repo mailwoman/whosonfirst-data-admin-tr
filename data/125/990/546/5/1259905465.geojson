@@ -26,6 +26,12 @@
     "lbl:bbox":"36.22145,37.45393,36.26145,37.49393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194726075764: \"5c41a1bb-0640-45a6-b16d-dc3cefd6fe5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301580
+        "gn:id":301580,
+        "ovtr:id":"5c41a1bb-0640-45a6-b16d-dc3cefd6fe5d"
     },
     "wof:country":"TR",
     "wof:geomhash":"c69ab8f658068c99099f41169519d452",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259905465,
-    "wof:lastmodified":1566587270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saritanismanli",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

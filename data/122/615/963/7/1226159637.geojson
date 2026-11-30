@@ -26,6 +26,12 @@
     "lbl:bbox":"36.15345,37.07153,36.19345,37.11153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569853961447: \"92d8bea6-c01f-4a84-bf35-6715119fbf84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297548
+        "gn:id":297548,
+        "ovtr:id":"92d8bea6-c01f-4a84-bf35-6715119fbf84"
     },
     "wof:country":"TR",
     "wof:geomhash":"b4f01284059b8a99207370a10466de9a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226159637,
-    "wof:lastmodified":1566587960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alahanli",
     "wof:parent_id":890461541,
     "wof:placetype":"locality",

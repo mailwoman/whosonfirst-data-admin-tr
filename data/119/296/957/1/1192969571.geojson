@@ -26,6 +26,12 @@
     "lbl:bbox":"36.64756,38.79952,36.68756,38.83952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484151714546: \"8481b696-46e9-4348-be76-d6a664f99c93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7651046
+        "gn:id":7651046,
+        "ovtr:id":"8481b696-46e9-4348-be76-d6a664f99c93"
     },
     "wof:country":"TR",
     "wof:geomhash":"a7563473a5d9b721bee9f42b80169baf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1192969571,
-    "wof:lastmodified":1566585004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakmakli Mahallesi",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

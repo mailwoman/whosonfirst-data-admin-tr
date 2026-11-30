@@ -26,6 +26,12 @@
     "lbl:bbox":"33.69927,41.91122,33.73927,41.95122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967225872470: \"801762a2-13dd-4065-9a91-54f7fdfa4a86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741917
+        "gn:id":741917,
+        "ovtr:id":"801762a2-13dd-4065-9a91-54f7fdfa4a86"
     },
     "wof:country":"TR",
     "wof:geomhash":"1f9a4f8c8070732c5b0504e14fec9023",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193070673,
-    "wof:lastmodified":1566584908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korupinar",
     "wof:parent_id":890461659,
     "wof:placetype":"locality",

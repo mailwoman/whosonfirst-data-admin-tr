@@ -26,6 +26,12 @@
     "lbl:bbox":"34.08215,41.01166,34.12215,41.05166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258913575613: \"2705a598-d8fc-4d14-b7e6-aed3eb2f2e91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747053
+        "gn:id":747053,
+        "ovtr:id":"2705a598-d8fc-4d14-b7e6-aed3eb2f2e91"
     },
     "wof:country":"TR",
     "wof:geomhash":"e8f67858ffc70a575c3a0a50dba96b9d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243492945,
-    "wof:lastmodified":1566586862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karasapanca",
     "wof:parent_id":1108709931,
     "wof:placetype":"locality",

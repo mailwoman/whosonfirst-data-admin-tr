@@ -26,6 +26,12 @@
     "lbl:bbox":"34.78646,41.44863,34.82646,41.48863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209470831849: \"ba026c61-daa6-48c5-8a67-93eb499033d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748601
+        "gn:id":748601,
+        "ovtr:id":"ba026c61-daa6-48c5-8a67-93eb499033d2"
     },
     "wof:country":"TR",
     "wof:geomhash":"c23c41cc4d437cf213746e17aaa4e5f7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327257407,
-    "wof:lastmodified":1566581765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayli",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

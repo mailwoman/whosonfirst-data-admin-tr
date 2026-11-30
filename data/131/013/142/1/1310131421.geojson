@@ -26,6 +26,12 @@
     "lbl:bbox":"32.88128,39.87862,32.92128,39.91862",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918177162870: \"7c242367-09e2-4900-81b8-d193bf6eb473\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323330
+        "gn:id":323330,
+        "ovtr:id":"7c242367-09e2-4900-81b8-d193bf6eb473"
     },
     "wof:country":"TR",
     "wof:geomhash":"9d9eb8a96014388a9da188801a4c5c70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310131421,
-    "wof:lastmodified":1566585439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Imrahor",
     "wof:parent_id":890462777,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.48175,36.78018,31.52175,36.82018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048217368206: \"9f444229-e731-4c29-a135-49f5b7b1c92d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8070034
+        "gn:id":8070034,
+        "ovtr:id":"9f444229-e731-4c29-a135-49f5b7b1c92d"
     },
     "wof:country":"TR",
     "wof:geomhash":"1212254ca0cfaae7b6e065c7b9f59783",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326650217,
-    "wof:lastmodified":1566582062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Isiklar",
     "wof:parent_id":890464359,
     "wof:placetype":"locality",

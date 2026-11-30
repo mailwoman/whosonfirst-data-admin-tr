@@ -26,6 +26,12 @@
     "lbl:bbox":"32.69966,41.81517,32.73966,41.85517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683006577857: \"60acaf40-93a6-4894-8b8c-1a252ae68909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028548
+        "gn:id":8028548,
+        "ovtr:id":"60acaf40-93a6-4894-8b8c-1a252ae68909"
     },
     "wof:country":"TR",
     "wof:geomhash":"9fa0882fefd19af4c6726d0f319675fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277090835,
-    "wof:lastmodified":1566583683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirlikmuslumhoca",
     "wof:parent_id":1108709687,
     "wof:placetype":"locality",

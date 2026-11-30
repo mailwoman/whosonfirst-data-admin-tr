@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59667,39.49667,35.63667,39.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216049842279: \"c12f8353-e765-4e8d-9518-8189d136dc6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317016
+        "gn:id":317016,
+        "ovtr:id":"c12f8353-e765-4e8d-9518-8189d136dc6a"
     },
     "wof:country":"TR",
     "wof:geomhash":"94eed76d4f4f23e5873ff996873639e3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209731997,
-    "wof:lastmodified":1566584719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derekaplanci",
     "wof:parent_id":1108709845,
     "wof:placetype":"locality",

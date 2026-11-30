@@ -26,6 +26,12 @@
     "lbl:bbox":"36.81487,39.63267,36.85487,39.67267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251584531376: \"9a79ed86-e3db-4614-83b8-708ac286b5e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319771
+        "gn:id":319771,
+        "ovtr:id":"9a79ed86-e3db-4614-83b8-708ac286b5e2"
     },
     "wof:country":"TR",
     "wof:geomhash":"da2edefa524671f816b5e1d03a3e5ba7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259700499,
-    "wof:lastmodified":1566587316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calli",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

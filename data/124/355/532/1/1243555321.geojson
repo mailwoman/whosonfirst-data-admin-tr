@@ -26,6 +26,12 @@
     "lbl:bbox":"31.1757,38.53945,31.2157,38.57945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964731768888: \"fb427d4d-8ba1-4f42-b4f0-776352e669a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8311789
+        "gn:id":8311789,
+        "ovtr:id":"fb427d4d-8ba1-4f42-b4f0-776352e669a6"
     },
     "wof:country":"TR",
     "wof:geomhash":"866b8e39b679a4bde366af4618726fbf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243555321,
-    "wof:lastmodified":1566586690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dogancik",
     "wof:parent_id":890461661,
     "wof:placetype":"locality",

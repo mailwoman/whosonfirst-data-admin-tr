@@ -26,6 +26,12 @@
     "lbl:bbox":"33.97254,40.38921,34.01254,40.42921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199972968810: \"ecbe46fe-586e-4f99-99c4-0f18f97b7b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750237
+        "gn:id":750237,
+        "ovtr:id":"ecbe46fe-586e-4f99-99c4-0f18f97b7b4f"
     },
     "wof:country":"TR",
     "wof:geomhash":"cf99bd652e68df649fe217041157d990",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326646535,
-    "wof:lastmodified":1566582028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukbahceli",
     "wof:parent_id":890461515,
     "wof:placetype":"locality",

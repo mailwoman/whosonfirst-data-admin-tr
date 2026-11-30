@@ -26,6 +26,12 @@
     "lbl:bbox":"35.40796,40.71072,35.44796,40.75072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292609394000: \"fc75585d-70aa-4663-8593-de985b562483\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744733
+        "gn:id":744733,
+        "ovtr:id":"fc75585d-70aa-4663-8593-de985b562483"
     },
     "wof:country":"TR",
     "wof:geomhash":"e5afe48c06533002bb29c9aafde70024",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259877975,
-    "wof:lastmodified":1566587492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamisli",
     "wof:parent_id":890461589,
     "wof:placetype":"locality",

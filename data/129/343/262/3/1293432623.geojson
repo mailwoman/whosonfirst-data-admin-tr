@@ -26,6 +26,12 @@
     "lbl:bbox":"34.11803,41.94068,34.15803,41.98068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293227241799: \"2330caf3-56f7-4e44-b6fd-44c4a6da1484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740288
+        "gn:id":740288,
+        "ovtr:id":"2330caf3-56f7-4e44-b6fd-44c4a6da1484"
     },
     "wof:country":"TR",
     "wof:geomhash":"97803ba0231065e6e2b0e7173eaa84b9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293432623,
-    "wof:lastmodified":1566583672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samanci",
     "wof:parent_id":890460687,
     "wof:placetype":"locality",

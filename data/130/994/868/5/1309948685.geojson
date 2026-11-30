@@ -26,6 +26,12 @@
     "lbl:bbox":"34.16404,41.90688,34.20404,41.94688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819691235715: \"413193c9-0f3b-41e0-836d-5ae81c9db154\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744181
+        "gn:id":744181,
+        "ovtr:id":"413193c9-0f3b-41e0-836d-5ae81c9db154"
     },
     "wof:country":"TR",
     "wof:geomhash":"9795b7c77890b905a2a2f36fe9b7eecf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309948685,
-    "wof:lastmodified":1566586143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamadiye",
     "wof:parent_id":890460687,
     "wof:placetype":"locality",

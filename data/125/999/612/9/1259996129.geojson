@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24474,38.49612,32.28474,38.53612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793145133489: \"b1f5d8e7-d022-4ab7-b178-2539a7b37dc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306705
+        "gn:id":306705,
+        "ovtr:id":"b1f5d8e7-d022-4ab7-b178-2539a7b37dc5"
     },
     "wof:country":"TR",
     "wof:geomhash":"3b8322523e7763e32d722bb7dea33ce6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259996129,
-    "wof:lastmodified":1566587287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolukisa",
     "wof:parent_id":890464137,
     "wof:placetype":"locality",

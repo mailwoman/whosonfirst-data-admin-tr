@@ -27,6 +27,12 @@
     "lbl:bbox":"27.78139,39.61056,27.82139,39.65056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753071359198: \"647cca3a-96a0-4e61-aae1-6cc6f2778cbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303272
+        "gn:id":303272,
+        "ovtr:id":"647cca3a-96a0-4e61-aae1-6cc6f2778cbb"
     },
     "wof:country":"TR",
     "wof:geomhash":"7dc469f4ac9cec3b3d0fa9fd319d1bdb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226033239,
-    "wof:lastmodified":1566587754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ortamandira",
     "wof:parent_id":890462339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.63718,41.08769,37.67718,41.12769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045428284065: \"92ab7d05-9fbc-46ae-b55c-828963e27f46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7581591
+        "gn:id":7581591,
+        "ovtr:id":"92ab7d05-9fbc-46ae-b55c-828963e27f46"
     },
     "wof:country":"TR",
     "wof:geomhash":"25ca296a17b83f9e81df29c289009f6c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327456813,
-    "wof:lastmodified":1566582130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovanli",
     "wof:parent_id":890461519,
     "wof:placetype":"locality",

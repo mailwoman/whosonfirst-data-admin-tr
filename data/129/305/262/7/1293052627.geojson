@@ -26,6 +26,12 @@
     "lbl:bbox":"33.4521,41.6651,33.4921,41.7051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621512437832: \"27d9e4b0-3d25-42ab-8945-0ee1160c1bb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8026152
+        "gn:id":8026152,
+        "ovtr:id":"27d9e4b0-3d25-42ab-8945-0ee1160c1bb3"
     },
     "wof:country":"TR",
     "wof:geomhash":"0eb08bbcc24e4b0c2b797786c38dd9bf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293052627,
-    "wof:lastmodified":1566583520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sogutpinar",
     "wof:parent_id":890460195,
     "wof:placetype":"locality",

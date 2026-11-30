@@ -26,6 +26,12 @@
     "lbl:bbox":"29.21728,36.41231,29.25728,36.45231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194147689696: \"9dfaf8f5-6378-49de-bc56-81ed832d3199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10248614
+        "gn:id":10248614,
+        "ovtr:id":"9dfaf8f5-6378-49de-bc56-81ed832d3199"
     },
     "wof:country":"TR",
     "wof:geomhash":"2fdfb2610313c8433e656c87e5b942d4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360310857,
-    "wof:lastmodified":1566585846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dere Bogazi",
     "wof:parent_id":890462845,
     "wof:placetype":"locality",

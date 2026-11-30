@@ -26,6 +26,12 @@
     "lbl:bbox":"32.73553,40.70162,32.77553,40.74162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361693791334: \"f42b97ee-0f65-49dd-a505-213d2b1b530f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737202
+        "gn:id":737202,
+        "ovtr:id":"f42b97ee-0f65-49dd-a505-213d2b1b530f"
     },
     "wof:country":"TR",
     "wof:geomhash":"ab9d63ce499edca8b5721fe11cfec14f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226565149,
-    "wof:lastmodified":1566587719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yumakli",
     "wof:parent_id":890460977,
     "wof:placetype":"locality",

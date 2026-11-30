@@ -26,6 +26,12 @@
     "lbl:bbox":"33.21977,39.55443,33.25977,39.59443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898378450357: \"ecf41535-0170-4607-93df-be1e3f815101\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305986
+        "gn:id":305986,
+        "ovtr:id":"ecf41535-0170-4607-93df-be1e3f815101"
     },
     "wof:country":"TR",
     "wof:geomhash":"7952dc3179b99fd2d645608d89b93ebf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1210042109,
-    "wof:lastmodified":1566584888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukboyalik",
     "wof:parent_id":1108709353,
     "wof:placetype":"locality",

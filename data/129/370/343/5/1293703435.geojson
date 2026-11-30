@@ -26,6 +26,12 @@
     "lbl:bbox":"37.47396,40.47336,37.51396,40.51336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683367265254: \"e689c4e5-fdda-44fb-9ac8-9342191f99c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750935
+        "gn:id":750935,
+        "ovtr:id":"e689c4e5-fdda-44fb-9ac8-9342191f99c5"
     },
     "wof:country":"TR",
     "wof:geomhash":"6f3faad7682300021d5f62c2b184f6c3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293703435,
-    "wof:lastmodified":1566583260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baydarli",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

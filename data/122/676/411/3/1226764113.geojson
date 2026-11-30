@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88825,39.73746,34.92825,39.77746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257832494528: \"fa657356-6d9d-4f1f-b9ce-380fc1a40c4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313784
+        "gn:id":313784,
+        "ovtr:id":"fa657356-6d9d-4f1f-b9ce-380fc1a40c4d"
     },
     "wof:country":"TR",
     "wof:geomhash":"494ffe0c4e3c8e08038ea145184e4d4d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226764113,
-    "wof:lastmodified":1566587928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gudulelmahacili",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

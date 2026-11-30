@@ -26,6 +26,12 @@
     "lbl:bbox":"35.90106,40.88045,35.94106,40.92045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926799612812: \"d0c2ef2a-57c9-4f1c-b92a-b9fa1a14579e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10351068
+        "gn:id":10351068,
+        "ovtr:id":"d0c2ef2a-57c9-4f1c-b92a-b9fa1a14579e"
     },
     "wof:country":"TR",
     "wof:geomhash":"a90ba8a58862fb9e8ac346747e8ef0cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259608061,
-    "wof:lastmodified":1566587478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuk Kizoglu",
     "wof:parent_id":890464145,
     "wof:placetype":"locality",

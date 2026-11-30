@@ -26,6 +26,12 @@
     "lbl:bbox":"30.93059,40.91456,30.97059,40.95456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428698004912: \"4eb93d3b-e0dd-4186-b39e-de2e970551d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140620
+        "gn:id":8140620,
+        "ovtr:id":"4eb93d3b-e0dd-4186-b39e-de2e970551d3"
     },
     "wof:country":"TR",
     "wof:geomhash":"ca27256b36cbc65ffb4cc21ab569aacd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293512473,
-    "wof:lastmodified":1566583469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamascik",
     "wof:parent_id":890464119,
     "wof:placetype":"locality",

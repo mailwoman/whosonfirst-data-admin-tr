@@ -26,6 +26,12 @@
     "lbl:bbox":"31.2104,39.80701,31.2504,39.84701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585169943003: \"c8090b5c-f7cc-411e-ba9f-7059e6976fc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323390
+        "gn:id":323390,
+        "ovtr:id":"c8090b5c-f7cc-411e-ba9f-7059e6976fc1"
     },
     "wof:country":"TR",
     "wof:geomhash":"a72bb39fe8753983ad0c4743ed05a9a9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343508769,
-    "wof:lastmodified":1566582546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Dudas",
     "wof:parent_id":1108709383,
     "wof:placetype":"locality",

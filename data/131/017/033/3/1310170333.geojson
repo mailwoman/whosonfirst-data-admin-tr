@@ -26,6 +26,12 @@
     "lbl:bbox":"34.77106,40.54858,34.81106,40.58858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561247853391: \"75302945-f7c4-4249-916d-31c5ae5996ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740165
+        "gn:id":740165,
+        "ovtr:id":"75302945-f7c4-4249-916d-31c5ae5996ed"
     },
     "wof:country":"TR",
     "wof:geomhash":"b80a861a83b4bc64a9c69c0f2bfecef6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310170333,
-    "wof:lastmodified":1566585660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarayli",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

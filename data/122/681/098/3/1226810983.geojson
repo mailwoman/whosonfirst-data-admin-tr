@@ -26,6 +26,12 @@
     "lbl:bbox":"34.31757,40.38472,34.35757,40.42472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900818842714: \"97a7554a-51db-4934-a3aa-3ad96d964483\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744363
+        "gn:id":744363,
+        "ovtr:id":"97a7554a-51db-4934-a3aa-3ad96d964483"
     },
     "wof:country":"TR",
     "wof:geomhash":"8ca58a96a2f223c7dfb3583a1a8bb2df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226810983,
-    "wof:lastmodified":1566587588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaevliya",
     "wof:parent_id":1108709947,
     "wof:placetype":"locality",

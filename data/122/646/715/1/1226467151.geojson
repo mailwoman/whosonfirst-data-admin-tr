@@ -26,6 +26,12 @@
     "lbl:bbox":"36.04706,37.13578,36.08706,37.17578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790468572442: \"edf32dbd-a451-4b73-9d4e-47405a045b9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320366
+        "gn:id":320366,
+        "ovtr:id":"edf32dbd-a451-4b73-9d4e-47405a045b9d"
     },
     "wof:country":"TR",
     "wof:geomhash":"642f88925d9497d2609f4250bc63e527",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467151,
-    "wof:lastmodified":1566587978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burhanli",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.50958,41.92686,34.54958,41.96686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411217775221: \"e19184b6-9bc7-457c-a913-8de4116fe8d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740925
+        "gn:id":740925,
+        "ovtr:id":"e19184b6-9bc7-457c-a913-8de4116fe8d4"
     },
     "wof:country":"TR",
     "wof:geomhash":"4db995601695b358b1ec249ac0d1f5d8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260096911,
-    "wof:lastmodified":1566585127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ortalik",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

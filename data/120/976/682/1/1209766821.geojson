@@ -26,6 +26,12 @@
     "lbl:bbox":"35.07222,38.99028,35.11222,39.03028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735520167436: \"2eaceaae-3bb2-4a8f-a14e-fa0391911e0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315688
+        "gn:id":315688,
+        "ovtr:id":"2eaceaae-3bb2-4a8f-a14e-fa0391911e0f"
     },
     "wof:country":"TR",
     "wof:geomhash":"1d95fbcbeee66a81cf1e8ad36096a52d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209766821,
-    "wof:lastmodified":1566584519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmali",
     "wof:parent_id":890462393,
     "wof:placetype":"locality",

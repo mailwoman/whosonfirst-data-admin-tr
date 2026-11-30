@@ -26,6 +26,12 @@
     "lbl:bbox":"35.38513,41.05223,35.42513,41.09223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463141722215: \"a232faa8-b05b-409f-9593-a4f3985cbf48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697862
+        "gn:id":7697862,
+        "ovtr:id":"a232faa8-b05b-409f-9593-a4f3985cbf48"
     },
     "wof:country":"TR",
     "wof:geomhash":"f32d4813048ead830edaf95a948b389d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259500031,
-    "wof:lastmodified":1566587410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basfaki",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

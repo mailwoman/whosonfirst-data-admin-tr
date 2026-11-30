@@ -26,6 +26,12 @@
     "lbl:bbox":"28.89887,39.71904,28.93887,39.75904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197484905642: \"4323e1a1-4e25-4c5f-b8ce-2b4c2018c16e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522456
+        "gn:id":8522456,
+        "ovtr:id":"4323e1a1-4e25-4c5f-b8ce-2b4c2018c16e"
     },
     "wof:country":"TR",
     "wof:geomhash":"395be07ef84c522ed662760a15960666",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326901997,
-    "wof:lastmodified":1566582031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hemsehriler",
     "wof:parent_id":1108709409,
     "wof:placetype":"locality",

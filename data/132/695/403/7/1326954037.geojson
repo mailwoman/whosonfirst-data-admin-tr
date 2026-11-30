@@ -26,6 +26,12 @@
     "lbl:bbox":"35.5871,41.09748,35.6271,41.13748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934796916877: \"15f966f6-3bbf-4f6a-810d-566ab2e368e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7699390
+        "gn:id":7699390,
+        "ovtr:id":"15f966f6-3bbf-4f6a-810d-566ab2e368e5"
     },
     "wof:country":"TR",
     "wof:geomhash":"10d95082913a1f28ffd9209dc54f381e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326954037,
-    "wof:lastmodified":1566581733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tekkekiran",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

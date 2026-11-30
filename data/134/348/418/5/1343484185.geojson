@@ -26,6 +26,12 @@
     "lbl:bbox":"34.85102,41.34083,34.89102,41.38083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127724114699: \"f964a613-75f9-494c-9b2d-5593926b3edd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744850
+        "gn:id":744850,
+        "ovtr:id":"f964a613-75f9-494c-9b2d-5593926b3edd"
     },
     "wof:country":"TR",
     "wof:geomhash":"9347493f4cba6e80c40620b424e6ae56",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343484185,
-    "wof:lastmodified":1566582438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariarim",
     "wof:parent_id":890461103,
     "wof:placetype":"locality",

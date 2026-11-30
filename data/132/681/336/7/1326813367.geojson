@@ -26,6 +26,12 @@
     "lbl:bbox":"32.23056,40.75352,32.27056,40.79352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112563327581: \"d476c841-1adc-4254-8981-f41f63adadc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195563
+        "gn:id":8195563,
+        "ovtr:id":"d476c841-1adc-4254-8981-f41f63adadc5"
     },
     "wof:country":"TR",
     "wof:geomhash":"9068a4986a068202bc6324ad849204be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326813367,
-    "wof:lastmodified":1566581616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangallar",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

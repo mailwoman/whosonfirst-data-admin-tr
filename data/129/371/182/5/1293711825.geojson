@@ -26,6 +26,12 @@
     "lbl:bbox":"34.29393,38.77078,34.33393,38.81078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417982962740: \"f330e80f-dd38-4c78-8923-ade4fa4371ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315029
+        "gn:id":315029,
+        "ovtr:id":"f330e80f-dd38-4c78-8923-ade4fa4371ff"
     },
     "wof:country":"TR",
     "wof:geomhash":"12ec859089fc1bef00d8ce816872c38f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293711825,
-    "wof:lastmodified":1566583323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakiusagi",
     "wof:parent_id":890460575,
     "wof:placetype":"locality",

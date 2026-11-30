@@ -26,6 +26,12 @@
     "lbl:bbox":"36.469,36.21734,36.509,36.25734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861128678126: \"c06fa251-67ad-4e98-94d0-6b407fc2c617\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321977
+        "gn:id":321977,
+        "ovtr:id":"c06fa251-67ad-4e98-94d0-6b407fc2c617"
     },
     "wof:country":"TR",
     "wof:geomhash":"f7ad3a45b7054382a033445268e15d53",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276360167,
-    "wof:lastmodified":1566584253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Besarslan",
     "wof:parent_id":890462851,
     "wof:placetype":"locality",

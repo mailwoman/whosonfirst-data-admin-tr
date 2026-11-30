@@ -26,6 +26,12 @@
     "lbl:bbox":"28.35338,38.75787,28.39338,38.79787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263960851122: \"cd52c1b7-369e-422b-8d92-36725fb5ea69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9993897
+        "gn:id":9993897,
+        "ovtr:id":"cd52c1b7-369e-422b-8d92-36725fb5ea69"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e86df6ffd163837a4cdbf4eab0369aa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344181789,
-    "wof:lastmodified":1566582740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dogusoren",
     "wof:parent_id":1108709691,
     "wof:placetype":"locality",

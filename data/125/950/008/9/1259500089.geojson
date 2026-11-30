@@ -26,6 +26,12 @@
     "lbl:bbox":"35.94213,39.94588,35.98213,39.98588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193390977610: \"c693d444-b4b6-402a-8963-285b47690647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315668
+        "gn:id":315668,
+        "ovtr:id":"c693d444-b4b6-402a-8963-285b47690647"
     },
     "wof:country":"TR",
     "wof:geomhash":"eb5f02efbe2931b3259adf3b966ed6c2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259500089,
-    "wof:lastmodified":1566587397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmaliutugu",
     "wof:parent_id":1108709609,
     "wof:placetype":"locality",

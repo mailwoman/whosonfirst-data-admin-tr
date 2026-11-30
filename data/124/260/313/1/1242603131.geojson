@@ -26,6 +26,12 @@
     "lbl:bbox":"33.13573,38.40923,33.17573,38.44923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788148027310: \"ee6bea1f-5c10-42a1-8197-06c67773ace8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299655
+        "gn:id":299655,
+        "ovtr:id":"ee6bea1f-5c10-42a1-8197-06c67773ace8"
     },
     "wof:country":"TR",
     "wof:geomhash":"80e1c90b0db6d92d26f947137f2fb897",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242603131,
-    "wof:lastmodified":1566586804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taspinar",
     "wof:parent_id":890460979,
     "wof:placetype":"locality",

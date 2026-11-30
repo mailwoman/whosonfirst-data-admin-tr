@@ -26,6 +26,12 @@
     "lbl:bbox":"34.79431,39.5951,34.83431,39.6351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943512362800: \"5c419af7-aa8f-44f8-bd80-03e0de4d0532\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305942
+        "gn:id":305942,
+        "ovtr:id":"5c419af7-aa8f-44f8-bd80-03e0de4d0532"
     },
     "wof:country":"TR",
     "wof:geomhash":"406a122ca547f94e422f1a72912daeb0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242794409,
-    "wof:lastmodified":1566587021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukincirli",
     "wof:parent_id":890461885,
     "wof:placetype":"locality",

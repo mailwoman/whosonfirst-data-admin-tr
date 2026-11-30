@@ -26,6 +26,12 @@
     "lbl:bbox":"38.2346,37.64206,38.2746,37.68206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843292149436: \"0d197a84-ab4a-42e2-a577-4e021d45d88a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313075
+        "gn:id":313075,
+        "ovtr:id":"0d197a84-ab4a-42e2-a577-4e021d45d88a"
     },
     "wof:country":"TR",
     "wof:geomhash":"0c756ae6685e3126caf2f7d6a0bb1199",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226145041,
-    "wof:lastmodified":1566587902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihalil",
     "wof:parent_id":890460579,
     "wof:placetype":"locality",

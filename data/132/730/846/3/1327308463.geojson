@@ -26,6 +26,12 @@
     "lbl:bbox":"34.60527,40.97212,34.64527,41.01212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943561492459: \"5415591a-96bc-4059-ac3f-bf383d004157\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8307012
+        "gn:id":8307012,
+        "ovtr:id":"5415591a-96bc-4059-ac3f-bf383d004157"
     },
     "wof:country":"TR",
     "wof:geomhash":"77e2010017d88706c0d30b7b1c82d5b1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327308463,
-    "wof:lastmodified":1566581552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovaciksuyu",
     "wof:parent_id":1108709785,
     "wof:placetype":"locality",

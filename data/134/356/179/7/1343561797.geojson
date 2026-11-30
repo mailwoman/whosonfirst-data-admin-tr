@@ -26,6 +26,12 @@
     "lbl:bbox":"30.32472,38.71134,30.36472,38.75134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850108795542: \"cefabd5c-f1fa-472f-9a76-4ea1b4fede49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8229853
+        "gn:id":8229853,
+        "ovtr:id":"cefabd5c-f1fa-472f-9a76-4ea1b4fede49"
     },
     "wof:country":"TR",
     "wof:geomhash":"1bae1d33c88180148b67c5cc55b46650",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343561797,
-    "wof:lastmodified":1566582599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilicaslan",
     "wof:parent_id":1108709887,
     "wof:placetype":"locality",

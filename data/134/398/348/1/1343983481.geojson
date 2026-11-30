@@ -26,6 +26,12 @@
     "lbl:bbox":"27.98868,37.3865,28.02868,37.4265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625264757839: \"a35c9c38-1320-413d-93ff-5d9e356b438f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10254115
+        "gn:id":10254115,
+        "ovtr:id":"a35c9c38-1320-413d-93ff-5d9e356b438f"
     },
     "wof:country":"TR",
     "wof:geomhash":"4d58cbe1b413e29af3f60892e9032587",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343983481,
-    "wof:lastmodified":1566582224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirik",
     "wof:parent_id":890462539,
     "wof:placetype":"locality",

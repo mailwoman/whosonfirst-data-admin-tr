@@ -26,6 +26,12 @@
     "lbl:bbox":"33.773,39.85884,33.813,39.89884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563840164620: \"d9970130-d034-40dd-b2e3-d02b4181cf01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307549
+        "gn:id":307549,
+        "ovtr:id":"d9970130-d034-40dd-b2e3-d02b4181cf01"
     },
     "wof:country":"TR",
     "wof:geomhash":"bbb566e80282bdb63f8e3616fc419d60",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276674821,
-    "wof:lastmodified":1566583864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirlangic",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

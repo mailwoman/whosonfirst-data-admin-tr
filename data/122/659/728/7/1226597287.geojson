@@ -26,6 +26,12 @@
     "lbl:bbox":"27.43393,38.49996,27.47393,38.53996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995198097984: \"4529da1e-39f7-40ae-9716-43f04457a0d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321326
+        "gn:id":321326,
+        "ovtr:id":"4529da1e-39f7-40ae-9716-43f04457a0d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"1030266e47dd292fb88a21e74fb5343e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226597287,
-    "wof:lastmodified":1566587772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bespinar",
     "wof:parent_id":890464235,
     "wof:placetype":"locality",

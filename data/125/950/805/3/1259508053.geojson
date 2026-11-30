@@ -26,6 +26,12 @@
     "lbl:bbox":"28.99823,38.51168,29.03823,38.55168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822488387256: \"739863df-20eb-4d0a-ab20-67014bb1de0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10136822
+        "gn:id":10136822,
+        "ovtr:id":"739863df-20eb-4d0a-ab20-67014bb1de0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"e794a2d8f110cd1e28655bcb71f79949",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259508053,
-    "wof:lastmodified":1566587399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciserifler",
     "wof:parent_id":1108709467,
     "wof:placetype":"locality",

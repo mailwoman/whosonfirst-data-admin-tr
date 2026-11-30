@@ -26,6 +26,12 @@
     "lbl:bbox":"34.54667,41.89667,34.58667,41.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280488007521: \"59394907-c078-4eca-893d-ae91344cf948\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751707
+        "gn:id":751707,
+        "ovtr:id":"59394907-c078-4eca-893d-ae91344cf948"
     },
     "wof:country":"TR",
     "wof:geomhash":"715afbe0bba54440f9dd40cc7e2c1e87",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226059347,
-    "wof:lastmodified":1566587693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikoy",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

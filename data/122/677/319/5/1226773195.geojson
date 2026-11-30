@@ -26,6 +26,12 @@
     "lbl:bbox":"34.76922,39.67686,34.80922,39.71686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286170065392: \"1bd8066d-0b0f-493c-9d3e-79c754585d40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321942
+        "gn:id":321942,
+        "ovtr:id":"1bd8066d-0b0f-493c-9d3e-79c754585d40"
     },
     "wof:country":"TR",
     "wof:geomhash":"f3ecf17febb6e508d9547d401ab348ab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226773195,
-    "wof:lastmodified":1566588018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basinayayla",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

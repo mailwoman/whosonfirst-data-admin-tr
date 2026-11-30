@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42805,36.75058,36.46805,36.79058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615219338483: \"b24f5bd0-960c-435b-8273-be4d85ed1827\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323702
+        "gn:id":323702,
+        "ovtr:id":"b24f5bd0-960c-435b-8273-be4d85ed1827"
     },
     "wof:country":"TR",
     "wof:geomhash":"0265bd574ec4b3983a68773016d0fe0c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276359355,
-    "wof:lastmodified":1566583899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arapliusagi",
     "wof:parent_id":1108709575,
     "wof:placetype":"locality",

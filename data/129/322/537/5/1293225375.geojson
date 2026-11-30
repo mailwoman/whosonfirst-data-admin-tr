@@ -26,6 +26,12 @@
     "lbl:bbox":"32.20449,41.36633,32.24449,41.40633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683148199400: \"ea2e7f77-7806-4af8-a68e-c45b05294e5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743072
+        "gn:id":743072,
+        "ovtr:id":"ea2e7f77-7806-4af8-a68e-c45b05294e5b"
     },
     "wof:country":"TR",
     "wof:geomhash":"48e8560bcbf43e3ba7552d767435d0ce",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293225375,
-    "wof:lastmodified":1566583369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilbel",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

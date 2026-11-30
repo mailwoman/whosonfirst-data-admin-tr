@@ -26,6 +26,12 @@
     "lbl:bbox":"32.20874,41.22539,32.24874,41.26539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213331334465: \"2f366d6d-6a74-45b6-afec-9f19a91451f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743766
+        "gn:id":743766,
+        "ovtr:id":"2f366d6d-6a74-45b6-afec-9f19a91451f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"9013f63e756c919c8d3838fac1ce052c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259809049,
-    "wof:lastmodified":1566587519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayaarkasi",
     "wof:parent_id":1108709987,
     "wof:placetype":"locality",

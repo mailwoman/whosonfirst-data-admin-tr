@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03357,37.08886,36.07357,37.12886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424757353546: \"acc74368-6523-4308-96bd-67eecc19fcec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7649277
+        "gn:id":7649277,
+        "ovtr:id":"acc74368-6523-4308-96bd-67eecc19fcec"
     },
     "wof:country":"TR",
     "wof:geomhash":"5912668cad2d5e336ede6daf6b60d8a4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293415563,
-    "wof:lastmodified":1566583210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarli",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

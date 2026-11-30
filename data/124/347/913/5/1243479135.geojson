@@ -26,6 +26,12 @@
     "lbl:bbox":"33.85038,40.26469,33.89038,40.30469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635794389320: \"79d33dc7-55be-4fd1-98a7-0aafd763653a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744194
+        "gn:id":744194,
+        "ovtr:id":"79d33dc7-55be-4fd1-98a7-0aafd763653a"
     },
     "wof:country":"TR",
     "wof:geomhash":"bd993b5fd2be36c6aed75fd00932fee6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243479135,
-    "wof:lastmodified":1566586878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karalli",
     "wof:parent_id":890461515,
     "wof:placetype":"locality",

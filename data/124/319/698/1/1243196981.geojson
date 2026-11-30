@@ -26,6 +26,12 @@
     "lbl:bbox":"27.78528,41.42528,27.82528,41.46528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691318051795: \"0634bbef-2d19-442e-9dc2-d43eae0118da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737113
+        "gn:id":737113,
+        "ovtr:id":"0634bbef-2d19-442e-9dc2-d43eae0118da"
     },
     "wof:country":"TR",
     "wof:geomhash":"1bbc3ed09bdd50bac137ed9ecfb01d87",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243196981,
-    "wof:lastmodified":1566587182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuvali",
     "wof:parent_id":1108709857,
     "wof:placetype":"locality",

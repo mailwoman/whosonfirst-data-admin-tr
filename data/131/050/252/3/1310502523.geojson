@@ -26,6 +26,12 @@
     "lbl:bbox":"30.21058,38.22088,30.25058,38.26088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203179948532: \"f6575d59-b6c8-49af-9d90-ba57db8b7dcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8227230
+        "gn:id":8227230,
+        "ovtr:id":"f6575d59-b6c8-49af-9d90-ba57db8b7dcb"
     },
     "wof:country":"TR",
     "wof:geomhash":"35b0572914953a62d98a72c8f483224c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310502523,
-    "wof:lastmodified":1566585755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenibelkavak",
     "wof:parent_id":1108709607,
     "wof:placetype":"locality",

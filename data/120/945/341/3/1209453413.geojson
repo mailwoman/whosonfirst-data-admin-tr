@@ -26,6 +26,12 @@
     "lbl:bbox":"36.21757,38.64551,36.25757,38.68551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536909261339: \"004b7ddb-b256-4097-b749-1640ad574981\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307213
+        "gn:id":307213,
+        "ovtr:id":"004b7ddb-b256-4097-b749-1640ad574981"
     },
     "wof:country":"TR",
     "wof:geomhash":"c70b6ba0b7f9a058b764dd183c1d032a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209453413,
-    "wof:lastmodified":1566584750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilhan",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

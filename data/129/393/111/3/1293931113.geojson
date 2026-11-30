@@ -26,6 +26,12 @@
     "lbl:bbox":"30.91293,40.01005,30.95293,40.05005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492825793323: \"ecfe7092-ee1a-4dfd-86e7-f97cf020a62b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740358
+        "gn:id":740358,
+        "ovtr:id":"ecfe7092-ee1a-4dfd-86e7-f97cf020a62b"
     },
     "wof:country":"TR",
     "wof:geomhash":"7d1a0018176e0b4c58ff9ad373e61d4c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293931113,
-    "wof:lastmodified":1566583488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakaryakaracaoren",
     "wof:parent_id":890464103,
     "wof:placetype":"locality",

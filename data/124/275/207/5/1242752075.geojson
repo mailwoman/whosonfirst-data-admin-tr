@@ -26,6 +26,12 @@
     "lbl:bbox":"29.33727,36.95014,29.37727,36.99014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385288249464: \"0b8807dd-6d59-4aee-8cee-a3f9bff5454c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324668
+        "gn:id":324668,
+        "ovtr:id":"0b8807dd-6d59-4aee-8cee-a3f9bff5454c"
     },
     "wof:country":"TR",
     "wof:geomhash":"e0344ace38480509c94aaa1ac1d286bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242752075,
-    "wof:lastmodified":1566586763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arikaya",
     "wof:parent_id":1108710015,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.56114,39.34898,39.60114,39.38898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168988582497: \"30dce4db-f863-4540-8de1-1c4d7d4c08d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297767
+        "gn:id":297767,
+        "ovtr:id":"30dce4db-f863-4540-8de1-1c4d7d4c08d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"c9894042c9f0a550a82652a9a15d0003",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360110265,
-    "wof:lastmodified":1566585932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yamanlar",
     "wof:parent_id":1108709791,
     "wof:placetype":"locality",

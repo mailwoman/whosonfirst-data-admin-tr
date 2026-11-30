@@ -26,6 +26,12 @@
     "lbl:bbox":"29.60944,36.94444,29.64944,36.98444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860139498499: \"64961f2d-fa18-4abf-8085-b7996ec00634\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309803
+        "gn:id":309803,
+        "ovtr:id":"64961f2d-fa18-4abf-8085-b7996ec00634"
     },
     "wof:country":"TR",
     "wof:geomhash":"9747bbb48ae2aaad30bb3cbcb0d8075a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310623943,
-    "wof:lastmodified":1566585523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karahasantasi",
     "wof:parent_id":890462845,
     "wof:placetype":"locality",

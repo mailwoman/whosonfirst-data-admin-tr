@@ -26,6 +26,12 @@
     "lbl:bbox":"32.9941,38.17101,33.0341,38.21101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224791133152: \"ea0e6a99-983a-417e-855f-44be5768bf44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312965
+        "gn:id":312965,
+        "ovtr:id":"ea0e6a99-983a-417e-855f-44be5768bf44"
     },
     "wof:country":"TR",
     "wof:geomhash":"3d9dc4997351ca69817ee889126dcaa9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310518169,
-    "wof:lastmodified":1566585785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacinuman",
     "wof:parent_id":890463075,
     "wof:placetype":"locality",

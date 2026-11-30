@@ -26,6 +26,12 @@
     "lbl:bbox":"34.21179,38.4318,34.25179,38.4718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650231489373: \"1473e727-76b6-431b-b6c7-85b527af1129\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301859
+        "gn:id":301859,
+        "ovtr:id":"1473e727-76b6-431b-b6c7-85b527af1129"
     },
     "wof:country":"TR",
     "wof:geomhash":"c38b3106ab42a8a0ef6882cc4b0adbdb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360101649,
-    "wof:lastmodified":1566585959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saratli",
     "wof:parent_id":890462201,
     "wof:placetype":"locality",

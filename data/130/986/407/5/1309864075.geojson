@@ -26,6 +26,12 @@
     "lbl:bbox":"26.16132,40.62864,26.20132,40.66864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644172287530: \"770e30d5-bae0-45ac-9229-b54f34fa99db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742373
+        "gn:id":742373,
+        "ovtr:id":"770e30d5-bae0-45ac-9229-b54f34fa99db"
     },
     "wof:country":"TR",
     "wof:geomhash":"dcf66e6e5a90fe6d02b9e210dc939931",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309864075,
-    "wof:lastmodified":1566586196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukevren",
     "wof:parent_id":1108709483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.99203,39.89598,27.03203,39.93598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082064735299: \"45019aa4-88c3-4285-a40d-61f0b0e218ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303015
+        "gn:id":303015,
+        "ovtr:id":"45019aa4-88c3-4285-a40d-61f0b0e218ac"
     },
     "wof:country":"TR",
     "wof:geomhash":"c5adb8652aeb8984ab0025282a4a3c90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293268155,
-    "wof:lastmodified":1566583645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozancik",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

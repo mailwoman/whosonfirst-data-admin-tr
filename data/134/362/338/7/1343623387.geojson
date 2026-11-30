@@ -26,6 +26,12 @@
     "lbl:bbox":"34.82449,40.54698,34.86449,40.58698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088317872987: \"8a758950-a078-4eb9-a294-b5354a3f10c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7745268
+        "gn:id":7745268,
+        "ovtr:id":"8a758950-a078-4eb9-a294-b5354a3f10c8"
     },
     "wof:country":"TR",
     "wof:geomhash":"fa31caf9bbe7c6eedad6b667453d7a48",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343623387,
-    "wof:lastmodified":1566582205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altinbas",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

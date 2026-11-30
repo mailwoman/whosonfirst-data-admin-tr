@@ -26,6 +26,12 @@
     "lbl:bbox":"40.71333,39.61333,40.75333,39.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300486627519: \"bf09e6ed-55a8-4564-a54b-494227c6198e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296348
+        "gn:id":296348,
+        "ovtr:id":"bf09e6ed-55a8-4564-a54b-494227c6198e"
     },
     "wof:country":"TR",
     "wof:geomhash":"50a6ef98fa74d1ab8f037c6ee4b338cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225802121,
-    "wof:lastmodified":1566587834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikarinkes",
     "wof:parent_id":1108710031,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.67914,40.31832,34.71914,40.35832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342515193351: \"d4bab2dc-5e14-47db-8fea-d531dce9cf83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7745840
+        "gn:id":7745840,
+        "ovtr:id":"d4bab2dc-5e14-47db-8fea-d531dce9cf83"
     },
     "wof:country":"TR",
     "wof:geomhash":"3ec703076a8929facb7697c0931b410b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276629595,
-    "wof:lastmodified":1566584224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiranlik",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

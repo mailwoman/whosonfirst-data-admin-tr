@@ -26,6 +26,12 @@
     "lbl:bbox":"36.91552,41.2576,36.95552,41.2976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204929382150: \"a17bc7d1-fad4-4984-945f-26215e19fea4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7701152
+        "gn:id":7701152,
+        "ovtr:id":"a17bc7d1-fad4-4984-945f-26215e19fea4"
     },
     "wof:country":"TR",
     "wof:geomhash":"1613f5632328f9566c3d14a6b82b4b21",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343875057,
-    "wof:lastmodified":1566582806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golyazi",
     "wof:parent_id":890462731,
     "wof:placetype":"locality",

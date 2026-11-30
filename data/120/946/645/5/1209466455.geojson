@@ -26,6 +26,12 @@
     "lbl:bbox":"34.17289,41.07758,34.21289,41.11758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628672286518: \"7d87f659-85ac-4977-bbfd-70c546d52677\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749516
+        "gn:id":749516,
+        "ovtr:id":"7d87f659-85ac-4977-bbfd-70c546d52677"
     },
     "wof:country":"TR",
     "wof:geomhash":"352b531ad2544ca4b853d3ff9fc7f322",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209466455,
-    "wof:lastmodified":1566584449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caybasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

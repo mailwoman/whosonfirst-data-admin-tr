@@ -26,6 +26,12 @@
     "lbl:bbox":"40.44667,39.59667,40.48667,39.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170551820903: \"0c1a83a3-8395-4433-8c0a-60030d471036\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323079
+        "gn:id":323079,
+        "ovtr:id":"0c1a83a3-8395-4433-8c0a-60030d471036"
     },
     "wof:country":"TR",
     "wof:geomhash":"d500013cef61c4f06c37b5c2ef20c1fc",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209683595,
-    "wof:lastmodified":1566584557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aslancayiri",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.94213,40.89348,30.98213,40.93348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461576808266: \"3e460b7f-8005-4136-8b36-f89401ad4f0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140623
+        "gn:id":8140623,
+        "ovtr:id":"3e460b7f-8005-4136-8b36-f89401ad4f0f"
     },
     "wof:country":"TR",
     "wof:geomhash":"250f9f4d7ff320526bce807732f2edfa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276460339,
-    "wof:lastmodified":1566584149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Subasi",
     "wof:parent_id":890464119,
     "wof:placetype":"locality",

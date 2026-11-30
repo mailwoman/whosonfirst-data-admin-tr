@@ -26,6 +26,12 @@
     "lbl:bbox":"34.75372,39.03049,34.79372,39.07049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782651767608: \"57cca393-a785-4b9e-a94f-9a6b2e06d2e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308699
+        "gn:id":308699,
+        "ovtr:id":"57cca393-a785-4b9e-a94f-9a6b2e06d2e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"c653ca346897bd4bf7a976af206bf4b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226267477,
-    "wof:lastmodified":1566587618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayaalti",
     "wof:parent_id":890460573,
     "wof:placetype":"locality",

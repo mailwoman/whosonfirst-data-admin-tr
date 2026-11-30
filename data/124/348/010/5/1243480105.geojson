@@ -26,6 +26,12 @@
     "lbl:bbox":"38.09824,39.88361,38.13824,39.92361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867614392240: \"dab428b0-0f40-4a91-886a-171452c17139\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7583692
+        "gn:id":7583692,
+        "ovtr:id":"dab428b0-0f40-4a91-886a-171452c17139"
     },
     "wof:country":"TR",
     "wof:geomhash":"4f62dfe8292851c1878d64b2e23f27f2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243480105,
-    "wof:lastmodified":1566586844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariculha",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

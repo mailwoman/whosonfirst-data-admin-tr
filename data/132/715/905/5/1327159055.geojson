@@ -26,6 +26,12 @@
     "lbl:bbox":"33.9993,40.52371,34.0393,40.56371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139966519397: \"cf90bc55-4e1b-4623-93a0-074bd5b503e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7929453
+        "gn:id":7929453,
+        "ovtr:id":"cf90bc55-4e1b-4623-93a0-074bd5b503e4"
     },
     "wof:country":"TR",
     "wof:geomhash":"da963726931333fdb34e260954ef6ee8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327159055,
-    "wof:lastmodified":1566581812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agzibuyuk",
     "wof:parent_id":1108709731,
     "wof:placetype":"locality",

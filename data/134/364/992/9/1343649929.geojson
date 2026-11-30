@@ -26,6 +26,12 @@
     "lbl:bbox":"27.91105,39.56258,27.95105,39.60258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141517098514: \"5bc903cc-1340-4b76-9484-76665f37aae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305987
+        "gn:id":305987,
+        "ovtr:id":"5bc903cc-1340-4b76-9484-76665f37aae3"
     },
     "wof:country":"TR",
     "wof:geomhash":"c4444b1b0039caf0ce24605d2ab5f43e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343649929,
-    "wof:lastmodified":1566582285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostanli",
     "wof:parent_id":890462339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.23125,41.50622,35.27125,41.54622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279870673084: \"206bb9d0-0681-4568-8bcf-bf707c8be427\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7737562
+        "gn:id":7737562,
+        "ovtr:id":"206bb9d0-0681-4568-8bcf-bf707c8be427"
     },
     "wof:country":"TR",
     "wof:geomhash":"91302bd5aef55f001c9c63466d24c5c8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276998059,
-    "wof:lastmodified":1566584188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkizlik",
     "wof:parent_id":890461093,
     "wof:placetype":"locality",

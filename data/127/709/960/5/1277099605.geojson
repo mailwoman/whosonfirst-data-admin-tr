@@ -26,6 +26,12 @@
     "lbl:bbox":"40.87223,41.09934,40.91223,41.13934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865074379472: \"1963124e-84bd-4e12-85f8-1a15cd47621c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747562
+        "gn:id":747562,
+        "ovtr:id":"1963124e-84bd-4e12-85f8-1a15cd47621c"
     },
     "wof:country":"TR",
     "wof:geomhash":"0f8a877a09a8e0db29bea7bda76768d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277099605,
-    "wof:lastmodified":1566583691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmalik",
     "wof:parent_id":890462431,
     "wof:placetype":"locality",

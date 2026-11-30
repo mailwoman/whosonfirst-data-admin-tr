@@ -26,6 +26,12 @@
     "lbl:bbox":"32.58889,38.93306,32.62889,38.97306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333761960263: \"aa160851-30b4-43eb-8e8c-34dc34f1b38b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320292
+        "gn:id":320292,
+        "ovtr:id":"aa160851-30b4-43eb-8e8c-34dc34f1b38b"
     },
     "wof:country":"TR",
     "wof:geomhash":"62fc43c6a185a083e7aa98f07bf6ab0c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327247961,
-    "wof:lastmodified":1566581829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukbeskavak",
     "wof:parent_id":890460979,
     "wof:placetype":"locality",

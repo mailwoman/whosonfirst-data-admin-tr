@@ -26,6 +26,12 @@
     "lbl:bbox":"35.22528,39.84111,35.26528,39.88111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976662785166: \"99284c16-bc6c-4321-af3f-2b34244f5a31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320181
+        "gn:id":320181,
+        "ovtr:id":"99284c16-bc6c-4321-af3f-2b34244f5a31"
     },
     "wof:country":"TR",
     "wof:geomhash":"ef324161fd45eecc2bc00155db90baf5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293115261,
-    "wof:lastmodified":1566583569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkisla",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.46286,40.78883,32.50286,40.82883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737300164827: \"87b597aa-39e1-4f57-aef7-0c2b085caacf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195988
+        "gn:id":8195988,
+        "ovtr:id":"87b597aa-39e1-4f57-aef7-0c2b085caacf"
     },
     "wof:country":"TR",
     "wof:geomhash":"c0a5f730caf7e404eb6d912fabda0e0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327404297,
-    "wof:lastmodified":1566581783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiorenbasi",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

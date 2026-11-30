@@ -26,6 +26,12 @@
     "lbl:bbox":"36.30116,40.63377,36.34116,40.67377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319993839809: \"96d50d8c-69e4-41a9-8cac-4042e9181e18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10351053
+        "gn:id":10351053,
+        "ovtr:id":"96d50d8c-69e4-41a9-8cac-4042e9181e18"
     },
     "wof:country":"TR",
     "wof:geomhash":"b618e842fda85a057b341dd4b9d93bfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343659891,
-    "wof:lastmodified":1566582205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tekpinar",
     "wof:parent_id":890461583,
     "wof:placetype":"locality",

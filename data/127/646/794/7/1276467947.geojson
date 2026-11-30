@@ -26,6 +26,12 @@
     "lbl:bbox":"28.84434,38.47045,28.88434,38.51045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482394852911: \"bbc74b59-687e-4c0c-8809-2c6c1f7fe879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10002680
+        "gn:id":10002680,
+        "ovtr:id":"bbc74b59-687e-4c0c-8809-2c6c1f7fe879"
     },
     "wof:country":"TR",
     "wof:geomhash":"94c39735637c40d428aa615d9e89a1d2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276467947,
-    "wof:lastmodified":1566584139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salvarli",
     "wof:parent_id":1108709467,
     "wof:placetype":"locality",

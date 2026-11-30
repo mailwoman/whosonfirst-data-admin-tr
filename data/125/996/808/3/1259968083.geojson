@@ -26,6 +26,12 @@
     "lbl:bbox":"27.12889,39.37972,27.16889,39.41972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517557708591: \"cb49f641-10b2-41bf-8f64-3a66602e8b93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309927
+        "gn:id":309927,
+        "ovtr:id":"cb49f641-10b2-41bf-8f64-3a66602e8b93"
     },
     "wof:country":"TR",
     "wof:geomhash":"1ace249bc2da5f2ed6555cea3662b47c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259968083,
-    "wof:lastmodified":1566587223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karadereguzlesi",
     "wof:parent_id":890464587,
     "wof:placetype":"locality",

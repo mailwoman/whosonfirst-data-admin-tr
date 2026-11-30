@@ -26,6 +26,12 @@
     "lbl:bbox":"29.4972,39.79283,29.5372,39.83283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832361092297: \"a8c945a4-4fd3-4f05-9c78-00d3f13bda7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306050
+        "gn:id":306050,
+        "ovtr:id":"a8c945a4-4fd3-4f05-9c78-00d3f13bda7b"
     },
     "wof:country":"TR",
     "wof:geomhash":"c167821438e7c3f91b7faf9ec04dbf45",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243092235,
-    "wof:lastmodified":1566586647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Domanic Kozluca",
     "wof:parent_id":1108709455,
     "wof:placetype":"locality",

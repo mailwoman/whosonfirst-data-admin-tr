@@ -26,6 +26,12 @@
     "lbl:bbox":"34.63901,39.60238,34.67901,39.64238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611050874344: \"38e88d8e-87ed-44b6-a431-6e028dcdc7b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312971
+        "gn:id":312971,
+        "ovtr:id":"38e88d8e-87ed-44b6-a431-6e028dcdc7b1"
     },
     "wof:country":"TR",
     "wof:geomhash":"83510e33609b91c00381c3326b25eab7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360011083,
-    "wof:lastmodified":1566585886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacimusali",
     "wof:parent_id":1108709999,
     "wof:placetype":"locality",

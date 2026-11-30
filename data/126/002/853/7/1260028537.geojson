@@ -26,6 +26,12 @@
     "lbl:bbox":"33.31178,36.60154,33.35178,36.64154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914586859350: \"33533006-798d-497a-9073-eb9dbf3223e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318590
+        "gn:id":318590,
+        "ovtr:id":"33533006-798d-497a-9073-eb9dbf3223e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"280b5034da43a0f6111b4f347a10034e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260028537,
-    "wof:lastmodified":1566585268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydin Oglu",
     "wof:parent_id":890464447,
     "wof:placetype":"locality",

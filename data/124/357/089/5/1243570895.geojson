@@ -26,6 +26,12 @@
     "lbl:bbox":"43.54239,38.87264,43.58239,38.91264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041045091648: \"5dde49d3-bac1-4a6e-91df-e2701748766a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6969206
+        "gn:id":6969206,
+        "ovtr:id":"5dde49d3-bac1-4a6e-91df-e2701748766a"
     },
     "wof:country":"TR",
     "wof:geomhash":"3ef735c284d6c3540dd87b34e5486cc9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243570895,
-    "wof:lastmodified":1566586936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagitasoglu",
     "wof:parent_id":890462703,
     "wof:placetype":"locality",

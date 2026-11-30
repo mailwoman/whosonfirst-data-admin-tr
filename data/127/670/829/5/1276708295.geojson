@@ -26,6 +26,12 @@
     "lbl:bbox":"30.35924,39.71027,30.39924,39.75027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871229361764: \"1f6b18fe-0be6-4f64-9bde-fd7671e91ec3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324826
+        "gn:id":324826,
+        "ovtr:id":"1f6b18fe-0be6-4f64-9bde-fd7671e91ec3"
     },
     "wof:country":"TR",
     "wof:geomhash":"31dffa32ec6c6bb7d8622c8cb31279a3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276708295,
-    "wof:lastmodified":1566584167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeniakcayir",
     "wof:parent_id":1108709923,
     "wof:placetype":"locality",

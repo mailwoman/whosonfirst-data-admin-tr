@@ -26,6 +26,12 @@
     "lbl:bbox":"30.96628,40.73992,31.00628,40.77992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858846682342: \"e31b4518-c287-48e1-b587-5b92d375a77b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140690
+        "gn:id":8140690,
+        "ovtr:id":"e31b4518-c287-48e1-b587-5b92d375a77b"
     },
     "wof:country":"TR",
     "wof:geomhash":"6af279d4ec09601657572a4541c88055",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242987295,
-    "wof:lastmodified":1566587054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taslik",
     "wof:parent_id":1108709529,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.13265,39.85536,37.17265,39.89536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041025895193: \"eff4d2c7-96c1-4fa0-99fa-dafa577bd924\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314987
+        "gn:id":314987,
+        "ovtr:id":"eff4d2c7-96c1-4fa0-99fa-dafa577bd924"
     },
     "wof:country":"TR",
     "wof:geomhash":"af015c1b45b3a1370ff45f24e739abbd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259905467,
-    "wof:lastmodified":1566587269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Onbaslar",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

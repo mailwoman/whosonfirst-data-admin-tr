@@ -26,6 +26,12 @@
     "lbl:bbox":"27.31678,39.30096,27.35678,39.34096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891651573854: \"ba330a96-1085-4abe-aa34-89d7b518c3b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307700
+        "gn:id":307700,
+        "ovtr:id":"ba330a96-1085-4abe-aa34-89d7b518c3b2"
     },
     "wof:country":"TR",
     "wof:geomhash":"126313e454946206aa066809b0f6a5b2",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209555599,
-    "wof:lastmodified":1566584396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kircalar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

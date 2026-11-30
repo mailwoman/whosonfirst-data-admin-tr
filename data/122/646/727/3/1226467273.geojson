@@ -26,6 +26,12 @@
     "lbl:bbox":"35.09667,37.19667,35.13667,37.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548927943103: \"9b09ef04-0da5-4599-8d41-12d3f1b69bc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322853
+        "gn:id":322853,
+        "ovtr:id":"9b09ef04-0da5-4599-8d41-12d3f1b69bc4"
     },
     "wof:country":"TR",
     "wof:geomhash":"fe9c66222d7750448c3de73e02ef0e88",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467273,
-    "wof:lastmodified":1566587990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayakkif",
     "wof:parent_id":890461559,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.75278,37.4787,34.79278,37.5187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930796326085: \"f93ce204-90a5-40c4-a1c3-245ae5ce9c1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308866
+        "gn:id":308866,
+        "ovtr:id":"f93ce204-90a5-40c4-a1c3-245ae5ce9c1e"
     },
     "wof:country":"TR",
     "wof:geomhash":"4cfdbe5c09aafefd86e65ccd9e58159a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276359209,
-    "wof:lastmodified":1566583906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katranci",
     "wof:parent_id":1108709951,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"35.16887,40.2611,35.20887,40.3011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879941234725: \"5d1c073f-7716-4760-aee7-676c106a3097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740900
+        "gn:id":740900,
+        "ovtr:id":"5d1c073f-7716-4760-aee7-676c106a3097"
     },
     "wof:country":"TR",
     "wof:geomhash":"7c8083cebe6defe5343f7b4b68bad6eb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243032991,
-    "wof:lastmodified":1566586951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orucpinar",
     "wof:parent_id":1108709783,
     "wof:placetype":"locality",

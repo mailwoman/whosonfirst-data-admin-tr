@@ -26,6 +26,12 @@
     "lbl:bbox":"38.16291,40.68538,38.20291,40.72538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212049156267: \"912a8b1b-3f32-45e0-babb-0330771c4a84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7573845
+        "gn:id":7573845,
+        "ovtr:id":"912a8b1b-3f32-45e0-babb-0330771c4a84"
     },
     "wof:country":"TR",
     "wof:geomhash":"40fac40fdf9db0ce29b2816293959ae2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309756813,
-    "wof:lastmodified":1566586180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tokmaden",
     "wof:parent_id":890461847,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.52415,40.85862,33.56415,40.89862",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229977932936: \"d4a208fb-f495-4847-943d-469537c1f971\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740426
+        "gn:id":740426,
+        "ovtr:id":"d4a208fb-f495-4847-943d-469537c1f971"
     },
     "wof:country":"TR",
     "wof:geomhash":"59fde38afb8fb401c90f250afe5e3f74",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209631895,
-    "wof:lastmodified":1566584360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagirlar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

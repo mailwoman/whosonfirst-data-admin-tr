@@ -26,6 +26,12 @@
     "lbl:bbox":"32.59111,39.33444,32.63111,39.37444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876006358035: \"0d50a10f-6a13-474f-9946-9b968fa9cd66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309321
+        "gn:id":309321,
+        "ovtr:id":"0d50a10f-6a13-474f-9946-9b968fa9cd66"
     },
     "wof:country":"TR",
     "wof:geomhash":"f18320feb8902a09997297fe62012f0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293124541,
-    "wof:lastmodified":1566583284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karasuleymanli",
     "wof:parent_id":890464585,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.29076,38.03506,34.33076,38.07506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441908932959: \"ef73efea-7bc8-4d39-b525-07005a6d1f0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298413
+        "gn:id":298413,
+        "ovtr:id":"ef73efea-7bc8-4d39-b525-07005a6d1f0d"
     },
     "wof:country":"TR",
     "wof:geomhash":"545490f6990df0d049a4c91af4fa2741",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193162611,
-    "wof:lastmodified":1566585031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulukisla",
     "wof:parent_id":1108709285,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.53472,40.76447,26.57472,40.80447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415099187321: \"ffc97fd4-d297-4d09-bd76-73e06a82d847\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743366
+        "gn:id":743366,
+        "ovtr:id":"ffc97fd4-d297-4d09-bd76-73e06a82d847"
     },
     "wof:country":"TR",
     "wof:geomhash":"06fa0a5961fbc2d98a9c4a215904f029",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326698791,
-    "wof:lastmodified":1566581677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilickoy",
     "wof:parent_id":890463331,
     "wof:placetype":"locality",

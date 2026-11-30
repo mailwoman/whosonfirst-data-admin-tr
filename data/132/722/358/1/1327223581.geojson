@@ -26,6 +26,12 @@
     "lbl:bbox":"41.22198,40.83913,41.26198,40.87913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318507132654: \"b217de59-6bb5-48e4-92a0-cb255b4b89aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741162
+        "gn:id":741162,
+        "ovtr:id":"b217de59-6bb5-48e4-92a0-cb255b4b89aa"
     },
     "wof:country":"TR",
     "wof:geomhash":"b645c2aeeb3a65e2da338d9c359a6d96",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327223581,
-    "wof:lastmodified":1566581754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olgunlar",
     "wof:parent_id":890461427,
     "wof:placetype":"locality",

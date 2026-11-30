@@ -26,6 +26,12 @@
     "lbl:bbox":"43.53,38.84667,43.57,38.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629621824498: \"60d60397-154a-4cd3-b6dd-df21b9441c45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323323
+        "gn:id":323323,
+        "ovtr:id":"60d60397-154a-4cd3-b6dd-df21b9441c45"
     },
     "wof:country":"TR",
     "wof:geomhash":"a23c16f280132d36976877f6677f655b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259399361,
-    "wof:lastmodified":1566587228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikalecik",
     "wof:parent_id":890462703,
     "wof:placetype":"locality",

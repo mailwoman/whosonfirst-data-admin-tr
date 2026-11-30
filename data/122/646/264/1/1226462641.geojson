@@ -26,6 +26,12 @@
     "lbl:bbox":"29.85889,36.24419,29.89889,36.28419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129214108175: \"3ebfedde-bbf4-48da-8d95-7ff288c4bdca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317540
+        "gn:id":317540,
+        "ovtr:id":"3ebfedde-bbf4-48da-8d95-7ff288c4bdca"
     },
     "wof:country":"TR",
     "wof:geomhash":"efa17a09ddec89d4284cbfd3eab44ccf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226462641,
-    "wof:lastmodified":1566587985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davazla",
     "wof:parent_id":1108709435,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.02674,41.31809,36.06674,41.35809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124798480003: \"0f1d4358-f347-4d51-8316-71d4e94338e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10829162
+        "gn:id":10829162,
+        "ovtr:id":"0f1d4358-f347-4d51-8316-71d4e94338e7"
     },
     "wof:country":"TR",
     "wof:geomhash":"09d6de4bd5cd623b556c68719ed4a44c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226467913,
-    "wof:lastmodified":1566587972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arslandami",
     "wof:parent_id":1108709305,
     "wof:placetype":"locality",

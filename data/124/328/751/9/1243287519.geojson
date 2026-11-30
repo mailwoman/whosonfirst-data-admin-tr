@@ -26,6 +26,12 @@
     "lbl:bbox":"31.62807,38.64779,31.66807,38.68779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629207657224: \"b272a170-ed0c-4c7a-8e3d-e0791d050271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322709
+        "gn:id":322709,
+        "ovtr:id":"b272a170-ed0c-4c7a-8e3d-e0791d050271"
     },
     "wof:country":"TR",
     "wof:geomhash":"58bc8caef3edaff82bbd389742bb3434",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243287519,
-    "wof:lastmodified":1566587147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayritepe",
     "wof:parent_id":890461887,
     "wof:placetype":"locality",

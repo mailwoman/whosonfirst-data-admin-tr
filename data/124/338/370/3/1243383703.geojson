@@ -26,6 +26,12 @@
     "lbl:bbox":"30.45444,37.19194,30.49444,37.23194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415169098567: \"85d88560-9ab3-468f-8e5a-657c1892c2ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322573
+        "gn:id":322573,
+        "ovtr:id":"85d88560-9ab3-468f-8e5a-657c1892c2ae"
     },
     "wof:country":"TR",
     "wof:geomhash":"5f6649dc3959eade8432f3593e81dade",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243383703,
-    "wof:lastmodified":1566586614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bademagaci",
     "wof:parent_id":1108709461,
     "wof:placetype":"locality",

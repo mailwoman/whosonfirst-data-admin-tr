@@ -26,6 +26,12 @@
     "lbl:bbox":"30.52918,40.26925,30.56918,40.30925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199419170337: \"c93100d0-51c7-416c-9090-0905fb9c2eee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8273774
+        "gn:id":8273774,
+        "ovtr:id":"c93100d0-51c7-416c-9090-0905fb9c2eee"
     },
     "wof:country":"TR",
     "wof:geomhash":"224b6bcd7fe41e1f503ddf1f1b47c5ad",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277053213,
-    "wof:lastmodified":1566583997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokceozu",
     "wof:parent_id":890463491,
     "wof:placetype":"locality",

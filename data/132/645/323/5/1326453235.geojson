@@ -26,6 +26,12 @@
     "lbl:bbox":"36.10436,39.58521,36.14436,39.62521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057917293349: \"4423b045-720b-4ec9-abe2-65660040bd77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7685440
+        "gn:id":7685440,
+        "ovtr:id":"4423b045-720b-4ec9-abe2-65660040bd77"
     },
     "wof:country":"TR",
     "wof:geomhash":"8498dabfc258f17e2112b30787cbf9c3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326453235,
-    "wof:lastmodified":1566581634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huyuklualani",
     "wof:parent_id":1108709255,
     "wof:placetype":"locality",

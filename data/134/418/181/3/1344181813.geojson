@@ -26,6 +26,12 @@
     "lbl:bbox":"37.85508,37.02716,37.89508,37.06716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775283598779: \"3b4e36ef-6feb-4e0c-8d3a-becf50c7397c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308312
+        "gn:id":308312,
+        "ovtr:id":"3b4e36ef-6feb-4e0c-8d3a-becf50c7397c"
     },
     "wof:country":"TR",
     "wof:geomhash":"eef4b57b73eb41167983e35e4752ff20",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344181813,
-    "wof:lastmodified":1566582727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belkis",
     "wof:parent_id":890461691,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.19777,38.14649,35.23777,38.18649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467221928175: \"948ae01d-bfba-4271-b442-598181fff65c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320051
+        "gn:id":320051,
+        "ovtr:id":"948ae01d-bfba-4271-b442-598181fff65c"
     },
     "wof:country":"TR",
     "wof:geomhash":"95fa361af051ea514a62474bb442c2ef",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277025145,
-    "wof:lastmodified":1566584001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cadirkaya",
     "wof:parent_id":890461717,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.39892,39.40186,31.43892,39.44186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597514553573: \"09a90633-5d0c-4def-b207-e8a41170221a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301459
+        "gn:id":301459,
+        "ovtr:id":"09a90633-5d0c-4def-b207-e8a41170221a"
     },
     "wof:country":"TR",
     "wof:geomhash":"895d7a005f0530a8b6c05829df862e44",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310352889,
-    "wof:lastmodified":1566585736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Satrankiz",
     "wof:parent_id":890460831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.72568,38.29553,30.76568,38.33553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346055171757: \"ec48d0e6-73ee-4f24-b1ac-5a9ebc84affe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8227627
+        "gn:id":8227627,
+        "ovtr:id":"ec48d0e6-73ee-4f24-b1ac-5a9ebc84affe"
     },
     "wof:country":"TR",
     "wof:geomhash":"e09f291c1ccaa16d82efce1719b92930",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327339839,
-    "wof:lastmodified":1566581875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilinckaya",
     "wof:parent_id":890463725,
     "wof:placetype":"locality",

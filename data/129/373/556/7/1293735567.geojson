@@ -26,6 +26,12 @@
     "lbl:bbox":"33.86435,41.42945,33.90435,41.46945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083308402287: \"42c507b0-53a7-4e32-af70-4287501607e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8021907
+        "gn:id":8021907,
+        "ovtr:id":"42c507b0-53a7-4e32-af70-4287501607e7"
     },
     "wof:country":"TR",
     "wof:geomhash":"331f1031eec72e56aefc4a23c35118cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293735567,
-    "wof:lastmodified":1566583588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayali",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

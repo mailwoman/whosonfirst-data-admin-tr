@@ -26,6 +26,12 @@
     "lbl:bbox":"36.12633,38.60492,36.16633,38.64492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146116763335: \"e1ea7afe-54e6-46ef-9d27-5f3d7460817a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302284
+        "gn:id":302284,
+        "ovtr:id":"e1ea7afe-54e6-46ef-9d27-5f3d7460817a"
     },
     "wof:country":"TR",
     "wof:geomhash":"e8aef43d90ad4ad93414b93f36d36872",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226701419,
-    "wof:lastmodified":1566587998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sacli",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

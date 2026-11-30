@@ -26,6 +26,12 @@
     "lbl:bbox":"35.6093,38.64133,35.6493,38.68133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601170571645: \"4033145e-6a66-4eca-aeba-57b3eb8d2f6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321987
+        "gn:id":321987,
+        "ovtr:id":"4033145e-6a66-4eca-aeba-57b3eb8d2f6e"
     },
     "wof:country":"TR",
     "wof:geomhash":"dcfdc6ad3d82ab7ac2dd97fbf718747f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327172569,
-    "wof:lastmodified":1566582110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basakpinar",
     "wof:parent_id":890463065,
     "wof:placetype":"locality",

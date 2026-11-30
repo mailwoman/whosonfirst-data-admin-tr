@@ -26,6 +26,12 @@
     "lbl:bbox":"33.38399,38.3615,33.42399,38.4015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991917597753: \"bba4fff4-de7e-45b2-ac1b-0f5a628cb08f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7849349
+        "gn:id":7849349,
+        "ovtr:id":"bba4fff4-de7e-45b2-ac1b-0f5a628cb08f"
     },
     "wof:country":"TR",
     "wof:geomhash":"182e6fdab0498eee06d0a98dd18b71fd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276146147,
-    "wof:lastmodified":1566584024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taskesi Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.3996,39.29514,33.4396,39.33514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650621900168: \"8a30dda1-bab5-4672-a662-60d449793241\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320271
+        "gn:id":320271,
+        "ovtr:id":"8a30dda1-bab5-4672-a662-60d449793241"
     },
     "wof:country":"TR",
     "wof:geomhash":"eac76b6004849977a6311f091000d120",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276145083,
-    "wof:lastmodified":1566584020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukcamili",
     "wof:parent_id":1108709353,
     "wof:placetype":"locality",

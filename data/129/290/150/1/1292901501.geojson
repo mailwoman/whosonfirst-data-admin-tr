@@ -26,6 +26,12 @@
     "lbl:bbox":"35.66126,40.40514,35.70126,40.44514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555404646766: \"ee4dab87-34d2-4be9-941a-eb346523b471\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697595
+        "gn:id":7697595,
+        "ovtr:id":"ee4dab87-34d2-4be9-941a-eb346523b471"
     },
     "wof:country":"TR",
     "wof:geomhash":"29aafbbe3dac497d08cc23b1495fd940",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292901501,
-    "wof:lastmodified":1566583549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caykisla",
     "wof:parent_id":890462747,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.24536,40.98675,30.28536,41.02675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487599039159: \"336596aa-4570-4704-958e-2ff045d496a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281849
+        "gn:id":8281849,
+        "ovtr:id":"336596aa-4570-4704-958e-2ff045d496a2"
     },
     "wof:country":"TR",
     "wof:geomhash":"7716fca0b6b1b7bead86a84dcc007f86",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310624821,
-    "wof:lastmodified":1566585517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyhtiman",
     "wof:parent_id":1108709645,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.74778,40.64307,37.78778,40.68307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015573748944: \"73bd2b76-27ed-4ac1-b76e-a8313335390c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752449
+        "gn:id":752449,
+        "ovtr:id":"73bd2b76-27ed-4ac1-b76e-a8313335390c"
     },
     "wof:country":"TR",
     "wof:geomhash":"39f6f803d480246b852b133bf970942e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276254735,
-    "wof:lastmodified":1566584054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akkirik",
     "wof:parent_id":890464147,
     "wof:placetype":"locality",

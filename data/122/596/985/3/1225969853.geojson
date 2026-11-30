@@ -26,6 +26,12 @@
     "lbl:bbox":"32.59869,37.03245,32.63869,37.07245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516240516333: \"6fc9226a-5cd1-4514-949e-8123f3163ad9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298010
+        "gn:id":298010,
+        "ovtr:id":"6fc9226a-5cd1-4514-949e-8123f3163ad9"
     },
     "wof:country":"TR",
     "wof:geomhash":"a0088e8ed92df53a1032aefa06401cab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225969853,
-    "wof:lastmodified":1566587880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagci",
     "wof:parent_id":1108709555,
     "wof:placetype":"locality",

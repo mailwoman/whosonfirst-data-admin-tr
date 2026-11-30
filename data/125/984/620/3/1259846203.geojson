@@ -26,6 +26,12 @@
     "lbl:bbox":"30.75691,39.85865,30.79691,39.89865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223897802116: \"66220196-ea54-40db-99b3-bd1ae3efb307\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8245946
+        "gn:id":8245946,
+        "ovtr:id":"66220196-ea54-40db-99b3-bd1ae3efb307"
     },
     "wof:country":"TR",
     "wof:geomhash":"23bb522e54ac4656985b24b6caba3e27",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259846203,
-    "wof:lastmodified":1566587305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakakayi",
     "wof:parent_id":1108709923,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.72859,37.46782,35.76859,37.50782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719097691912: \"578dd0dd-99bd-4c50-b537-01c86d8b19a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":316122
+        "gn:id":316122,
+        "ovtr:id":"578dd0dd-99bd-4c50-b537-01c86d8b19a8"
     },
     "wof:country":"TR",
     "wof:geomhash":"d63d1cec815b5a7cb6e5d2d0ea3f76f6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327448085,
-    "wof:lastmodified":1566582099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duraliusagi",
     "wof:parent_id":890462525,
     "wof:placetype":"locality",

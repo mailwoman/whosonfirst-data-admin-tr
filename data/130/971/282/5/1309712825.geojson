@@ -26,6 +26,12 @@
     "lbl:bbox":"30.09874,38.05843,30.13874,38.09843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821504436687: \"e3db49c9-9218-4b87-a437-1798ea4eb718\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8227216
+        "gn:id":8227216,
+        "ovtr:id":"e3db49c9-9218-4b87-a437-1798ea4eb718"
     },
     "wof:country":"TR",
     "wof:geomhash":"a683852962f516d0e3e0f7ab28d99021",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309712825,
-    "wof:lastmodified":1566586051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakici",
     "wof:parent_id":890461199,
     "wof:placetype":"locality",

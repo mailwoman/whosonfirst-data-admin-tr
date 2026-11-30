@@ -26,6 +26,12 @@
     "lbl:bbox":"33.49217,40.87819,33.53217,40.91819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015953069898: \"8e38c4e0-8aef-46b3-b198-67609e4ce7c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7929172
+        "gn:id":7929172,
+        "ovtr:id":"8e38c4e0-8aef-46b3-b198-67609e4ce7c9"
     },
     "wof:country":"TR",
     "wof:geomhash":"e30d8b8ca00b77e01a7ceb6cdcfec44c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310031287,
-    "wof:lastmodified":1566585686,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenidemirciler",
     "wof:parent_id":890461135,
     "wof:placetype":"locality",

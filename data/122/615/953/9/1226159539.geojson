@@ -26,6 +26,12 @@
     "lbl:bbox":"35.58167,39.53306,35.62167,39.57306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296653313226: \"ae5016c5-4c2b-4eba-a525-1ebececf6bf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302417
+        "gn:id":302417,
+        "ovtr:id":"ae5016c5-4c2b-4eba-a525-1ebececf6bf8"
     },
     "wof:country":"TR",
     "wof:geomhash":"9e3a8763395f46b424f13d84519f2d46",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226159539,
-    "wof:lastmodified":1566587958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramazanli",
     "wof:parent_id":1108709845,
     "wof:placetype":"locality",

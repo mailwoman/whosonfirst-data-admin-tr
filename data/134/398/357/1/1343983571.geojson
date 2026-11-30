@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37115,41.50195,35.41115,41.54195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942818110709: \"e6d1fcff-5c8c-4f1c-98aa-39af81005994\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740095
+        "gn:id":740095,
+        "ovtr:id":"e6d1fcff-5c8c-4f1c-98aa-39af81005994"
     },
     "wof:country":"TR",
     "wof:geomhash":"bf3b92df2d9e7b9b79d20870d2bc7e2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343983571,
-    "wof:lastmodified":1566582227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarigol",
     "wof:parent_id":1108709967,
     "wof:placetype":"locality",

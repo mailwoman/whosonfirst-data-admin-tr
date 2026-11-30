@@ -26,6 +26,12 @@
     "lbl:bbox":"30.71587,37.19754,30.75587,37.23754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061607263795: \"1b543310-37c1-4ed9-bb94-de1b08ae5fb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314202
+        "gn:id":314202,
+        "ovtr:id":"1b543310-37c1-4ed9-bb94-de1b08ae5fb9"
     },
     "wof:country":"TR",
     "wof:geomhash":"5b659525245b903156277070086dabf6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277163029,
-    "wof:lastmodified":1566584271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahirtas",
     "wof:parent_id":1108709263,
     "wof:placetype":"locality",

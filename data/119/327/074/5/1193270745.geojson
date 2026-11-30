@@ -26,6 +26,12 @@
     "lbl:bbox":"35.65261,40.72792,35.69261,40.76792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436591773116: \"15aff069-6321-448a-93d0-db65860ac697\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697198
+        "gn:id":7697198,
+        "ovtr:id":"15aff069-6321-448a-93d0-db65860ac697"
     },
     "wof:country":"TR",
     "wof:geomhash":"fbc75245de8ed239fc0f0b8b1077a9f3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193270745,
-    "wof:lastmodified":1566585022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Karasu",
     "wof:parent_id":890464247,
     "wof:placetype":"locality",

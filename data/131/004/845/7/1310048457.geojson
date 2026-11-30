@@ -26,6 +26,12 @@
     "lbl:bbox":"34.14667,41.48,34.18667,41.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398724602630: \"a610bbf2-e1ee-4910-9484-73e4e896ddc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741175
+        "gn:id":741175,
+        "ovtr:id":"a610bbf2-e1ee-4910-9484-73e4e896ddc2"
     },
     "wof:country":"TR",
     "wof:geomhash":"c33be3df4fe861c1d21ba9dd8e9a2b5d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310048457,
-    "wof:lastmodified":1566585699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicayircik",
     "wof:parent_id":1108709917,
     "wof:placetype":"locality",

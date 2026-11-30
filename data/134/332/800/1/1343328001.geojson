@@ -26,6 +26,12 @@
     "lbl:bbox":"26.52167,39.63194,26.56167,39.67194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456813055042: \"8442988b-8944-4a14-81d9-f74de475bc20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307492
+        "gn:id":307492,
+        "ovtr:id":"8442988b-8944-4a14-81d9-f74de475bc20"
     },
     "wof:country":"TR",
     "wof:geomhash":"f817ce605a9c2e01793d888ca5baaab6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343328001,
-    "wof:lastmodified":1566582592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kisacik",
     "wof:parent_id":890463243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.06543,37.96686,43.10543,38.00686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155834149505: \"1a2271dd-b052-4ad9-af81-b5774cf7473e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6969674
+        "gn:id":6969674,
+        "ovtr:id":"1a2271dd-b052-4ad9-af81-b5774cf7473e"
     },
     "wof:country":"TR",
     "wof:geomhash":"aaef53ef48117f7ef0a8f28aaabecf96",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309922427,
-    "wof:lastmodified":1566586107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cinarbidi",
     "wof:parent_id":1108710025,
     "wof:placetype":"locality",

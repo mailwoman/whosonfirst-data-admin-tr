@@ -26,6 +26,12 @@
     "lbl:bbox":"36.25125,38.73047,36.29125,38.77047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812588933191: \"a0221ced-76d8-49e5-943c-e04283f96fc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315047
+        "gn:id":315047,
+        "ovtr:id":"a0221ced-76d8-49e5-943c-e04283f96fc8"
     },
     "wof:country":"TR",
     "wof:geomhash":"e36df9970b9cc146e3fec6b5e6a826aa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360023889,
-    "wof:lastmodified":1566585995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakiekinciligi",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.59667,40.66333,33.63667,40.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596054056432: \"76bda24c-1037-4a90-87ce-4bc0763a6f32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751776
+        "gn:id":751776,
+        "ovtr:id":"76bda24c-1037-4a90-87ce-4bc0763a6f32"
     },
     "wof:country":"TR",
     "wof:geomhash":"2be7efd973916039ffbd6c78a63d2454",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243084181,
-    "wof:lastmodified":1566586679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicavus",
     "wof:parent_id":1108709731,
     "wof:placetype":"locality",

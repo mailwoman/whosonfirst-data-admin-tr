@@ -26,6 +26,12 @@
     "lbl:bbox":"36.24558,37.67231,36.28558,37.71231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648222175210: \"23ed8163-23ee-4ad1-8077-cbf0e334d8c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639481
+        "gn:id":7639481,
+        "ovtr:id":"23ed8163-23ee-4ad1-8077-cbf0e334d8c2"
     },
     "wof:country":"TR",
     "wof:geomhash":"2a5cce88ecee124ecf8db174b02e83d1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209939473,
-    "wof:lastmodified":1566584599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayvacik",
     "wof:parent_id":890464105,
     "wof:placetype":"locality",

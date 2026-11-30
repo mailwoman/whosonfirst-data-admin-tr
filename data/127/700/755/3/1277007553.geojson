@@ -26,6 +26,12 @@
     "lbl:bbox":"41.29798,38.13255,41.33798,38.17255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230228534147: \"3b2cfa06-d0e4-4d25-a61b-286e64e903c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7454297
+        "gn:id":7454297,
+        "ovtr:id":"3b2cfa06-d0e4-4d25-a61b-286e64e903c4"
     },
     "wof:country":"TR",
     "wof:geomhash":"469fc71a75e3fa989dfeeb0bb7fe4dec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277007553,
-    "wof:lastmodified":1566583706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keklikpinar",
     "wof:parent_id":1108709675,
     "wof:placetype":"locality",

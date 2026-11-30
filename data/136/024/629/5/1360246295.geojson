@@ -26,6 +26,12 @@
     "lbl:bbox":"39.01298,41.01306,39.05298,41.05306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559245822089: \"d7eacdcb-c23c-4030-8ca9-e49c2e564c9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7569021
+        "gn:id":7569021,
+        "ovtr:id":"d7eacdcb-c23c-4030-8ca9-e49c2e564c9b"
     },
     "wof:country":"TR",
     "wof:geomhash":"4c20a90aae7daa03c90404a8c0272a2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360246295,
-    "wof:lastmodified":1566585806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aralikoz",
     "wof:parent_id":890463167,
     "wof:placetype":"locality",

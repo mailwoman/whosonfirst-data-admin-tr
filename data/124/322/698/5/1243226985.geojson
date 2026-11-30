@@ -26,6 +26,12 @@
     "lbl:bbox":"27.16143,40.24011,27.20143,40.28011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878003223814: \"8de5dca3-5f0a-4fbd-9842-abc0248d8401\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748026
+        "gn:id":748026,
+        "ovtr:id":"8de5dca3-5f0a-4fbd-9842-abc0248d8401"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e3ef9258797f249e7c72ad5870750fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243226985,
-    "wof:lastmodified":1566586905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doganci",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

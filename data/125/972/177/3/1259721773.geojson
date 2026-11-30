@@ -26,6 +26,12 @@
     "lbl:bbox":"33.58086,39.2958,33.62086,39.3358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760304143905: \"33fdd4db-c8c1-45f1-a2f2-6e69641c5389\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309102
+        "gn:id":309102,
+        "ovtr:id":"33fdd4db-c8c1-45f1-a2f2-6e69641c5389"
     },
     "wof:country":"TR",
     "wof:geomhash":"9322551ee568ad9df0c12f32f3839ff0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259721773,
-    "wof:lastmodified":1566587572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karginkizikozu",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.1385,37.53394,35.1785,37.57394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076170651526: \"eb910010-7881-4bfc-87a4-0ae110bf10f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":320124,
+        "ovtr:id":"eb910010-7881-4bfc-87a4-0ae110bf10f4",
         "wk:page":"B%C3%BCy%C3%BCksofulu"
     },
     "wof:country":"TR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1344173717,
-    "wof:lastmodified":1566582690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyuksofulu",
     "wof:parent_id":1108709277,
     "wof:placetype":"locality",

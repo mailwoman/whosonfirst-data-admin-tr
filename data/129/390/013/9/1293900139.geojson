@@ -26,6 +26,12 @@
     "lbl:bbox":"36.39401,39.5952,36.43401,39.6352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484539416183: \"0e3c0bb6-7a21-4e0e-a0a3-88ae08120949\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588911
+        "gn:id":7588911,
+        "ovtr:id":"0e3c0bb6-7a21-4e0e-a0a3-88ae08120949"
     },
     "wof:country":"TR",
     "wof:geomhash":"ef08971decc5ff1da81327c81793359c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293900139,
-    "wof:lastmodified":1566583117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baglararasi",
     "wof:parent_id":890460123,
     "wof:placetype":"locality",

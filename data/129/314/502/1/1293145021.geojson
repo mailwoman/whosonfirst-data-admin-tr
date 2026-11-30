@@ -26,6 +26,12 @@
     "lbl:bbox":"27.7693,38.02986,27.8093,38.06986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611462544911: \"6e376c02-961a-4656-8b1a-1d3f0b07463d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320192
+        "gn:id":320192,
+        "ovtr:id":"6e376c02-961a-4656-8b1a-1d3f0b07463d"
     },
     "wof:country":"TR",
     "wof:geomhash":"c841fbfd1cf334afafdcd13448f46489",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293145021,
-    "wof:lastmodified":1566583355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkemerdere",
     "wof:parent_id":890462119,
     "wof:placetype":"locality",

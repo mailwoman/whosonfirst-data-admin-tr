@@ -26,6 +26,12 @@
     "lbl:bbox":"36.70691,41.03983,36.74691,41.07983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636160467534: \"2c23066a-7e3d-40e6-846c-21ab65b17999\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7701170
+        "gn:id":7701170,
+        "ovtr:id":"2c23066a-7e3d-40e6-846c-21ab65b17999"
     },
     "wof:country":"TR",
     "wof:geomhash":"28c9e80b110a9e79588e942632b43682",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276574501,
-    "wof:lastmodified":1566583967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ordubasi",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

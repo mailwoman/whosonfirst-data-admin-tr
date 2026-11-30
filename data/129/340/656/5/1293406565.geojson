@@ -26,6 +26,12 @@
     "lbl:bbox":"30.18179,40.75126,30.22179,40.79126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033186262143: \"dfed690d-4fa8-421b-8d49-baadd52a1679\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8383896
+        "gn:id":8383896,
+        "ovtr:id":"dfed690d-4fa8-421b-8d49-baadd52a1679"
     },
     "wof:country":"TR",
     "wof:geomhash":"93b1191a85b5e3c20a3903931a883adf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293406565,
-    "wof:lastmodified":1566583336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avluburun",
     "wof:parent_id":1108709637,
     "wof:placetype":"locality",

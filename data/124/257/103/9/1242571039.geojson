@@ -26,6 +26,12 @@
     "lbl:bbox":"31.02222,36.94444,31.06222,36.98444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760301780235: \"2d7ccacc-93ee-4b82-b85f-8bee55d26d58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319479
+        "gn:id":319479,
+        "ovtr:id":"2d7ccacc-93ee-4b82-b85f-8bee55d26d58"
     },
     "wof:country":"TR",
     "wof:geomhash":"830f45e4617718c62ff9c4d25ae44b04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242571039,
-    "wof:lastmodified":1566586767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candir",
     "wof:parent_id":890463871,
     "wof:placetype":"locality",

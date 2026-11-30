@@ -26,6 +26,12 @@
     "lbl:bbox":"29.78445,41.07808,29.82445,41.11808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226216282733: \"61e2fdbc-7c19-41b5-915d-0ae0c64eab99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746734
+        "gn:id":746734,
+        "ovtr:id":"61e2fdbc-7c19-41b5-915d-0ae0c64eab99"
     },
     "wof:country":"TR",
     "wof:geomhash":"ea71d9de199389d94b6b2e52b7e3f1d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343902825,
-    "wof:lastmodified":1566582290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goekmasli",
     "wof:parent_id":890461727,
     "wof:placetype":"locality",

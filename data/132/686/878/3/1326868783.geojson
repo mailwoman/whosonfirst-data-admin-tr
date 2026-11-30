@@ -26,6 +26,12 @@
     "lbl:bbox":"33.78307,41.93961,33.82307,41.97961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581366861797: \"4270e24b-67aa-4361-aa27-f51906ce1937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8022039
+        "gn:id":8022039,
+        "ovtr:id":"4270e24b-67aa-4361-aa27-f51906ce1937"
     },
     "wof:country":"TR",
     "wof:geomhash":"293160c9825a7f3a8225098b0781d55e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326868783,
-    "wof:lastmodified":1566581579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durupinar",
     "wof:parent_id":890461659,
     "wof:placetype":"locality",

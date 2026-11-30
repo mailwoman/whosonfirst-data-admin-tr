@@ -26,6 +26,12 @@
     "lbl:bbox":"34.49904,38.14671,34.53904,38.18671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939427675645: \"ff44b41d-7aea-4c47-a32c-9fc2c40c4875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322654
+        "gn:id":322654,
+        "ovtr:id":"ff44b41d-7aea-4c47-a32c-9fc2c40c4875"
     },
     "wof:country":"TR",
     "wof:geomhash":"c2eab401ba5906eb17e72a9044cbd9c3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226662851,
-    "wof:lastmodified":1566587783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azatli",
     "wof:parent_id":890461195,
     "wof:placetype":"locality",

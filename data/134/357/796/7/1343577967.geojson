@@ -26,6 +26,12 @@
     "lbl:bbox":"32.70846,40.34653,32.74846,40.38653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697574332327: \"6bc5be94-6a8d-4933-ba99-7533309cddb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737302
+        "gn:id":737302,
+        "ovtr:id":"6bc5be94-6a8d-4933-ba99-7533309cddb3"
     },
     "wof:country":"TR",
     "wof:geomhash":"8327a9d297850328edadae847fdce43a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343577967,
-    "wof:lastmodified":1566582578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikaraoren",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

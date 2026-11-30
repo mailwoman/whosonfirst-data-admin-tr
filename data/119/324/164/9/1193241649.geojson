@@ -26,6 +26,12 @@
     "lbl:bbox":"26.74139,40.12333,26.78139,40.16333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577481984658: \"e0bb5b22-b4ab-408c-aabd-3822b3121ccc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745852
+        "gn:id":745852,
+        "ovtr:id":"e0bb5b22-b4ab-408c-aabd-3822b3121ccc"
     },
     "wof:country":"TR",
     "wof:geomhash":"842b442dd851b59ae149bf66da6643c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193241649,
-    "wof:lastmodified":1566584930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harmancik",
     "wof:parent_id":890461649,
     "wof:placetype":"locality",

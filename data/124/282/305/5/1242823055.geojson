@@ -26,6 +26,12 @@
     "lbl:bbox":"34.44126,36.85947,34.48126,36.89947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793202825734: \"25f28deb-3904-4b2d-a2c3-a43a97254671\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317426
+        "gn:id":317426,
+        "ovtr:id":"25f28deb-3904-4b2d-a2c3-a43a97254671"
     },
     "wof:country":"TR",
     "wof:geomhash":"fab3dc06e7ea120d97d71e350aa37747",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242823055,
-    "wof:lastmodified":1566587039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Degirmencayi",
     "wof:parent_id":1108709983,
     "wof:placetype":"locality",

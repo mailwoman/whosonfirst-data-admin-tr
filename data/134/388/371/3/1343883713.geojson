@@ -26,6 +26,12 @@
     "lbl:bbox":"40.84232,41.11485,40.88232,41.15485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228476004226: \"7316f9d9-dcac-4409-8cdd-c506fde5e183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7555064
+        "gn:id":7555064,
+        "ovtr:id":"7316f9d9-dcac-4409-8cdd-c506fde5e183"
     },
     "wof:country":"TR",
     "wof:geomhash":"a96b58f75bb3e898ba4b3e66b9213329",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343883713,
-    "wof:lastmodified":1566582893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alcili",
     "wof:parent_id":890462431,
     "wof:placetype":"locality",

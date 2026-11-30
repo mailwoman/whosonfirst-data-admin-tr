@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50919,40.5542,33.54919,40.5942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288545922882: \"df70787d-709a-4f72-a2fd-2d1ed044bede\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737222
+        "gn:id":737222,
+        "ovtr:id":"df70787d-709a-4f72-a2fd-2d1ed044bede"
     },
     "wof:country":"TR",
     "wof:geomhash":"a6d3cb9968f7ebca717deeac5181cade",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293414445,
-    "wof:lastmodified":1566583228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariyanlar",
     "wof:parent_id":890461883,
     "wof:placetype":"locality",

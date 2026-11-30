@@ -26,6 +26,12 @@
     "lbl:bbox":"27.36907,40.27872,27.40907,40.31872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440189518305: \"7648cd1f-c252-4ed0-8ab4-8cb9aab86f6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739659
+        "gn:id":739659,
+        "ovtr:id":"7648cd1f-c252-4ed0-8ab4-8cb9aab86f6d"
     },
     "wof:country":"TR",
     "wof:geomhash":"43ff89b9e3594a85ccf76b4afeb93872",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226508737,
-    "wof:lastmodified":1566587794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sigircik",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.45662,39.39413,35.49662,39.43413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349156822379: \"6630cae5-02e3-4e3e-9b6b-e0d93c3440ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324050
+        "gn:id":324050,
+        "ovtr:id":"6630cae5-02e3-4e3e-9b6b-e0d93c3440ca"
     },
     "wof:country":"TR",
     "wof:geomhash":"9184989325a872f9093ce120a2b40faa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242702503,
-    "wof:lastmodified":1566586992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alifakili",
     "wof:parent_id":1108709845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.61225,41.41992,42.65225,41.45992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408462265400: \"69e76d9d-db1c-4489-8c8f-aba60ed5fe3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7510362
+        "gn:id":7510362,
+        "ovtr:id":"69e76d9d-db1c-4489-8c8f-aba60ed5fe3e"
     },
     "wof:country":"TR",
     "wof:geomhash":"64e871edeb0c9c2900c47405957252e4",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209238295,
-    "wof:lastmodified":1566584474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akballi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

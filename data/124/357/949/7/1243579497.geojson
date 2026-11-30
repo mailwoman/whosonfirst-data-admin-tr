@@ -26,6 +26,12 @@
     "lbl:bbox":"32.4017,41.42228,32.4417,41.46228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837032856100: \"6adf931f-acf5-4f52-aa97-773de751838c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029359
+        "gn:id":8029359,
+        "ovtr:id":"6adf931f-acf5-4f52-aa97-773de751838c"
     },
     "wof:country":"TR",
     "wof:geomhash":"7798a9f1c9f95e63217656705b9e0167",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243579497,
-    "wof:lastmodified":1566586930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenikisla",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

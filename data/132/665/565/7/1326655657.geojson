@@ -26,6 +26,12 @@
     "lbl:bbox":"31.83332,41.11486,31.87332,41.15486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357320696867: \"41938089-6f1e-4b71-b7d9-74be998481d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041988
+        "gn:id":8041988,
+        "ovtr:id":"41938089-6f1e-4b71-b7d9-74be998481d3"
     },
     "wof:country":"TR",
     "wof:geomhash":"4a33141ebaef92294ae7f5122b886385",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655657,
-    "wof:lastmodified":1566582057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozlukadi",
     "wof:parent_id":890464313,
     "wof:placetype":"locality",

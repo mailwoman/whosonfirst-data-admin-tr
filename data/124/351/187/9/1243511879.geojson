@@ -26,6 +26,12 @@
     "lbl:bbox":"38.43216,39.41242,38.47216,39.45242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938788543198: \"58c85041-ac95-4c8e-a73e-e2aa5e17ff52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322490
+        "gn:id":322490,
+        "ovtr:id":"58c85041-ac95-4c8e-a73e-e2aa5e17ff52"
     },
     "wof:country":"TR",
     "wof:geomhash":"72bbefa66b13f8923fd4db31d8d02a83",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243511879,
-    "wof:lastmodified":1566586963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagistas",
     "wof:parent_id":1108709205,
     "wof:placetype":"locality",

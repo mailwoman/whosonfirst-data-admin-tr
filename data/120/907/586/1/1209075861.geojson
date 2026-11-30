@@ -26,6 +26,12 @@
     "lbl:bbox":"29.59215,37.07274,29.63215,37.11274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917072708723: \"128aa9ad-db26-42f6-9838-8d4f8938f20c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312061
+        "gn:id":312061,
+        "ovtr:id":"128aa9ad-db26-42f6-9838-8d4f8938f20c"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a2fcac88c8a5ed518d5febfae464350",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209075861,
-    "wof:lastmodified":1566584286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hisarardi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

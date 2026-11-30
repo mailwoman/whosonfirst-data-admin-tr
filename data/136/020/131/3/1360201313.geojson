@@ -26,6 +26,12 @@
     "lbl:bbox":"36.19814,37.22998,36.23814,37.26998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050107272922: \"21a6350b-223b-4d2d-b48f-1a7309a3d16a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7633201
+        "gn:id":7633201,
+        "ovtr:id":"21a6350b-223b-4d2d-b48f-1a7309a3d16a"
     },
     "wof:country":"TR",
     "wof:geomhash":"a186ccda5bbb44609be765c312078822",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360201313,
-    "wof:lastmodified":1566585915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariduz",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

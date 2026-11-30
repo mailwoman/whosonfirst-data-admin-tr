@@ -26,6 +26,12 @@
     "lbl:bbox":"37.48259,40.14607,37.52259,40.18607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130855672322: \"f828796c-8abe-4673-b547-b1cc1474ce17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743295
+        "gn:id":743295,
+        "ovtr:id":"f828796c-8abe-4673-b547-b1cc1474ce17"
     },
     "wof:country":"TR",
     "wof:geomhash":"e3696b8758de7cdd3109076db790b449",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226565193,
-    "wof:lastmodified":1566587713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kipcak",
     "wof:parent_id":890460827,
     "wof:placetype":"locality",

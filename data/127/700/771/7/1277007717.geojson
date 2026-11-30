@@ -26,6 +26,12 @@
     "lbl:bbox":"31.96091,41.19617,32.00091,41.23617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001991535105: \"ffc9c3de-ac9a-4480-a3b8-f17280d602b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041688
+        "gn:id":8041688,
+        "ovtr:id":"ffc9c3de-ac9a-4480-a3b8-f17280d602b6"
     },
     "wof:country":"TR",
     "wof:geomhash":"1eb30d18ade63f360233625634a22e30",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277007717,
-    "wof:lastmodified":1566583717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mustekimler",
     "wof:parent_id":890464313,
     "wof:placetype":"locality",

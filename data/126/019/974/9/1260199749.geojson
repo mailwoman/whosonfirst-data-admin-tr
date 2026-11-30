@@ -26,6 +26,12 @@
     "lbl:bbox":"36.11333,38.28,36.15333,38.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140054934605: \"623c6fe8-5cf5-4916-832f-4f636f7d446c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306870
+        "gn:id":306870,
+        "ovtr:id":"623c6fe8-5cf5-4916-832f-4f636f7d446c"
     },
     "wof:country":"TR",
     "wof:geomhash":"40c3e008f77f90aea4f9e26f50b777a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260199749,
-    "wof:lastmodified":1566585236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koccagiz",
     "wof:parent_id":1108709933,
     "wof:placetype":"locality",

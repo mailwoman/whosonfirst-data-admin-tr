@@ -26,6 +26,12 @@
     "lbl:bbox":"31.27122,40.16606,31.31122,40.20606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611002738382: \"f0de0974-ee66-432b-8f69-b7c7789870e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751725
+        "gn:id":751725,
+        "ovtr:id":"f0de0974-ee66-432b-8f69-b7c7789870e1"
     },
     "wof:country":"TR",
     "wof:geomhash":"a572756725ab55ae5d9dd462bfd25d56",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226662745,
-    "wof:lastmodified":1566587773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagibaglica",
     "wof:parent_id":890464031,
     "wof:placetype":"locality",

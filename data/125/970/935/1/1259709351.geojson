@@ -26,6 +26,12 @@
     "lbl:bbox":"35.0139,39.92215,35.0539,39.96215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155793779494: \"d7cf79bc-3f99-4da3-b5e7-e4d08f49a3d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311209
+        "gn:id":311209,
+        "ovtr:id":"d7cf79bc-3f99-4da3-b5e7-e4d08f49a3d4"
     },
     "wof:country":"TR",
     "wof:geomhash":"eb3051302b19dccc586c71d12963f61c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259709351,
-    "wof:lastmodified":1566587330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isafakili",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

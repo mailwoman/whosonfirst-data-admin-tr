@@ -26,6 +26,12 @@
     "lbl:bbox":"27.21841,40.16773,27.25841,40.20773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063738601175: \"91f6de2c-a96e-4190-9ae5-c98a8f800fde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751233
+        "gn:id":751233,
+        "ovtr:id":"91f6de2c-a96e-4190-9ae5-c98a8f800fde"
     },
     "wof:country":"TR",
     "wof:geomhash":"9b036f5382d4968fe3448eb7f75c5373",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259943305,
-    "wof:lastmodified":1566587481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakacakliciftligi",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

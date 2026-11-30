@@ -26,6 +26,12 @@
     "lbl:bbox":"33.74583,40.02667,33.78583,40.06667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531726709265: \"26485440-c5e5-4b3f-b539-aa0ac978d970\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750579
+        "gn:id":750579,
+        "ovtr:id":"26485440-c5e5-4b3f-b539-aa0ac978d970"
     },
     "wof:country":"TR",
     "wof:geomhash":"f0a7ecf4ef410baabee3a5d668d1a344",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243092161,
-    "wof:lastmodified":1566586635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biyikaydin",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

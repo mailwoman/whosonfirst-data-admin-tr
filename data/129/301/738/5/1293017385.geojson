@@ -26,6 +26,12 @@
     "lbl:bbox":"34.69021,39.54926,34.73021,39.58926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133780997054: \"c81c6963-f59f-4e51-89bc-f996c9ce06bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318618
+        "gn:id":318618,
+        "ovtr:id":"c81c6963-f59f-4e51-89bc-f996c9ce06bb"
     },
     "wof:country":"TR",
     "wof:geomhash":"01c73e7fa13909d9905c1fbd5e73f7b2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293017385,
-    "wof:lastmodified":1566583076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciciklar",
     "wof:parent_id":890461885,
     "wof:placetype":"locality",

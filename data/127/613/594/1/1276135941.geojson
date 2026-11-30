@@ -26,6 +26,12 @@
     "lbl:bbox":"35.58,41.43,35.62,41.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483230351394: \"ad30e5ce-9a4f-42f6-84f3-09dd14a31b06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738795
+        "gn:id":738795,
+        "ovtr:id":"ad30e5ce-9a4f-42f6-84f3-09dd14a31b06"
     },
     "wof:country":"TR",
     "wof:geomhash":"637d6c8f7253e949ab64da944038f8d6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276135941,
-    "wof:lastmodified":1566584032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terskirik",
     "wof:parent_id":890462397,
     "wof:placetype":"locality",

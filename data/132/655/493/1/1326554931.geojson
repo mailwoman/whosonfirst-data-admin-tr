@@ -26,6 +26,12 @@
     "lbl:bbox":"29.89861,38.77389,29.93861,38.81389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317942661154: \"9399923e-487f-44ee-80c7-879c33f820b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302856
+        "gn:id":302856,
+        "ovtr:id":"9399923e-487f-44ee-80c7-879c33f820b6"
     },
     "wof:country":"TR",
     "wof:geomhash":"8fdc65feb4186bc4b61ab65f664e453a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326554931,
-    "wof:lastmodified":1566582010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasacik",
     "wof:parent_id":1108709357,
     "wof:placetype":"locality",

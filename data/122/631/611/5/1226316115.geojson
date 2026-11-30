@@ -26,6 +26,12 @@
     "lbl:bbox":"31.90987,40.97592,31.94987,41.01592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379502461178: \"a0f56dff-9f76-4e8b-a0cc-94a0eb7c56a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8194235
+        "gn:id":8194235,
+        "ovtr:id":"a0f56dff-9f76-4e8b-a0cc-94a0eb7c56a8"
     },
     "wof:country":"TR",
     "wof:geomhash":"d2f6a4ec40644b00131bafa872423264",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226316115,
-    "wof:lastmodified":1566588096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yellicedemirciler",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

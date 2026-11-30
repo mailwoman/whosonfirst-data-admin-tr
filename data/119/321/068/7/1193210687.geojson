@@ -26,6 +26,12 @@
     "lbl:bbox":"35.19111,38.96839,35.23111,39.00839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940378287673: \"2c79e173-0aa9-4caf-a2f9-16f2de517c0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296393
+        "gn:id":296393,
+        "ovtr:id":"2c79e173-0aa9-4caf-a2f9-16f2de517c0f"
     },
     "wof:country":"TR",
     "wof:geomhash":"c63d3ac4e61b0e2447e7baf23170c201",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193210687,
-    "wof:lastmodified":1566585065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarihasinli",
     "wof:parent_id":890462393,
     "wof:placetype":"locality",

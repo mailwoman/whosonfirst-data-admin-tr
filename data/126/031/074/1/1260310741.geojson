@@ -26,6 +26,12 @@
     "lbl:bbox":"36.48609,40.68734,36.52609,40.72734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947140039008: \"6cdb0985-41af-46f6-81a5-9a933b5f992c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751778
+        "gn:id":751778,
+        "ovtr:id":"6cdb0985-41af-46f6-81a5-9a933b5f992c"
     },
     "wof:country":"TR",
     "wof:geomhash":"abdf2f43c77d4a062d3ba1061768e804",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260310741,
-    "wof:lastmodified":1566585146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicandir",
     "wof:parent_id":1108709485,
     "wof:placetype":"locality",

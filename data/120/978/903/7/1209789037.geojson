@@ -26,6 +26,12 @@
     "lbl:bbox":"31.17587,40.36714,31.21587,40.40714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726744602302: \"bb680772-8376-4670-8704-a46166cc65cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750479
+        "gn:id":750479,
+        "ovtr:id":"bb680772-8376-4670-8704-a46166cc65cc"
     },
     "wof:country":"TR",
     "wof:geomhash":"a608508adb3e21ed28198c318875b3ce",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209789037,
-    "wof:lastmodified":1566584503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostancilar",
     "wof:parent_id":890463475,
     "wof:placetype":"locality",

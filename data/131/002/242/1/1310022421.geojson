@@ -26,6 +26,12 @@
     "lbl:bbox":"32.18117,41.45116,32.22117,41.49116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393695195274: \"25a5655e-5401-4436-875d-699b211a4385\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746766
+        "gn:id":746766,
+        "ovtr:id":"25a5655e-5401-4436-875d-699b211a4385"
     },
     "wof:country":"TR",
     "wof:geomhash":"2fbcd042cc3e62b0557bad83445eacca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310022421,
-    "wof:lastmodified":1566585769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokcetabaklar",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

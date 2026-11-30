@@ -26,6 +26,12 @@
     "lbl:bbox":"38.91333,36.96333,38.95333,37.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002300719846: \"b45d8629-494b-4cc5-bcbf-033745f5f853\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320638
+        "gn:id":320638,
+        "ovtr:id":"b45d8629-494b-4cc5-bcbf-033745f5f853"
     },
     "wof:country":"TR",
     "wof:geomhash":"ff0d50edb33aaec1302532a0e1106b69",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344073639,
-    "wof:lastmodified":1566582372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozik",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

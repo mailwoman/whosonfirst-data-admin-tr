@@ -26,6 +26,12 @@
     "lbl:bbox":"32.05253,40.95064,32.09253,40.99064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437870326916: \"773172f1-ddd1-434f-8267-5747fd915de3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743099
+        "gn:id":743099,
+        "ovtr:id":"773172f1-ddd1-434f-8267-5747fd915de3"
     },
     "wof:country":"TR",
     "wof:geomhash":"54bb6e56d5fbdc721668ef5a6ce6e4b3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259553919,
-    "wof:lastmodified":1566587290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiyaslar",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

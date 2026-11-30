@@ -26,6 +26,12 @@
     "lbl:bbox":"32.39173,36.16464,32.43173,36.20464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956194011154: \"7ce6731e-2465-42ce-aa33-1e5e1e77ae31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311170
+        "gn:id":311170,
+        "ovtr:id":"7ce6731e-2465-42ce-aa33-1e5e1e77ae31"
     },
     "wof:country":"TR",
     "wof:geomhash":"e941672b6c604b8e672070b705501153",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259568853,
-    "wof:lastmodified":1566587486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirahmehtler",
     "wof:parent_id":890461675,
     "wof:placetype":"locality",

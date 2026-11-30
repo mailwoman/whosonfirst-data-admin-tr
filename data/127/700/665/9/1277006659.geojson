@@ -26,6 +26,12 @@
     "lbl:bbox":"35.28685,41.49274,35.32685,41.53274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107844414114: \"be78f380-510b-400d-a4f5-a12375245533\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737905
+        "gn:id":737905,
+        "ovtr:id":"be78f380-510b-400d-a4f5-a12375245533"
     },
     "wof:country":"TR",
     "wof:geomhash":"f5e895774fe0331947ee64128e2d0925",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277006659,
-    "wof:lastmodified":1566583729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaykin",
     "wof:parent_id":890461093,
     "wof:placetype":"locality",

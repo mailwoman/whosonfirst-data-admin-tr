@@ -26,6 +26,12 @@
     "lbl:bbox":"41.1661,38.33635,41.2061,38.37635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004697131092: \"ef661bad-f68c-457f-a795-4ec7a522108e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302594
+        "gn:id":302594,
+        "ovtr:id":"ef661bad-f68c-457f-a795-4ec7a522108e"
     },
     "wof:country":"TR",
     "wof:geomhash":"19c91b85569c6b5881653f871364204c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243423291,
-    "wof:lastmodified":1566587126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yolcati",
     "wof:parent_id":890463481,
     "wof:placetype":"locality",

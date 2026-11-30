@@ -26,6 +26,12 @@
     "lbl:bbox":"34.49763,41.32882,34.53763,41.36882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195286316433: \"beeda96c-6967-4bee-8ed1-8a642c753d03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750182
+        "gn:id":750182,
+        "ovtr:id":"beeda96c-6967-4bee-8ed1-8a642c753d03"
     },
     "wof:country":"TR",
     "wof:geomhash":"6efbb7ddd927a7855fe8493a4004d07b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310518061,
-    "wof:lastmodified":1566585794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkaraagac",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

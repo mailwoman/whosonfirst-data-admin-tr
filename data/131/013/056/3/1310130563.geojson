@@ -26,6 +26,12 @@
     "lbl:bbox":"33.49667,39.04667,33.53667,39.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482847597694: \"4d640be9-ff2e-4135-a165-7e420bd4e4a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313108
+        "gn:id":313108,
+        "ovtr:id":"4d640be9-ff2e-4135-a165-7e420bd4e4a8"
     },
     "wof:country":"TR",
     "wof:geomhash":"8326df708a898db49271db45328b026d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310130563,
-    "wof:lastmodified":1566585449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacibektasli",
     "wof:parent_id":890464457,
     "wof:placetype":"locality",

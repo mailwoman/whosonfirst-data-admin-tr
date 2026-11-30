@@ -16,6 +16,12 @@
     "lbl:bbox":"37.71583,36.73528,37.75583,36.77528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200493194702: \"f8caf070-aa52-4b6e-af78-fc3965ede463\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":316807,
+        "ovtr:id":"f8caf070-aa52-4b6e-af78-fc3965ede463",
         "qs_pg:id":547573
     },
     "wof:country":"TR",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890459471,
-    "wof:lastmodified":1566586552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Devekhyuyuk",
     "wof:parent_id":1108709769,
     "wof:placetype":"locality",

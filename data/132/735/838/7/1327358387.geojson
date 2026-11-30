@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0692,37.37394,36.1092,37.41394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279733125008: \"6106a7ee-c042-4ea4-9dc6-0b3a59c935f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639109
+        "gn:id":7639109,
+        "ovtr:id":"6106a7ee-c042-4ea4-9dc6-0b3a59c935f4"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a1fc3dc5aa889711400309c0a7383e3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327358387,
-    "wof:lastmodified":1566581905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahapli",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

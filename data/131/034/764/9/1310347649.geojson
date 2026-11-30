@@ -26,6 +26,12 @@
     "lbl:bbox":"34.08528,38.94328,34.12528,38.98328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411025609617: \"e6e4fd27-1c3d-4473-ae27-2e6e513803ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315994
+        "gn:id":315994,
+        "ovtr:id":"e6e4fd27-1c3d-4473-ae27-2e6e513803ad"
     },
     "wof:country":"TR",
     "wof:geomhash":"e30bcd69645681931f7c537685aa6e4a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310347649,
-    "wof:lastmodified":1566585762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ecikagil",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

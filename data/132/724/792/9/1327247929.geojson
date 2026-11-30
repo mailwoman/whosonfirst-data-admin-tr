@@ -26,6 +26,12 @@
     "lbl:bbox":"35.09313,39.66783,35.13313,39.70783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769243360187: \"c55bdc65-7ca2-4c5d-bd46-d4954a5922d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319916
+        "gn:id":319916,
+        "ovtr:id":"c55bdc65-7ca2-4c5d-bd46-d4954a5922d7"
     },
     "wof:country":"TR",
     "wof:geomhash":"2f0cff09bda0f3352ae0e8dc986e1709",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327247929,
-    "wof:lastmodified":1566581835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakirhacili",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

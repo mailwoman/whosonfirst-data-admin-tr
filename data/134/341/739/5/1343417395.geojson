@@ -26,6 +26,12 @@
     "lbl:bbox":"26.58978,41.52686,26.62978,41.56686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560648450419: \"1551bfcb-d5b0-4d4a-b961-35e2d4ff5de3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738992
+        "gn:id":738992,
+        "ovtr:id":"1551bfcb-d5b0-4d4a-b961-35e2d4ff5de3"
     },
     "wof:country":"TR",
     "wof:geomhash":"644e767860ad482090f8ca77b7d59de0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343417395,
-    "wof:lastmodified":1566582392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatar",
     "wof:parent_id":890461029,
     "wof:placetype":"locality",

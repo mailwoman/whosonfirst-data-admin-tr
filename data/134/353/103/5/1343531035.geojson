@@ -26,6 +26,12 @@
     "lbl:bbox":"30.72417,37.26611,30.76417,37.30611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870372012892: \"31bf6d5a-fce3-4f03-aad8-86b788a9ef67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308848
+        "gn:id":308848,
+        "ovtr:id":"31bf6d5a-fce3-4f03-aad8-86b788a9ef67"
     },
     "wof:country":"TR",
     "wof:geomhash":"8800586a9e31aaa53177b85de89523e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343531035,
-    "wof:lastmodified":1566582235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavacik",
     "wof:parent_id":890460843,
     "wof:placetype":"locality",

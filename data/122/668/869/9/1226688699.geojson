@@ -26,6 +26,12 @@
     "lbl:bbox":"33.41333,41.09667,33.45333,41.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673580650390: \"fa88f562-1f50-4a9f-800e-217c824adb61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746892
+        "gn:id":746892,
+        "ovtr:id":"fa88f562-1f50-4a9f-800e-217c824adb61"
     },
     "wof:country":"TR",
     "wof:geomhash":"aac32379d2062169292d12508ae208f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226688699,
-    "wof:lastmodified":1566587792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Geztarla",
     "wof:parent_id":890461663,
     "wof:placetype":"locality",

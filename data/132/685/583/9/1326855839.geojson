@@ -26,6 +26,12 @@
     "lbl:bbox":"35.34657,36.76063,35.38657,36.80063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996610322786: \"da49b009-832a-4e31-83e3-764b93e553b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":295999
+        "gn:id":295999,
+        "ovtr:id":"da49b009-832a-4e31-83e3-764b93e553b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"0ff411a4f3f87fd25a1e89de8faa2a1d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326855839,
-    "wof:lastmodified":1566581950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zagarli",
     "wof:parent_id":890463425,
     "wof:placetype":"locality",

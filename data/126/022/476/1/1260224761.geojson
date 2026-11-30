@@ -26,6 +26,12 @@
     "lbl:bbox":"27.45361,38.22167,27.49361,38.26167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502863627704: \"d91b0eaf-bfd1-4398-a1bc-108ac732c36e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312233
+        "gn:id":312233,
+        "ovtr:id":"d91b0eaf-bfd1-4398-a1bc-108ac732c36e"
     },
     "wof:country":"TR",
     "wof:geomhash":"655d05b7276dd02e8982716a249a767b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260224761,
-    "wof:lastmodified":1566585087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Helvaci",
     "wof:parent_id":890463311,
     "wof:placetype":"locality",

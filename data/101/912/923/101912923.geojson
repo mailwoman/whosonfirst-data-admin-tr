@@ -15,6 +15,12 @@
     "lbl:longitude":30.715592,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101912923 name=Alanya language=szl privateuse=preferred: \"Alanya is a different city 120 km east of Antalya.\"",
+            "property":"name:szl_x_preferred"
+        }
+    ],
     "mps:latitude":36.890217,
     "mps:longitude":30.715592,
     "mz:hierarchy_label":1,
@@ -323,9 +329,6 @@
     "name:swe_x_preferred":[
         "Antalya"
     ],
-    "name:szl_x_preferred":[
-        "Alanya"
-    ],
     "name:tam_x_preferred":[
         "\u0b85\u0ba3\u0bcd\u0b9f\u0bbe\u0bb2\u0baf\u0bbe"
     ],
@@ -548,7 +551,7 @@
         }
     ],
     "wof:id":101912923,
-    "wof:lastmodified":1690875045,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Antalya",
     "wof:parent_id":1108709753,

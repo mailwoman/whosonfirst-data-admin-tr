@@ -26,6 +26,12 @@
     "lbl:bbox":"33.21638,39.54913,33.25638,39.58913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665921697156: \"15727ab5-22a5-4405-8857-e8ba0b24e408\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320284
+        "gn:id":320284,
+        "ovtr:id":"15727ab5-22a5-4405-8857-e8ba0b24e408"
     },
     "wof:country":"TR",
     "wof:geomhash":"ecbae9e442356ea765fdc2b62b2f1202",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243286733,
-    "wof:lastmodified":1566587137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukboyalik",
     "wof:parent_id":1108709353,
     "wof:placetype":"locality",

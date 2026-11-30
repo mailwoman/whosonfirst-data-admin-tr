@@ -26,6 +26,12 @@
     "lbl:bbox":"28.34417,41.11658,28.38417,41.15658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017440289673: \"579aa8cf-47cb-4801-b648-d9edc44231e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7116411
+        "gn:id":7116411,
+        "ovtr:id":"579aa8cf-47cb-4801-b648-d9edc44231e2"
     },
     "wof:country":"TR",
     "wof:geomhash":"84b201a9dfff052c07da0f3b8a0b58a4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327474513,
-    "wof:lastmodified":1566581787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadikoey",
     "wof:parent_id":890462765,
     "wof:placetype":"locality",

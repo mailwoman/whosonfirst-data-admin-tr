@@ -26,6 +26,12 @@
     "lbl:bbox":"32.04568,38.99136,32.08568,39.03136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928562141393: \"fb218c85-2d80-48b5-b934-feafe9b1a5ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296008
+        "gn:id":296008,
+        "ovtr:id":"fb218c85-2d80-48b5-b934-feafe9b1a5ce"
     },
     "wof:country":"TR",
     "wof:geomhash":"91833ec06c9ff3dcc44c9cbbec2f40df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310718431,
-    "wof:lastmodified":1566585485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuzukbasi",
     "wof:parent_id":1108709821,
     "wof:placetype":"locality",

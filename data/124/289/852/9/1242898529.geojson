@@ -26,6 +26,12 @@
     "lbl:bbox":"27.48444,37.43139,27.52444,37.47139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764271320539: \"ad251c00-b19d-4e16-865e-8e1eb3418301\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302652
+        "gn:id":302652,
+        "ovtr:id":"ad251c00-b19d-4e16-865e-8e1eb3418301"
     },
     "wof:country":"TR",
     "wof:geomhash":"e86c39c6939fbe8cba0e2d9cdc45116c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242898529,
-    "wof:lastmodified":1566586749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinarcik",
     "wof:parent_id":890462233,
     "wof:placetype":"locality",

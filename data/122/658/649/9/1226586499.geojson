@@ -26,6 +26,12 @@
     "lbl:bbox":"36.25624,38.50053,36.29624,38.54053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024457586486: \"a4c54be5-9fce-4521-8f7b-69ee0a1a9c56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315731
+        "gn:id":315731,
+        "ovtr:id":"a4c54be5-9fce-4521-8f7b-69ee0a1a9c56"
     },
     "wof:country":"TR",
     "wof:geomhash":"509c8c096ea999d31a2eb5a32d21704d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226586499,
-    "wof:lastmodified":1566587728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasirci",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

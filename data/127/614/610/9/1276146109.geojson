@@ -26,6 +26,12 @@
     "lbl:bbox":"32.69768,41.13466,32.73768,41.17466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042826964367: \"3545a2e9-3e4b-4c5e-95bc-2d73a6d2b114\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737292
+        "gn:id":737292,
+        "ovtr:id":"3545a2e9-3e4b-4c5e-95bc-2d73a6d2b114"
     },
     "wof:country":"TR",
     "wof:geomhash":"7d08a6d07a34f362b16161d361a11a94",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276146109,
-    "wof:lastmodified":1566584011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikizilcaoren",
     "wof:parent_id":890462641,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.89922,37.939,43.93922,37.979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494764781187: \"fba46bb4-0957-46bb-acd5-d24fc9a1677f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307710
+        "gn:id":307710,
+        "ovtr:id":"fba46bb4-0957-46bb-acd5-d24fc9a1677f"
     },
     "wof:country":"TR",
     "wof:geomhash":"ffeed034c16ea6e622b3c9d3e1c453fd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226059367,
-    "wof:lastmodified":1566587688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirbali",
     "wof:parent_id":890460983,
     "wof:placetype":"locality",

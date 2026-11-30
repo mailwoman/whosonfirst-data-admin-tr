@@ -26,6 +26,12 @@
     "lbl:bbox":"43.59667,37.86333,43.63667,37.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356786119873: \"83f77f93-3837-4108-8d4f-a093d3f2f755\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297727
+        "gn:id":297727,
+        "ovtr:id":"83f77f93-3837-4108-8d4f-a093d3f2f755"
     },
     "wof:country":"TR",
     "wof:geomhash":"cbbe0dc07d6c1cff7894d990ac555495",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209840485,
-    "wof:lastmodified":1566584424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yankiveren",
     "wof:parent_id":890461373,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.64441,37.75614,37.68441,37.79614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790102620925: \"bfd50d46-1703-4450-ad65-9121fe37f16c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7520494
+        "gn:id":7520494,
+        "ovtr:id":"bfd50d46-1703-4450-ad65-9121fe37f16c"
     },
     "wof:country":"TR",
     "wof:geomhash":"f31fe5cea2be286e094ea229df70bd94",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276885311,
-    "wof:lastmodified":1566583745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarbasi",
     "wof:parent_id":890460139,
     "wof:placetype":"locality",

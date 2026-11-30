@@ -26,6 +26,12 @@
     "lbl:bbox":"33.95772,41.4577,33.99772,41.4977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923912707177: \"5576eeeb-fef6-496e-8760-3797f3c9c9c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8021229
+        "gn:id":8021229,
+        "ovtr:id":"5576eeeb-fef6-496e-8760-3797f3c9c9c4"
     },
     "wof:country":"TR",
     "wof:geomhash":"bdc5d0846d4a950e0115b1b5d35d2b27",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209045247,
-    "wof:lastmodified":1566584587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cavandur",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

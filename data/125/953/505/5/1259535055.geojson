@@ -26,6 +26,12 @@
     "lbl:bbox":"33.07638,41.19279,33.11638,41.23279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073114137524: \"e3aec070-1734-4463-ad0b-4341ce3b17cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751167
+        "gn:id":751167,
+        "ovtr:id":"e3aec070-1734-4463-ad0b-4341ce3b17cd"
     },
     "wof:country":"TR",
     "wof:geomhash":"9e1353ede3a07a447b2c66219415f66c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259535055,
-    "wof:lastmodified":1566587210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balcikhisar",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

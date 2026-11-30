@@ -26,6 +26,12 @@
     "lbl:bbox":"37.22101,40.50192,37.26101,40.54192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539437617698: \"47c49bdd-9702-457a-b1d9-2b8a296173aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691171
+        "gn:id":7691171,
+        "ovtr:id":"47c49bdd-9702-457a-b1d9-2b8a296173aa"
     },
     "wof:country":"TR",
     "wof:geomhash":"03402e84b9512bce81e5886bc736c2cb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276254671,
-    "wof:lastmodified":1566584055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmacik",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.81194,39.95278,26.85194,39.99278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389536857892: \"7de29124-02f0-4684-b673-1ba38769c28a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313036
+        "gn:id":313036,
+        "ovtr:id":"7de29124-02f0-4684-b673-1ba38769c28a"
     },
     "wof:country":"TR",
     "wof:geomhash":"faeb66aa44b446b04df4acb2e2c25655",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225910615,
-    "wof:lastmodified":1566587898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacikasim",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

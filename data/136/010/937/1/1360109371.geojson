@@ -26,6 +26,12 @@
     "lbl:bbox":"31.46231,41.13632,31.50231,41.17632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245822910613: \"b0fccf05-0155-418d-bd0b-98c53f179085\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8042681
+        "gn:id":8042681,
+        "ovtr:id":"b0fccf05-0155-418d-bd0b-98c53f179085"
     },
     "wof:country":"TR",
     "wof:geomhash":"2e2e128600411cd7559796c16e769f74",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360109371,
-    "wof:lastmodified":1566585948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bektasli",
     "wof:parent_id":890461687,
     "wof:placetype":"locality",

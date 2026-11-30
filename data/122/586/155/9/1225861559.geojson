@@ -26,6 +26,12 @@
     "lbl:bbox":"38.21414,39.90011,38.25414,39.94011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299091849128: \"375cdf2b-d5d8-4738-b74b-b50d95071a1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304975
+        "gn:id":304975,
+        "ovtr:id":"375cdf2b-d5d8-4738-b74b-b50d95071a1e"
     },
     "wof:country":"TR",
     "wof:geomhash":"0c5d894b7d5a864a8845915d9f38e541",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225861559,
-    "wof:lastmodified":1566587815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaribogaz",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

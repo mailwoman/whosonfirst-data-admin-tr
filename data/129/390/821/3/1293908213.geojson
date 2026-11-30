@@ -26,6 +26,12 @@
     "lbl:bbox":"34.96243,37.74093,35.00243,37.78093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674070040721: \"053b7e16-6130-49d5-99c2-5887e7a3ed97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304989
+        "gn:id":304989,
+        "ovtr:id":"053b7e16-6130-49d5-99c2-5887e7a3ed97"
     },
     "wof:country":"TR",
     "wof:geomhash":"b890547b7b5bd422b9b51ae4825dd3e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293908213,
-    "wof:lastmodified":1566583119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahmatli",
     "wof:parent_id":890462451,
     "wof:placetype":"locality",

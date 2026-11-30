@@ -26,6 +26,12 @@
     "lbl:bbox":"29.54208,39.79213,29.58208,39.83213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954252739181: \"fd32d5f4-d2b1-4106-b4ba-5b2748ff4bc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299138
+        "gn:id":299138,
+        "ovtr:id":"fd32d5f4-d2b1-4106-b4ba-5b2748ff4bc3"
     },
     "wof:country":"TR",
     "wof:geomhash":"9cff6a0c7ed16b3e59b9e427c5e74e2a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259904667,
-    "wof:lastmodified":1566587268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiraz",
     "wof:parent_id":1108709455,
     "wof:placetype":"locality",

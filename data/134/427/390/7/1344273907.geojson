@@ -26,6 +26,12 @@
     "lbl:bbox":"33.64051,37.86425,33.68051,37.90425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195694152628: \"a60d975c-49a7-4814-af6e-bce0a268c174\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299178
+        "gn:id":299178,
+        "ovtr:id":"a60d975c-49a7-4814-af6e-bce0a268c174"
     },
     "wof:country":"TR",
     "wof:geomhash":"405401955ff454d83ac8aa719273ea07",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344273907,
-    "wof:lastmodified":1566582746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tilkili Mahallesi",
     "wof:parent_id":890460133,
     "wof:placetype":"locality",

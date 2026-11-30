@@ -26,6 +26,12 @@
     "lbl:bbox":"35.55472,37.14861,35.59472,37.18861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934069605550: \"14a74d1c-5ec7-4fdb-8c89-051534fa4325\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312886
+        "gn:id":312886,
+        "ovtr:id":"14a74d1c-5ec7-4fdb-8c89-051534fa4325"
     },
     "wof:country":"TR",
     "wof:geomhash":"1e2abb8771010a49d59ca94f2d5b4946",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293711973,
-    "wof:lastmodified":1566583316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakkibeyli",
     "wof:parent_id":1108709855,
     "wof:placetype":"locality",

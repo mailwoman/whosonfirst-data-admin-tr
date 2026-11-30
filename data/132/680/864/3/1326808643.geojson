@@ -26,6 +26,12 @@
     "lbl:bbox":"28.23532,39.22207,28.27532,39.26207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405452842602: \"8d8818ac-cf05-4507-a543-fa16995d6fe4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8549664
+        "gn:id":8549664,
+        "ovtr:id":"8d8818ac-cf05-4507-a543-fa16995d6fe4"
     },
     "wof:country":"TR",
     "wof:geomhash":"5cf330a8127e81f41fd4b4b8cc43480f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326808643,
-    "wof:lastmodified":1566581653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danacayiri",
     "wof:parent_id":1108709835,
     "wof:placetype":"locality",

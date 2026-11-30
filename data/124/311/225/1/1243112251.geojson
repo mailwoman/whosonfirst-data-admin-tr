@@ -26,6 +26,12 @@
     "lbl:bbox":"27.2668,39.05485,27.3068,39.09485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773689630340: \"25ab8535-b776-4c7a-9d53-08b4471bd35f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9888130
+        "gn:id":9888130,
+        "ovtr:id":"25ab8535-b776-4c7a-9d53-08b4471bd35f"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e153fc10db4587b6f223d5cec19df31",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243112251,
-    "wof:lastmodified":1566587119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sucali",
     "wof:parent_id":1108709601,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.1905,37.05123,39.2305,37.09123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762068204698: \"be077514-7649-41c1-9ffa-50847e6273f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319264
+        "gn:id":319264,
+        "ovtr:id":"be077514-7649-41c1-9ffa-50847e6273f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"a0bab49cc0ef2dfaea44e930b402b5e3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209740991,
-    "wof:lastmodified":1566584732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catali",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

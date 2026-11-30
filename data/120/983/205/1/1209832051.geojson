@@ -26,6 +26,12 @@
     "lbl:bbox":"29.12949,38.75199,29.16949,38.79199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275463478323: \"c17e2c43-1283-4b69-8f14-f3827557cff2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312841
+        "gn:id":312841,
+        "ovtr:id":"c17e2c43-1283-4b69-8f14-f3827557cff2"
     },
     "wof:country":"TR",
     "wof:geomhash":"1956b59a8364d5da8158d6c6da158a4d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209832051,
-    "wof:lastmodified":1566584415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halilefendiciftligikoyu",
     "wof:parent_id":890462163,
     "wof:placetype":"locality",

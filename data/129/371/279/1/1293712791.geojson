@@ -27,6 +27,12 @@
     "lbl:bbox":"39.02778,36.89333,39.06778,36.93333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792910301074: \"9fb4680a-4323-428f-be23-daf98a5430e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":439036
+        "gn:id":439036,
+        "ovtr:id":"9fb4680a-4323-428f-be23-daf98a5430e1"
     },
     "wof:country":"TR",
     "wof:geomhash":"ed165269d5b152c39880193ac378c561",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293712791,
-    "wof:lastmodified":1566583318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telnasir",
     "wof:parent_id":890461929,
     "wof:placetype":"locality",

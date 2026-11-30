@@ -26,6 +26,12 @@
     "lbl:bbox":"30.18303,38.17824,30.22303,38.21824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995953128846: \"78976170-cd3b-4cfb-8b04-314baf2e792c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308430
+        "gn:id":308430,
+        "ovtr:id":"78976170-cd3b-4cfb-8b04-314baf2e792c"
     },
     "wof:country":"TR",
     "wof:geomhash":"798155223143ffe2b875fc953c6005d2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344263347,
-    "wof:lastmodified":1566582679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazanpinar",
     "wof:parent_id":890461199,
     "wof:placetype":"locality",

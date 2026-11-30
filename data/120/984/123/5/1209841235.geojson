@@ -26,6 +26,12 @@
     "lbl:bbox":"40.32888,40.88214,40.36888,40.92214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449886165307: \"adcad8e8-743c-49f6-809b-31cb4867f9dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7551796
+        "gn:id":7551796,
+        "ovtr:id":"adcad8e8-743c-49f6-809b-31cb4867f9dd"
     },
     "wof:country":"TR",
     "wof:geomhash":"7870d59610e53dd2937913301b588b6b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209841235,
-    "wof:lastmodified":1566584440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarli",
     "wof:parent_id":890463433,
     "wof:placetype":"locality",

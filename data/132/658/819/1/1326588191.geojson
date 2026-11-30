@@ -26,6 +26,12 @@
     "lbl:bbox":"26.64969,41.7364,26.68969,41.7764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994036634043: \"2e1a2ab1-836a-4aa8-8f63-ba792b72324b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742379
+        "gn:id":742379,
+        "ovtr:id":"2e1a2ab1-836a-4aa8-8f63-ba792b72324b"
     },
     "wof:country":"TR",
     "wof:geomhash":"6bcca22b2cf22690990f90e49bc4b994",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326588191,
-    "wof:lastmodified":1566581698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukdolluk",
     "wof:parent_id":890461029,
     "wof:placetype":"locality",

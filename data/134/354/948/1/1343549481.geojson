@@ -26,6 +26,12 @@
     "lbl:bbox":"28.41806,39.31292,28.45806,39.35292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971647764083: \"158bd4d6-edbe-4d82-ba91-8d5a30fc0cc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296492
+        "gn:id":296492,
+        "ovtr:id":"158bd4d6-edbe-4d82-ba91-8d5a30fc0cc7"
     },
     "wof:country":"TR",
     "wof:geomhash":"ef80fbd70a42a196b35ed36f8604b2c9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343549481,
-    "wof:lastmodified":1566582213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaricamli",
     "wof:parent_id":1108709389,
     "wof:placetype":"locality",

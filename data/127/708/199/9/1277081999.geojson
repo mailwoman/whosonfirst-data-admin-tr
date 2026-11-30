@@ -26,6 +26,12 @@
     "lbl:bbox":"37.85719,37.72254,37.89719,37.76254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257892470230: \"414b0d37-2c2b-44ea-8119-4991f9734fb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323419
+        "gn:id":323419,
+        "ovtr:id":"414b0d37-2c2b-44ea-8119-4991f9734fb6"
     },
     "wof:country":"TR",
     "wof:geomhash":"1b2e8be382fb29af368f012dd850243e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277081999,
-    "wof:lastmodified":1566583677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicoplu",
     "wof:parent_id":890464115,
     "wof:placetype":"locality",

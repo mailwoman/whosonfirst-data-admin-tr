@@ -26,6 +26,12 @@
     "lbl:bbox":"35.56744,40.0649,35.60744,40.1049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319166001293: \"ecf0920a-f223-481d-8fa6-bf77086685ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748765
+        "gn:id":748765,
+        "ovtr:id":"ecf0920a-f223-481d-8fa6-bf77086685ad"
     },
     "wof:country":"TR",
     "wof:geomhash":"47670c4dc6e48402e386ae0c61eabb73",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310526895,
-    "wof:lastmodified":1566585560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunulyurdu",
     "wof:parent_id":1108710049,
     "wof:placetype":"locality",

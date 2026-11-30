@@ -26,6 +26,12 @@
     "lbl:bbox":"33.1901,40.46444,33.2301,40.50444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483761198226: \"7064e186-96fe-43ef-a099-dbd5c253b933\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750138
+        "gn:id":750138,
+        "ovtr:id":"7064e186-96fe-43ef-a099-dbd5c253b933"
     },
     "wof:country":"TR",
     "wof:geomhash":"7d0cedd2ab845bb1e9d1c2bfa571784a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276359295,
-    "wof:lastmodified":1566583906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukyakali",
     "wof:parent_id":890462535,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.29522,38.96797,30.33522,39.00797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054592995818: \"fb145179-39f6-46e0-a72b-1ea0b42277cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309791
+        "gn:id":309791,
+        "ovtr:id":"fb145179-39f6-46e0-a72b-1ea0b42277cb"
     },
     "wof:country":"TR",
     "wof:geomhash":"859c6b07d9f01d99a5cfb785a27843e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226541025,
-    "wof:lastmodified":1566588084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cumali",
     "wof:parent_id":890461667,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.17915,41.81428,34.21915,41.85428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776157768163: \"ae2d82b0-9926-4ab8-9fae-625273ab4bba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743811
+        "gn:id":743811,
+        "ovtr:id":"ae2d82b0-9926-4ab8-9fae-625273ab4bba"
     },
     "wof:country":"TR",
     "wof:geomhash":"2c06f4932d55c7ae147d08b3f6001d70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343512871,
-    "wof:lastmodified":1566582602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavakli",
     "wof:parent_id":890460687,
     "wof:placetype":"locality",

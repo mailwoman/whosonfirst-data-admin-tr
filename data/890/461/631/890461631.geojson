@@ -18,6 +18,13 @@
     "lbl:longitude":37.372843,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 314830: \"Antep\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/314830"
+        }
+    ],
     "mps:latitude":37.051067,
     "mps:longitude":37.368381,
     "mz:hierarchy_label":1,
@@ -348,7 +355,8 @@
         "\u0490\u0430\u0437\u0456\u0430\u043d\u0442\u0435\u043f"
     ],
     "name:und_x_variant":[
-        "Ay\u0131ntap"
+        "Ay\u0131ntap",
+        "Antep"
     ],
     "name:urd_x_preferred":[
         "\u063a\u0627\u0632\u06cc \u0639\u06cc\u0646\u062a\u0627\u0628"
@@ -527,7 +535,7 @@
         }
     ],
     "wof:id":890461631,
-    "wof:lastmodified":1690875374,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Gaziantep",
     "wof:parent_id":890462533,

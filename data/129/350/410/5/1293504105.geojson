@@ -26,6 +26,12 @@
     "lbl:bbox":"38.75083,38.00963,38.79083,38.04963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473865212365: \"367a73e5-546e-40f2-b3e0-365c143ce8f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299646
+        "gn:id":299646,
+        "ovtr:id":"367a73e5-546e-40f2-b3e0-365c143ce8f1"
     },
     "wof:country":"TR",
     "wof:geomhash":"e59f5efc82e87d24025363083a39d297",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293504105,
-    "wof:lastmodified":1566583431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkoz",
     "wof:parent_id":1108709831,
     "wof:placetype":"locality",

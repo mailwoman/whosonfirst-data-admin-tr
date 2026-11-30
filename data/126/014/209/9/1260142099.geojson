@@ -26,6 +26,12 @@
     "lbl:bbox":"34.66235,40.59556,34.70235,40.63556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746428272096: \"e8ebd507-e123-4e15-a8bf-e4ef63a589b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749935
+        "gn:id":749935,
+        "ovtr:id":"e8ebd507-e123-4e15-a8bf-e4ef63a589b1"
     },
     "wof:country":"TR",
     "wof:geomhash":"d43aae5f5230d03e848a8e8521be006c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260142099,
-    "wof:lastmodified":1566585086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calticak",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

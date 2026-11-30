@@ -26,6 +26,12 @@
     "lbl:bbox":"30.39235,40.98799,30.43235,41.02799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197441206989: \"d7d21a1a-28db-4b26-bbb5-fb1c58e8da38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742356
+        "gn:id":742356,
+        "ovtr:id":"d7d21a1a-28db-4b26-bbb5-fb1c58e8da38"
     },
     "wof:country":"TR",
     "wof:geomhash":"d91cfafc38d3aac3dcf58cf6cec3ff4b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193153613,
-    "wof:lastmodified":1566584943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkisla",
     "wof:parent_id":1108709645,
     "wof:placetype":"locality",

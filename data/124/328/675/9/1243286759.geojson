@@ -26,6 +26,12 @@
     "lbl:bbox":"29.175,38.54028,29.215,38.58028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979774001687: \"237dbf0f-4733-427f-91df-59dca1c46797\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318302
+        "gn:id":318302,
+        "ovtr:id":"237dbf0f-4733-427f-91df-59dca1c46797"
     },
     "wof:country":"TR",
     "wof:geomhash":"c0a22a2f23e8f1b3034cc7b3a0ddd369",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243286759,
-    "wof:lastmodified":1566587134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cirpicilar",
     "wof:parent_id":1108709949,
     "wof:placetype":"locality",

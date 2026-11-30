@@ -26,6 +26,12 @@
     "lbl:bbox":"27.11789,40.07029,27.15789,40.11029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611971324235: \"70a627ee-018b-406a-8df1-bbd1c1b487ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752054
+        "gn:id":752054,
+        "ovtr:id":"70a627ee-018b-406a-8df1-bbd1c1b487ee"
     },
     "wof:country":"TR",
     "wof:geomhash":"33118fa5be84b5b04ba6a7ef093ae101",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343637419,
-    "wof:lastmodified":1566582281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altikulac",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

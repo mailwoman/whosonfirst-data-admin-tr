@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50019,41.43813,33.54019,41.47813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258241176230: \"3e9d90e8-b6bf-41b8-a577-cecf782967ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8026376
+        "gn:id":8026376,
+        "ovtr:id":"3e9d90e8-b6bf-41b8-a577-cecf782967ad"
     },
     "wof:country":"TR",
     "wof:geomhash":"c5d4607f7d13c34dfa0234b3c8a54939",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293926435,
-    "wof:lastmodified":1566583411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazicameydan",
     "wof:parent_id":890463479,
     "wof:placetype":"locality",

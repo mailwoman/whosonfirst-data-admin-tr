@@ -26,6 +26,12 @@
     "lbl:bbox":"33.6511,39.84542,33.6911,39.88542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992759986123: \"910f6aaf-7eda-426c-8b1c-5e424cf9a26b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7755210
+        "gn:id":7755210,
+        "ovtr:id":"910f6aaf-7eda-426c-8b1c-5e424cf9a26b"
     },
     "wof:country":"TR",
     "wof:geomhash":"d1b1cb87b277898ac304cac9a9503d1b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292920165,
-    "wof:lastmodified":1566583183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isiklar",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

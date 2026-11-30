@@ -26,6 +26,12 @@
     "lbl:bbox":"31.91172,41.22455,31.95172,41.26455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811307477257: \"8f999d25-b8c9-44a9-b728-40c57cd096e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8199743
+        "gn:id":8199743,
+        "ovtr:id":"8f999d25-b8c9-44a9-b728-40c57cd096e4"
     },
     "wof:country":"TR",
     "wof:geomhash":"aa37823921423b56263a6d168519203b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310718369,
-    "wof:lastmodified":1566585493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yilanlicakuz",
     "wof:parent_id":890464313,
     "wof:placetype":"locality",

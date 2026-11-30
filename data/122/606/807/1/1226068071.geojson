@@ -26,6 +26,12 @@
     "lbl:bbox":"32.60327,40.92546,32.64327,40.96546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985071418513: \"5d773dcc-ace1-44f8-9ea8-9ec4e440766a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029502
+        "gn:id":8029502,
+        "ovtr:id":"5d773dcc-ace1-44f8-9ea8-9ec4e440766a"
     },
     "wof:country":"TR",
     "wof:geomhash":"b5027d453436dd90672cee0ffb067d52",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226068071,
-    "wof:lastmodified":1566588064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Topcali",
     "wof:parent_id":890462325,
     "wof:placetype":"locality",

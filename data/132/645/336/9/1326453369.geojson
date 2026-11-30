@@ -26,6 +26,12 @@
     "lbl:bbox":"27.89167,38.61889,27.93167,38.65889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653829084237: \"adfc8a39-b307-44c2-81cd-bec5be5ba18e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312922
+        "gn:id":312922,
+        "ovtr:id":"adfc8a39-b307-44c2-81cd-bec5be5ba18e"
     },
     "wof:country":"TR",
     "wof:geomhash":"a6791a65fb99c78676c27c1280c16375",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326453369,
-    "wof:lastmodified":1566581626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciveliler",
     "wof:parent_id":1108709525,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.74151,40.55154,32.78151,40.59154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645208430454: \"db962612-75d9-41a5-947f-f69235907180\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747694
+        "gn:id":747694,
+        "ovtr:id":"db962612-75d9-41a5-947f-f69235907180"
     },
     "wof:country":"TR",
     "wof:geomhash":"e21e5dc6f877f71a806b9bfb5914b9fc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327159075,
-    "wof:lastmodified":1566581794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egerlikozoren",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.99833,36.95417,31.03833,36.99417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880931769213: \"d13ee610-b167-4a8a-a255-0e579c07b4e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319521
+        "gn:id":319521,
+        "ovtr:id":"d13ee610-b167-4a8a-a255-0e579c07b4e9"
     },
     "wof:country":"TR",
     "wof:geomhash":"3643e09529d45f86718b0a4cb1b3160d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243574287,
-    "wof:lastmodified":1566586937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canakci",
     "wof:parent_id":890463871,
     "wof:placetype":"locality",

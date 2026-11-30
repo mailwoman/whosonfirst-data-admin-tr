@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37804,40.20548,35.41804,40.24548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277950055956: \"263fee56-24e4-4919-a2b1-f2f7eaf62ab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746109
+        "gn:id":746109,
+        "ovtr:id":"263fee56-24e4-4919-a2b1-f2f7eaf62ab5"
     },
     "wof:country":"TR",
     "wof:geomhash":"b21905454e5d9363146008026e90dd0b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259905519,
-    "wof:lastmodified":1566587246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciilyas",
     "wof:parent_id":1108709313,
     "wof:placetype":"locality",

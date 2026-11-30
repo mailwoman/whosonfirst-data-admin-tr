@@ -26,6 +26,12 @@
     "lbl:bbox":"31.05605,38.91839,31.09605,38.95839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968712530715: \"f4a77ded-3b52-4d9c-b14a-6ff771844a2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8231774
+        "gn:id":8231774,
+        "ovtr:id":"f4a77ded-3b52-4d9c-b14a-6ff771844a2f"
     },
     "wof:country":"TR",
     "wof:geomhash":"1c7f3fbcc4851aa04672fb6a2d28ba01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327339841,
-    "wof:lastmodified":1566581875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikurudere",
     "wof:parent_id":890462013,
     "wof:placetype":"locality",

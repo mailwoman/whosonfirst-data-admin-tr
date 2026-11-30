@@ -26,6 +26,12 @@
     "lbl:bbox":"31.80736,37.80062,31.84736,37.84062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188409010477: \"e7cfefe2-7ce5-4ab6-bf11-1aeaab89d32a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298550
+        "gn:id":298550,
+        "ovtr:id":"e7cfefe2-7ce5-4ab6-bf11-1aeaab89d32a"
     },
     "wof:country":"TR",
     "wof:geomhash":"fcda9fb86de73ee909297d4dfa516fc5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243570893,
-    "wof:lastmodified":1566586936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ucpinar",
     "wof:parent_id":890463499,
     "wof:placetype":"locality",

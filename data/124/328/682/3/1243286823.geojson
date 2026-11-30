@@ -26,6 +26,12 @@
     "lbl:bbox":"41.13516,41.18632,41.17516,41.22632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128680659518: \"5b94f74f-1b9a-422f-9236-190030884381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749743
+        "gn:id":749743,
+        "ovtr:id":"5b94f74f-1b9a-422f-9236-190030884381"
     },
     "wof:country":"TR",
     "wof:geomhash":"8f30f3f87204c94b8d51cb24d9608562",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243286823,
-    "wof:lastmodified":1566587152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meyveli",
     "wof:parent_id":890462067,
     "wof:placetype":"locality",

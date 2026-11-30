@@ -26,6 +26,12 @@
     "lbl:bbox":"37.23948,39.52535,37.27948,39.56535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702480666764: \"c6283199-8741-4575-b1c8-cb1c745a34f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588756
+        "gn:id":7588756,
+        "ovtr:id":"c6283199-8741-4575-b1c8-cb1c745a34f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"dfac51ce7fe259a2d20906f839a1918e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293115303,
-    "wof:lastmodified":1566583572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizkapan",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

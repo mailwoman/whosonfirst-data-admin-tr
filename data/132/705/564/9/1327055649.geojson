@@ -26,6 +26,12 @@
     "lbl:bbox":"35.41308,41.0738,35.45308,41.1138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428395441185: \"8599c4e7-1f52-4045-9284-2b0c8b1ff633\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697868
+        "gn:id":7697868,
+        "ovtr:id":"8599c4e7-1f52-4045-9284-2b0c8b1ff633"
     },
     "wof:country":"TR",
     "wof:geomhash":"0c66dcdad82a455d9079e660125251d7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327055649,
-    "wof:lastmodified":1566581861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavakpinari",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

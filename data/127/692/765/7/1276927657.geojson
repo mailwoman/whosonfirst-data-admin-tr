@@ -26,6 +26,12 @@
     "lbl:bbox":"36.24369,38.65364,36.28369,38.69364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488604799733: \"79818282-0d44-4592-baa6-fb2bdeeeadb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7651074
+        "gn:id":7651074,
+        "ovtr:id":"79818282-0d44-4592-baa6-fb2bdeeeadb4"
     },
     "wof:country":"TR",
     "wof:geomhash":"9eb9950fc8dc903c77aee9f75b08d73c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276927657,
-    "wof:lastmodified":1566583913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizildere",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

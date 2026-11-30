@@ -26,6 +26,12 @@
     "lbl:bbox":"32.59374,41.51693,32.63374,41.55693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983554391577: \"ead7c73e-4900-42cb-89c9-010cd2af83f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028653
+        "gn:id":8028653,
+        "ovtr:id":"ead7c73e-4900-42cb-89c9-010cd2af83f2"
     },
     "wof:country":"TR",
     "wof:geomhash":"74c429059c99aa18130637211e9e90ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293908903,
-    "wof:lastmodified":1566583145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiemirce",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

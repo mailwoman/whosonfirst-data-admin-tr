@@ -26,6 +26,12 @@
     "lbl:bbox":"33.83353,40.42372,33.87353,40.46372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047336350362: \"7f4d7495-90ec-4942-8a7a-ea5b51dcf962\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750398
+        "gn:id":750398,
+        "ovtr:id":"7f4d7495-90ec-4942-8a7a-ea5b51dcf962"
     },
     "wof:country":"TR",
     "wof:geomhash":"73fae97bf13d2687a98ffcdf702c9e1a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226662867,
-    "wof:lastmodified":1566587776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozkir",
     "wof:parent_id":1108709731,
     "wof:placetype":"locality",

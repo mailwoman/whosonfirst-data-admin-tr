@@ -26,6 +26,12 @@
     "lbl:bbox":"28.81411,40.26842,28.85411,40.30842",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044992268882: \"0ba20e29-ddf7-4658-897d-793a984d4be2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742324
+        "gn:id":742324,
+        "ovtr:id":"0ba20e29-ddf7-4658-897d-793a984d4be2"
     },
     "wof:country":"TR",
     "wof:geomhash":"87c4dc31087020daa9c206fdd60b7bbe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260143983,
-    "wof:lastmodified":1566585083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukyenice",
     "wof:parent_id":890463869,
     "wof:placetype":"locality",

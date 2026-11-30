@@ -26,6 +26,12 @@
     "lbl:bbox":"39.29898,40.9852,39.33898,41.0252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790443073356: \"1d2283d4-6af2-4964-8cfe-c00e0a7275bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7548008
+        "gn:id":7548008,
+        "ovtr:id":"1d2283d4-6af2-4964-8cfe-c00e0a7275bc"
     },
     "wof:country":"TR",
     "wof:geomhash":"a1800734c5f5043364d9ce47198d1124",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343585977,
-    "wof:lastmodified":1566582623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilyasli",
     "wof:parent_id":1108709957,
     "wof:placetype":"locality",

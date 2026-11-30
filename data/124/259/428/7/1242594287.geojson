@@ -26,6 +26,12 @@
     "lbl:bbox":"30.66266,40.62697,30.70266,40.66697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274759098857: \"e95baf1c-6aab-46cb-b4e8-550278e812c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281569
+        "gn:id":8281569,
+        "ovtr:id":"e95baf1c-6aab-46cb-b4e8-550278e812c3"
     },
     "wof:country":"TR",
     "wof:geomhash":"4b325c0a5386a5a1f1089650c7a7bbc8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242594287,
-    "wof:lastmodified":1566586783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Merkezyenikoy",
     "wof:parent_id":890463201,
     "wof:placetype":"locality",

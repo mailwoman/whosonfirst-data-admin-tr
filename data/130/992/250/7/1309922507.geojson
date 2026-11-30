@@ -26,6 +26,12 @@
     "lbl:bbox":"35.5502,41.23785,35.5902,41.27785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440939443875: \"63d71765-e929-4982-a4f4-af5ec8be3394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751297
+        "gn:id":751297,
+        "ovtr:id":"63d71765-e929-4982-a4f4-af5ec8be3394"
     },
     "wof:country":"TR",
     "wof:geomhash":"8adc68e724085f395c48b102ce113504",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309922507,
-    "wof:lastmodified":1566586108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baglisakderesi",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

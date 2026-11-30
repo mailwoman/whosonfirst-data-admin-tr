@@ -26,6 +26,12 @@
     "lbl:bbox":"32.21043,37.25026,32.25043,37.29026",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740156893867: \"fa0692d7-2335-49ea-b92b-345b7a06baf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301389
+        "gn:id":301389,
+        "ovtr:id":"fa0692d7-2335-49ea-b92b-345b7a06baf1"
     },
     "wof:country":"TR",
     "wof:geomhash":"d71c2492343ada5f6cf4a79ac329af61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226267455,
-    "wof:lastmodified":1566587628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sazli",
     "wof:parent_id":890460755,
     "wof:placetype":"locality",

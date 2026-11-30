@@ -26,6 +26,12 @@
     "lbl:bbox":"31.36333,40.54667,31.40333,40.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722840423674: \"633d16b7-9aeb-43f7-a1d2-8de5ded13f4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743570
+        "gn:id":743570,
+        "ovtr:id":"633d16b7-9aeb-43f7-a1d2-8de5ded13f4b"
     },
     "wof:country":"TR",
     "wof:geomhash":"e12d2da06591a014e685f1ad73fd476a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309888865,
-    "wof:lastmodified":1566586176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kecikiran",
     "wof:parent_id":890463475,
     "wof:placetype":"locality",

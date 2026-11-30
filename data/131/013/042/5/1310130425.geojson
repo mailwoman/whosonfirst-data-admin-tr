@@ -26,6 +26,12 @@
     "lbl:bbox":"32.79179,41.48182,32.83179,41.52182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462987868900: \"d311712f-d989-4c52-a6b0-4dcc870c419e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029670
+        "gn:id":8029670,
+        "ovtr:id":"d311712f-d989-4c52-a6b0-4dcc870c419e"
     },
     "wof:country":"TR",
     "wof:geomhash":"e24ea9198bf6c158eb5896076a4dad07",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310130425,
-    "wof:lastmodified":1566585445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akkisla",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

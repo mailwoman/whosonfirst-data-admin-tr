@@ -26,6 +26,12 @@
     "lbl:bbox":"30.00585,40.95259,30.04585,40.99259",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897346745283: \"b8150f4e-98c8-4621-9128-b7ec62ae03cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8383531
+        "gn:id":8383531,
+        "ovtr:id":"b8150f4e-98c8-4621-9128-b7ec62ae03cc"
     },
     "wof:country":"TR",
     "wof:geomhash":"1404d8f6ecefc59f18611258f25fd1d8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276359277,
-    "wof:lastmodified":1566583907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serefsunger",
     "wof:parent_id":890463605,
     "wof:placetype":"locality",

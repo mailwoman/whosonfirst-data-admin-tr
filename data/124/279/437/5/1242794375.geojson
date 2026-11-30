@@ -26,6 +26,12 @@
     "lbl:bbox":"36.71803,36.94865,36.75803,36.98865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404840194615: \"8d95c012-c565-4e73-ac43-a1d7de9c8409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324673
+        "gn:id":324673,
+        "ovtr:id":"8d95c012-c565-4e73-ac43-a1d7de9c8409"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a8fa33a0cc9c9f13a9f860ac58ea6ba",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242794375,
-    "wof:lastmodified":1566587027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akinyolu",
     "wof:parent_id":1108709219,
     "wof:placetype":"locality",

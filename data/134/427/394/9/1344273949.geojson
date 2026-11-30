@@ -26,6 +26,12 @@
     "lbl:bbox":"35.56336,41.43371,35.60336,41.47371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695503842826: \"3c532ac9-8fab-4c03-9d4a-99a833838da1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751736
+        "gn:id":751736,
+        "ovtr:id":"3c532ac9-8fab-4c03-9d4a-99a833838da1"
     },
     "wof:country":"TR",
     "wof:geomhash":"3b28ee8ee6ec8d1651f8dc0db6eaa448",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344273949,
-    "wof:lastmodified":1566582753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiisirganli",
     "wof:parent_id":890462397,
     "wof:placetype":"locality",

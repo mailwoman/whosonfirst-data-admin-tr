@@ -26,6 +26,12 @@
     "lbl:bbox":"35.02237,41.83394,35.06237,41.87394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815822859219: \"6141e66a-bbbd-476b-8151-51794cb69f01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7737676
+        "gn:id":7737676,
+        "ovtr:id":"6141e66a-bbbd-476b-8151-51794cb69f01"
     },
     "wof:country":"TR",
     "wof:geomhash":"60a243f054e70b5f0e1478f730c1e0ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360210229,
-    "wof:lastmodified":1566585973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samlioglu",
     "wof:parent_id":890461085,
     "wof:placetype":"locality",

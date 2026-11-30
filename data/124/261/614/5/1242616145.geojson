@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50292,41.33406,33.54292,41.37406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847015241332: \"5e90cac3-265b-4b98-9d17-4178dc79535a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747429
+        "gn:id":747429,
+        "ovtr:id":"5e90cac3-265b-4b98-9d17-4178dc79535a"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e43a6914fce1d405e7ee4904e72cb49",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242616145,
-    "wof:lastmodified":1566586789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karamikmolla",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

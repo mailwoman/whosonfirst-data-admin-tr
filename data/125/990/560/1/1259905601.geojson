@@ -26,6 +26,12 @@
     "lbl:bbox":"35.58259,41.21923,35.62259,41.25923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804550337534: \"b1fd55fa-c91e-4951-b97b-86cb3a5f3286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698648
+        "gn:id":7698648,
+        "ovtr:id":"b1fd55fa-c91e-4951-b97b-86cb3a5f3286"
     },
     "wof:country":"TR",
     "wof:geomhash":"80fcdcd9158e152e815506b2b8724c75",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259905601,
-    "wof:lastmodified":1566587247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozyuruk",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.52456,40.95357,40.56456,40.99357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013744755515: \"df8ceb66-e473-4a14-90ac-8a77c785c310\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10248897
+        "gn:id":10248897,
+        "ovtr:id":"df8ceb66-e473-4a14-90ac-8a77c785c310"
     },
     "wof:country":"TR",
     "wof:geomhash":"96ebfc7639eff9e42d0b80d030fb2b7b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243471089,
-    "wof:lastmodified":1566586884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenikasarcilar",
     "wof:parent_id":1108709745,
     "wof:placetype":"locality",

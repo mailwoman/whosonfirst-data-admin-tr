@@ -26,6 +26,12 @@
     "lbl:bbox":"27.31077,39.46101,27.35077,39.50101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215103891907: \"1ce909b7-ccd2-4a87-83d3-fe63166293a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311523
+        "gn:id":311523,
+        "ovtr:id":"1ce909b7-ccd2-4a87-83d3-fe63166293a5"
     },
     "wof:country":"TR",
     "wof:geomhash":"2406bfb40bf49e645983f4ae594b9b44",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293478193,
-    "wof:lastmodified":1566583348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyulilica",
     "wof:parent_id":1108709221,
     "wof:placetype":"locality",

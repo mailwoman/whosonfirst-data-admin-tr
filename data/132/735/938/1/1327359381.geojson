@@ -26,6 +26,12 @@
     "lbl:bbox":"32.80516,41.66516,32.84516,41.70516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153560267038: \"1ae22289-6a0f-48c2-8517-a1b862d7d075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742464
+        "gn:id":742464,
+        "ovtr:id":"1ae22289-6a0f-48c2-8517-a1b862d7d075"
     },
     "wof:country":"TR",
     "wof:geomhash":"946d1c9bbb7950e9c542c5ff4087f7bf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327359381,
-    "wof:lastmodified":1566581880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozanli",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

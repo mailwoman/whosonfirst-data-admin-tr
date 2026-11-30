@@ -26,6 +26,12 @@
     "lbl:bbox":"31.76074,39.1432,31.80074,39.1832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403869518391: \"7ba8d5ec-7b30-4ef5-9267-12e1475c2d2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8238258
+        "gn:id":8238258,
+        "ovtr:id":"7ba8d5ec-7b30-4ef5-9267-12e1475c2d2f"
     },
     "wof:country":"TR",
     "wof:geomhash":"4ba2beabf5127c8d5421a5bbc3d43157",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344005749,
-    "wof:lastmodified":1566582388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Topal Yaylasi",
     "wof:parent_id":1108709539,
     "wof:placetype":"locality",

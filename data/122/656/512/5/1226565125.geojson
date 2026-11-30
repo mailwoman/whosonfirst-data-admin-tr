@@ -26,6 +26,12 @@
     "lbl:bbox":"35.24645,41.16333,35.28645,41.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766828960296: \"1b6fd4b2-b35f-4bdb-a702-408c4f2df2d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737262
+        "gn:id":737262,
+        "ovtr:id":"1b6fd4b2-b35f-4bdb-a702-408c4f2df2d2"
     },
     "wof:country":"TR",
     "wof:geomhash":"e19049036cd35c57911d6733cc30a151",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226565125,
-    "wof:lastmodified":1566587722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarinarli",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

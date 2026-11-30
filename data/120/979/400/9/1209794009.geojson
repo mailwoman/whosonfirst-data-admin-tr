@@ -26,6 +26,12 @@
     "lbl:bbox":"28.43826,39.37733,28.47826,39.41733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061303876258: \"bf8785e3-1683-43f0-98d7-e7fcae76c24c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296413
+        "gn:id":296413,
+        "ovtr:id":"bf8785e3-1683-43f0-98d7-e7fcae76c24c"
     },
     "wof:country":"TR",
     "wof:geomhash":"7262530633167bb3cdfc46192a6592c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209794009,
-    "wof:lastmodified":1566584447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarigocek",
     "wof:parent_id":1108709389,
     "wof:placetype":"locality",

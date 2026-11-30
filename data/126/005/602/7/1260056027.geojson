@@ -26,6 +26,12 @@
     "lbl:bbox":"27.22287,39.75387,27.26287,39.79387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850985262057: \"87dadc57-7380-4463-8b8b-ae70e460f7d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310830
+        "gn:id":310830,
+        "ovtr:id":"87dadc57-7380-4463-8b8b-ae70e460f7d2"
     },
     "wof:country":"TR",
     "wof:geomhash":"2bd290e84dcd2c0f1e83de72f5cbd8d4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260056027,
-    "wof:lastmodified":1566585264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalabakbasi",
     "wof:parent_id":1108709985,
     "wof:placetype":"locality",

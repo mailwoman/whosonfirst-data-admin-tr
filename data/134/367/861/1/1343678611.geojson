@@ -26,6 +26,12 @@
     "lbl:bbox":"32.38056,39.43556,32.42056,39.47556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538641505667: \"38b95978-c2f6-4619-865d-2bcd47a4bbb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325107
+        "gn:id":325107,
+        "ovtr:id":"38b95978-c2f6-4619-865d-2bcd47a4bbb6"
     },
     "wof:country":"TR",
     "wof:geomhash":"d4240a748dc4c107177597ca925c9dbe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343678611,
-    "wof:lastmodified":1566582638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahirlikuyu",
     "wof:parent_id":890464585,
     "wof:placetype":"locality",

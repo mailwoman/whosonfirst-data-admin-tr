@@ -26,6 +26,12 @@
     "lbl:bbox":"30.21296,38.70538,30.25296,38.74538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757965838636: \"cd933377-c278-42f9-8f32-6fed65025179\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -89,7 +95,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307626
+        "gn:id":307626,
+        "ovtr:id":"cd933377-c278-42f9-8f32-6fed65025179"
     },
     "wof:country":"TR",
     "wof:geomhash":"bd19328645d5c5ec2dc47c901ecd9f95",
@@ -103,7 +110,7 @@
         }
     ],
     "wof:id":1293784745,
-    "wof:lastmodified":1566583352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirka",
     "wof:parent_id":1108709887,
     "wof:placetype":"locality",

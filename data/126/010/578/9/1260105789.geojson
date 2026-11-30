@@ -26,6 +26,12 @@
     "lbl:bbox":"37.48954,40.3737,37.52954,40.4137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343142397671: \"d7005b06-3aaa-4a6d-8aeb-6df4841202f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743966
+        "gn:id":743966,
+        "ovtr:id":"d7005b06-3aaa-4a6d-8aeb-6df4841202f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"b63842bed56e1873083627b60b53f66d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260105789,
-    "wof:lastmodified":1566585224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karliyayla",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

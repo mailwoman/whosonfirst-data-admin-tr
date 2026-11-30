@@ -26,6 +26,12 @@
     "lbl:bbox":"34.32156,38.00759,34.36156,38.04759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443321984122: \"d6b30c98-9685-453c-a277-f8a829cebbc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297897
+        "gn:id":297897,
+        "ovtr:id":"d6b30c98-9685-453c-a277-f8a829cebbc3"
     },
     "wof:country":"TR",
     "wof:geomhash":"2f2f8bcb6a76c7ca578572e8c71609be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310617679,
-    "wof:lastmodified":1566585742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakacik",
     "wof:parent_id":1108709285,
     "wof:placetype":"locality",

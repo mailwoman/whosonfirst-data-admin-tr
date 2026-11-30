@@ -26,6 +26,12 @@
     "lbl:bbox":"35.64667,38.89667,35.68667,38.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617348987340: \"6ae69fa6-3e93-4fca-a110-a40119abbb4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301840
+        "gn:id":301840,
+        "ovtr:id":"6ae69fa6-3e93-4fca-a110-a40119abbb4f"
     },
     "wof:country":"TR",
     "wof:geomhash":"57e1cc279a94e1f7f2c92e36eb9001db",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292952057,
-    "wof:lastmodified":1566583196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saraycik",
     "wof:parent_id":890462393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.81407,39.34274,37.85407,39.38274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371029207410: \"3959d4b4-baee-4978-8d0f-f4e201f4b865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588729
+        "gn:id":7588729,
+        "ovtr:id":"3959d4b4-baee-4978-8d0f-f4e201f4b865"
     },
     "wof:country":"TR",
     "wof:geomhash":"eaf98432d6e2dcfb10f32079c6db3db4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209931001,
-    "wof:lastmodified":1566584601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kecikkaya",
     "wof:parent_id":890462009,
     "wof:placetype":"locality",

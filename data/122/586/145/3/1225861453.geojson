@@ -26,6 +26,12 @@
     "lbl:bbox":"36.33633,37.21519,36.37633,37.25519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688256510235: \"f4d54b52-0b38-4ad3-8c56-e80b783b35f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297316
+        "gn:id":297316,
+        "ovtr:id":"f4d54b52-0b38-4ad3-8c56-e80b783b35f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"27ab33e98c11bfd21b7d0f4db904eed8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225861453,
-    "wof:lastmodified":1566587807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazlamazli",
     "wof:parent_id":1108709465,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.54567,39.65755,30.58567,39.69755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735368289997: \"6acf4dcd-fca8-45ef-a8d2-2d78aebd7bdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8245833
+        "gn:id":8245833,
+        "ovtr:id":"6acf4dcd-fca8-45ef-a8d2-2d78aebd7bdc"
     },
     "wof:country":"TR",
     "wof:geomhash":"e0857220530c0f78fe585bf0774a4501",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259846207,
-    "wof:lastmodified":1566587305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarisungur",
     "wof:parent_id":1108709773,
     "wof:placetype":"locality",

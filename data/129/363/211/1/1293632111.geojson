@@ -26,6 +26,12 @@
     "lbl:bbox":"34.15712,40.89941,34.19712,40.93941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232581773074: \"267a3f48-1947-41d5-86f7-ac06aa16de5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750049
+        "gn:id":750049,
+        "ovtr:id":"267a3f48-1947-41d5-86f7-ac06aa16de5b"
     },
     "wof:country":"TR",
     "wof:geomhash":"22aa2630a0913909bc8cb76859b79641",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293632111,
-    "wof:lastmodified":1566583098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakirlar",
     "wof:parent_id":1108709931,
     "wof:placetype":"locality",

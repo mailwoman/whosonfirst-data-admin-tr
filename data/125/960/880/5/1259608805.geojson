@@ -26,6 +26,12 @@
     "lbl:bbox":"32.98596,40.31976,33.02596,40.35976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660711689006: \"2c5bd0b7-e01c-4412-b50e-1d514cfcb369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741196
+        "gn:id":741196,
+        "ovtr:id":"2c5bd0b7-e01c-4412-b50e-1d514cfcb369"
     },
     "wof:country":"TR",
     "wof:geomhash":"8516610f6fef54319258d29b38287729",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259608805,
-    "wof:lastmodified":1566587462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarikoz",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

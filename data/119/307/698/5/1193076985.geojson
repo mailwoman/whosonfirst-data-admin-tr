@@ -26,6 +26,12 @@
     "lbl:bbox":"27.60889,38.26583,27.64889,38.30583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497228008107: \"109fb4ab-a84e-45a3-ade9-6f19d66139da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324202
+        "gn:id":324202,
+        "ovtr:id":"109fb4ab-a84e-45a3-ade9-6f19d66139da"
     },
     "wof:country":"TR",
     "wof:geomhash":"8fb8733009804710da5f689c2dc3df22",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193076985,
-    "wof:lastmodified":1566584908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alankiyi",
     "wof:parent_id":890462597,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.73581,41.06152,37.77581,41.10152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674623002793: \"83ec3a89-940c-4c62-88ce-205c1e758a8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7581594
+        "gn:id":7581594,
+        "ovtr:id":"83ec3a89-940c-4c62-88ce-205c1e758a8b"
     },
     "wof:country":"TR",
     "wof:geomhash":"a8d77f927ddcce34f6d9ccc5db4a9808",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309829685,
-    "wof:lastmodified":1566586073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarlacik",
     "wof:parent_id":890461519,
     "wof:placetype":"locality",

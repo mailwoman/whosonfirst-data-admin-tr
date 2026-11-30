@@ -26,6 +26,12 @@
     "lbl:bbox":"35.98,38.36333,36.02,38.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116916688577: \"df03cfec-7fec-444c-afe8-5dc597d72304\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305975
+        "gn:id":305975,
+        "ovtr:id":"df03cfec-7fec-444c-afe8-5dc597d72304"
     },
     "wof:country":"TR",
     "wof:geomhash":"6c92ac0d19e9a487acd4259227af037b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259821969,
-    "wof:lastmodified":1566587380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukcanli",
     "wof:parent_id":890461117,
     "wof:placetype":"locality",

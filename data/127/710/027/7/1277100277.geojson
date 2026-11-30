@@ -26,6 +26,12 @@
     "lbl:bbox":"28.62083,37.08512,28.66083,37.12512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468655211209: \"31610ab7-51d2-47d5-8619-58112b7c07fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308810
+        "gn:id":308810,
+        "ovtr:id":"31610ab7-51d2-47d5-8619-58112b7c07fe"
     },
     "wof:country":"TR",
     "wof:geomhash":"fd06cf8c8ccef84bcfa34f0b8eb5656a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277100277,
-    "wof:lastmodified":1566584263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavakcali",
     "wof:parent_id":890461957,
     "wof:placetype":"locality",

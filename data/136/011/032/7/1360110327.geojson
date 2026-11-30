@@ -26,6 +26,12 @@
     "lbl:bbox":"37.45861,39.33222,37.49861,39.37222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516291433559: \"ac630dc2-e034-46d2-8934-705851c50360\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299010
+        "gn:id":299010,
+        "ovtr:id":"ac630dc2-e034-46d2-8934-705851c50360"
     },
     "wof:country":"TR",
     "wof:geomhash":"9d77848a32b9cef20e9bccf966676700",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360110327,
-    "wof:lastmodified":1566585933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Topardic",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.60231,40.09035,27.64231,40.13035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608874981210: \"02152bb7-b338-4b0e-acb5-0d510a8dba63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8543749
+        "gn:id":8543749,
+        "ovtr:id":"02152bb7-b338-4b0e-acb5-0d510a8dba63"
     },
     "wof:country":"TR",
     "wof:geomhash":"58e5efca1f9e9372268e1ee0b81e2405",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209302911,
-    "wof:lastmodified":1566584344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karalarciftligi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

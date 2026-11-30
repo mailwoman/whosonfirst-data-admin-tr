@@ -26,6 +26,12 @@
     "lbl:bbox":"37.37885,40.60658,37.41885,40.64658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559123597339: \"80047c5b-4a32-4a39-8079-0a95b4cc6e23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743007
+        "gn:id":743007,
+        "ovtr:id":"80047c5b-4a32-4a39-8079-0a95b4cc6e23"
     },
     "wof:country":"TR",
     "wof:geomhash":"07103d8dcc4b8061160b0db363033d56",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209631817,
-    "wof:lastmodified":1566584361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zafermilli",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

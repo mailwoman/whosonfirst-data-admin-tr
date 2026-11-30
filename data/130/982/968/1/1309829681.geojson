@@ -26,6 +26,12 @@
     "lbl:bbox":"34.43114,41.91648,34.47114,41.95648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733237970348: \"bac26fe2-5063-4a42-a649-eacbadbe3f90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742104
+        "gn:id":742104,
+        "ovtr:id":"bac26fe2-5063-4a42-a649-eacbadbe3f90"
     },
     "wof:country":"TR",
     "wof:geomhash":"c836c4ab67893a2733df0879b0d7bdda",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309829681,
-    "wof:lastmodified":1566586073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenigunler",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

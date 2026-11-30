@@ -26,6 +26,12 @@
     "lbl:bbox":"33.09268,37.95148,33.13268,37.99148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756284649633: \"c5891f40-173a-42ae-943d-e37035427031\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297970
+        "gn:id":297970,
+        "ovtr:id":"c5891f40-173a-42ae-943d-e37035427031"
     },
     "wof:country":"TR",
     "wof:geomhash":"3940d3d08c81ccf3b78528263eca870b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327257547,
-    "wof:lastmodified":1566581758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaglibayat",
     "wof:parent_id":1108709627,
     "wof:placetype":"locality",

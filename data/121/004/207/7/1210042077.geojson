@@ -26,6 +26,12 @@
     "lbl:bbox":"33.8933,38.77564,33.9333,38.81564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993656065164: \"886cc9e2-51e9-4971-93ee-98d0cbd144ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313042
+        "gn:id":313042,
+        "ovtr:id":"886cc9e2-51e9-4971-93ee-98d0cbd144ea"
     },
     "wof:country":"TR",
     "wof:geomhash":"47216c9416c5e89a512b822ee92176d2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210042077,
-    "wof:lastmodified":1566584899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciismailli",
     "wof:parent_id":1108709229,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.63,37.09667,39.67,37.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632072173798: \"e5ae8de0-45d5-4060-a63b-7b74ac1ce0fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302822
+        "gn:id":302822,
+        "ovtr:id":"e5ae8de0-45d5-4060-a63b-7b74ac1ce0fe"
     },
     "wof:country":"TR",
     "wof:geomhash":"8fe0eca6838b0d114710b67abf563e2d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293703447,
-    "wof:lastmodified":1566583259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasmakli",
     "wof:parent_id":890461923,
     "wof:placetype":"locality",

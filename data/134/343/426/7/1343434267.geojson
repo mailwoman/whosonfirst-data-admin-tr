@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24142,40.6905,32.28142,40.7305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496338487252: \"40d6445b-4308-4108-a63a-ab785ba2d1f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195037
+        "gn:id":8195037,
+        "ovtr:id":"40d6445b-4308-4108-a63a-ab785ba2d1f5"
     },
     "wof:country":"TR",
     "wof:geomhash":"14481b515ada84e08e367818ee2b79bd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343434267,
-    "wof:lastmodified":1566582879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muratfakilar",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

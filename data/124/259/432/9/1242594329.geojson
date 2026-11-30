@@ -26,6 +26,12 @@
     "lbl:bbox":"32.12763,41.55439,32.16763,41.59439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416636990943: \"0bdd802a-3324-475c-8f52-097a12a157f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":744482,
+        "ovtr:id":"0bdd802a-3324-475c-8f52-097a12a157f4",
         "wk:page":"K%C3%BC%C3%A7%C3%BCkk%C4%B1z%C4%B1lkum"
     },
     "wof:country":"TR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1242594329,
-    "wof:lastmodified":1566586786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkizilkum",
     "wof:parent_id":1108709723,
     "wof:placetype":"locality",

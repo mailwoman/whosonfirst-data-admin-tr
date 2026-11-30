@@ -26,6 +26,12 @@
     "lbl:bbox":"26.62515,41.81745,26.66515,41.85745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375372782875: \"db636621-d817-4c90-b760-05ca00453b30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748933
+        "gn:id":748933,
+        "ovtr:id":"db636621-d817-4c90-b760-05ca00453b30"
     },
     "wof:country":"TR",
     "wof:geomhash":"4b07389c2bb9b78380500066c19a610e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344026679,
-    "wof:lastmodified":1566582761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comlekakpinar",
     "wof:parent_id":1108709697,
     "wof:placetype":"locality",

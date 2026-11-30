@@ -26,6 +26,12 @@
     "lbl:bbox":"34.78814,37.36046,34.82814,37.40046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933637933220: \"3f5a6e0f-7f9d-4ac5-b090-0f8d46f7165e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":300827,
+        "ovtr:id":"3f5a6e0f-7f9d-4ac5-b090-0f8d46f7165e",
         "wk:page":"Ak%C3%A7atekir"
     },
     "wof:country":"TR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1277099477,
-    "wof:lastmodified":1566583688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akcatekir",
     "wof:parent_id":890460811,
     "wof:placetype":"locality",

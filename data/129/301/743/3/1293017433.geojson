@@ -26,6 +26,12 @@
     "lbl:bbox":"35.18559,40.17281,35.22559,40.21281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019903021708: \"83c4dc1a-2e6f-46d2-98f4-a2aca4bb978e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7687040
+        "gn:id":7687040,
+        "ovtr:id":"83c4dc1a-2e6f-46d2-98f4-a2aca4bb978e"
     },
     "wof:country":"TR",
     "wof:geomhash":"3a939226ea6586e28de45b3372280ead",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293017433,
-    "wof:lastmodified":1566583082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakizlik",
     "wof:parent_id":1108709313,
     "wof:placetype":"locality",

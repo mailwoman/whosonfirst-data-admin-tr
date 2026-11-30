@@ -26,6 +26,12 @@
     "lbl:bbox":"34.50196,39.1613,34.54196,39.2013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940009519834: \"b3eb5555-cc74-4fe2-bead-d567d769325b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307234
+        "gn:id":307234,
+        "ovtr:id":"b3eb5555-cc74-4fe2-bead-d567d769325b"
     },
     "wof:country":"TR",
     "wof:geomhash":"7ffe670ebbccf0d82c41e5b26e97c4b1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276924695,
-    "wof:lastmodified":1566583914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizildagyeniyapan",
     "wof:parent_id":890460229,
     "wof:placetype":"locality",

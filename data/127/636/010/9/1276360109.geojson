@@ -26,6 +26,12 @@
     "lbl:bbox":"34.50189,41.44374,34.54189,41.48374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528300364634: \"0ad155da-ca04-4f32-94d1-55503bb0d824\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751613
+        "gn:id":751613,
+        "ovtr:id":"0ad155da-ca04-4f32-94d1-55503bb0d824"
     },
     "wof:country":"TR",
     "wof:geomhash":"68e6fa060d95a4f497d9772f2ca66045",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276360109,
-    "wof:lastmodified":1566584254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asikli",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

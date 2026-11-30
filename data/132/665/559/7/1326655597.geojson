@@ -26,6 +26,12 @@
     "lbl:bbox":"33.28,38.26333,33.32,38.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620954756002: \"9d283189-1cc5-4a29-a3b2-67819cca0f66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314943
+        "gn:id":314943,
+        "ovtr:id":"9d283189-1cc5-4a29-a3b2-67819cca0f66"
     },
     "wof:country":"TR",
     "wof:geomhash":"19c67463a9f56d618586b3d361594325",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655597,
-    "wof:lastmodified":1566582047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Filikcitol Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

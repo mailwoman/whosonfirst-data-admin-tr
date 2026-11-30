@@ -26,6 +26,12 @@
     "lbl:bbox":"29.99397,37.5985,30.03397,37.6385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015453791799: \"a67bb314-a089-4181-a2cf-d73b351992a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8208040
+        "gn:id":8208040,
+        "ovtr:id":"a67bb314-a089-4181-a2cf-d73b351992a5"
     },
     "wof:country":"TR",
     "wof:geomhash":"fefb010bf5b5eaac0c92ccdb1d04e51d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343827591,
-    "wof:lastmodified":1566582471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Muslimler",
     "wof:parent_id":890463173,
     "wof:placetype":"locality",

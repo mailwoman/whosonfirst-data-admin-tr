@@ -26,6 +26,12 @@
     "lbl:bbox":"31.7569,41.36813,31.7969,41.40813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928436401282: \"07c10503-c930-47a6-bcab-6bdb5ccc7f8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741137
+        "gn:id":741137,
+        "ovtr:id":"07c10503-c930-47a6-bcab-6bdb5ccc7f8f"
     },
     "wof:country":"TR",
     "wof:geomhash":"c2ccf9ee1269788d560d3b8a507c3946",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277090929,
-    "wof:lastmodified":1566583698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olukyani",
     "wof:parent_id":1108709749,
     "wof:placetype":"locality",

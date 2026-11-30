@@ -26,6 +26,12 @@
     "lbl:bbox":"38.71532,37.2249,38.75532,37.2649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150392213425: \"f56ff77d-19db-4dd2-a36e-70d736c21394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11180437
+        "gn:id":11180437,
+        "ovtr:id":"f56ff77d-19db-4dd2-a36e-70d736c21394"
     },
     "wof:country":"TR",
     "wof:geomhash":"a41c84c44c60cb32b0ce0b167e3523c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225969063,
-    "wof:lastmodified":1566587867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uyuzpynarkey",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

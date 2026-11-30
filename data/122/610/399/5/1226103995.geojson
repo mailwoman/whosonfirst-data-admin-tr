@@ -26,6 +26,12 @@
     "lbl:bbox":"34.74403,40.11131,34.78403,40.15131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624284353174: \"46370fb2-0121-4081-8145-894e8db7f460\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7746842
+        "gn:id":7746842,
+        "ovtr:id":"46370fb2-0121-4081-8145-894e8db7f460"
     },
     "wof:country":"TR",
     "wof:geomhash":"25ccf0df41218d44f8d68bcff00ddf98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226103995,
-    "wof:lastmodified":1566587596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dedepinari",
     "wof:parent_id":1108709273,
     "wof:placetype":"locality",

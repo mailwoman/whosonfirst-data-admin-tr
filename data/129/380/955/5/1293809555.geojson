@@ -26,6 +26,12 @@
     "lbl:bbox":"26.90079,41.59609,26.94079,41.63609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423473475136: \"c2acddab-1e18-495c-be10-8f66ba24ec87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10307315
+        "gn:id":10307315,
+        "ovtr:id":"c2acddab-1e18-495c-be10-8f66ba24ec87"
     },
     "wof:country":"TR",
     "wof:geomhash":"5166c3ffb5a6e93ea65911c664f63b02",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293809555,
-    "wof:lastmodified":1566583597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azizbaba",
     "wof:parent_id":890462611,
     "wof:placetype":"locality",

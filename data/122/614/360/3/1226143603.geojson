@@ -26,6 +26,12 @@
     "lbl:bbox":"29.93171,38.43903,29.97171,38.47903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719582807898: \"f61bd035-e9d0-42f6-a3ec-55c42a3cc199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8227238
+        "gn:id":8227238,
+        "ovtr:id":"f61bd035-e9d0-42f6-a3ec-55c42a3cc199"
     },
     "wof:country":"TR",
     "wof:geomhash":"4db4aa887964c9a483c00164da6c5214",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226143603,
-    "wof:lastmodified":1566587903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanikoren",
     "wof:parent_id":890461685,
     "wof:placetype":"locality",

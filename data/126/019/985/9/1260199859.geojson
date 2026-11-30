@@ -26,6 +26,12 @@
     "lbl:bbox":"36.7825,39.14368,36.8225,39.18368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657796101296: \"e0544771-ba7b-4f75-bdca-a6f0c7cc12e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299692
+        "gn:id":299692,
+        "ovtr:id":"e0544771-ba7b-4f75-bdca-a6f0c7cc12e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"25a5d8b4dd959c435e17b2cc50d606aa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260199859,
-    "wof:lastmodified":1566585232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taslihuyuk",
     "wof:parent_id":890463225,
     "wof:placetype":"locality",

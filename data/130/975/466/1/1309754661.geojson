@@ -26,6 +26,12 @@
     "lbl:bbox":"33.92638,39.22147,33.96638,39.26147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097030797549: \"42be41d4-8096-4b8c-9d46-c14b79e6dee0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297937
+        "gn:id":297937,
+        "ovtr:id":"42be41d4-8096-4b8c-9d46-c14b79e6dee0"
     },
     "wof:country":"TR",
     "wof:geomhash":"189b2413989d7c4d2a30c93d41737de5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309754661,
-    "wof:lastmodified":1566586183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagmurluarmutlu",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

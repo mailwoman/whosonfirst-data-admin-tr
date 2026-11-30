@@ -26,6 +26,12 @@
     "lbl:bbox":"32.90576,38.06778,32.94576,38.10778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555704578851: \"9b9fef02-baca-41f9-a19d-7e19f30f68d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307306
+        "gn:id":307306,
+        "ovtr:id":"9b9fef02-baca-41f9-a19d-7e19f30f68d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"137c87707be5b0bdb0d11e17a337a1ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226671651,
-    "wof:lastmodified":1566587742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilcakuyu",
     "wof:parent_id":1108709873,
     "wof:placetype":"locality",

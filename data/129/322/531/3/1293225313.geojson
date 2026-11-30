@@ -26,6 +26,12 @@
     "lbl:bbox":"33.06417,40.26584,33.10417,40.30584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230751963743: \"d5f372ed-d05c-41c7-a220-b5d442c3b1b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742949
+        "gn:id":742949,
+        "ovtr:id":"d5f372ed-d05c-41c7-a220-b5d442c3b1b2"
     },
     "wof:country":"TR",
     "wof:geomhash":"956d7af1a25a858be05e90e18cd83175",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293225313,
-    "wof:lastmodified":1566583371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiziloz",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

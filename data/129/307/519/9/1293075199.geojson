@@ -26,6 +26,12 @@
     "lbl:bbox":"29.70917,38.20028,29.74917,38.24028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781715253142: \"d1b1c4c7-b5ed-40fc-a4c9-0a9defd19fda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309218
+        "gn:id":309218,
+        "ovtr:id":"d1b1c4c7-b5ed-40fc-a4c9-0a9defd19fda"
     },
     "wof:country":"TR",
     "wof:geomhash":"cc20fea66ae8067a63232d7d7f11f0ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293075199,
-    "wof:lastmodified":1566582995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karayahsilar",
     "wof:parent_id":1108710069,
     "wof:placetype":"locality",

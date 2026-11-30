@@ -26,6 +26,12 @@
     "lbl:bbox":"33.5261,39.77489,33.5661,39.81489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402199550327: \"bf3d01e2-2255-4375-9b73-c8b2954e62ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325120
+        "gn:id":325120,
+        "ovtr:id":"bf3d01e2-2255-4375-9b73-c8b2954e62ee"
     },
     "wof:country":"TR",
     "wof:geomhash":"28effd56e85d9e19c7b904877c0e3283",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326654809,
-    "wof:lastmodified":1566582061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahili",
     "wof:parent_id":1108709743,
     "wof:placetype":"locality",

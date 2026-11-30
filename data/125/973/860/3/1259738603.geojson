@@ -26,6 +26,12 @@
     "lbl:bbox":"38.69152,39.5115,38.73152,39.5515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845918422861: \"5418abbf-3906-4fc1-9dca-f9ee2b67ab1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297923
+        "gn:id":297923,
+        "ovtr:id":"5418abbf-3906-4fc1-9dca-f9ee2b67ab1e"
     },
     "wof:country":"TR",
     "wof:geomhash":"5b5d92f7116e218ca9d6846838fa0065",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259738603,
-    "wof:lastmodified":1566587496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yahsilar",
     "wof:parent_id":890462479,
     "wof:placetype":"locality",

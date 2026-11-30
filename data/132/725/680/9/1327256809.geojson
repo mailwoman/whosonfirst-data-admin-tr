@@ -26,6 +26,12 @@
     "lbl:bbox":"37.61333,39.31333,37.65333,39.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627259240799: \"c867229c-8df9-469e-bc09-a960522d28fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302289
+        "gn:id":302289,
+        "ovtr:id":"c867229c-8df9-469e-bc09-a960522d28fd"
     },
     "wof:country":"TR",
     "wof:geomhash":"4ea726977c7740bdaf1b1eed0b039ded",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327256809,
-    "wof:lastmodified":1566581760,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sacayagi",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

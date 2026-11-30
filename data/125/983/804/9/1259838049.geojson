@@ -26,6 +26,12 @@
     "lbl:bbox":"39.89667,37.99667,39.93667,38.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432310239844: \"a742f5c1-d1d1-4409-9610-330d76acb9c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302095
+        "gn:id":302095,
+        "ovtr:id":"a742f5c1-d1d1-4409-9610-330d76acb9c6"
     },
     "wof:country":"TR",
     "wof:geomhash":"53ec910aea6a8b306eb3449329286720",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259838049,
-    "wof:lastmodified":1566587301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakkulak",
     "wof:parent_id":1108709641,
     "wof:placetype":"locality",

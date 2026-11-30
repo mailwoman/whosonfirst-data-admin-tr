@@ -26,6 +26,12 @@
     "lbl:bbox":"27.00575,39.87691,27.04575,39.91691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418305046764: \"3a0f8593-cf2c-4e26-9806-c2c14046131d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503316
+        "gn:id":7503316,
+        "ovtr:id":"3a0f8593-cf2c-4e26-9806-c2c14046131d"
     },
     "wof:country":"TR",
     "wof:geomhash":"1305aea7c700f4455f3fee582dae7925",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309969325,
-    "wof:lastmodified":1566586024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskiyayla",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

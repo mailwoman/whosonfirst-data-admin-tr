@@ -26,6 +26,12 @@
     "lbl:bbox":"31.02279,36.88441,31.06279,36.92441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473367813717: \"28508d2c-1595-4728-8f69-e343b8d42aab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8073418
+        "gn:id":8073418,
+        "ovtr:id":"28508d2c-1595-4728-8f69-e343b8d42aab"
     },
     "wof:country":"TR",
     "wof:geomhash":"f5bef87660145c8c5d24183c3356f6ce",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225830853,
-    "wof:lastmodified":1566588141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicatma",
     "wof:parent_id":890463871,
     "wof:placetype":"locality",

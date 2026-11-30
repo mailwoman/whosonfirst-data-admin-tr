@@ -26,6 +26,12 @@
     "lbl:bbox":"32.67764,40.99202,32.71764,41.03202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767000802486: \"fa642faa-cffd-4f02-a98c-9d7d12da7a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748018
+        "gn:id":748018,
+        "ovtr:id":"fa642faa-cffd-4f02-a98c-9d7d12da7a0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"bc0a7e314aebd9192a33c1c5dc485184",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310422323,
-    "wof:lastmodified":1566585605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dogancilar",
     "wof:parent_id":890462325,
     "wof:placetype":"locality",

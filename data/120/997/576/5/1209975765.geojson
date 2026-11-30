@@ -26,6 +26,12 @@
     "lbl:bbox":"29.53528,38.23917,29.57528,38.27917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246953496772: \"03fc5561-aeb5-451f-abb9-d8ba9f3a62d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311607
+        "gn:id":311607,
+        "ovtr:id":"03fc5561-aeb5-451f-abb9-d8ba9f3a62d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"047f4c1f60ed997ea5b0deeb151e5625",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209975765,
-    "wof:lastmodified":1566584372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ikizbaba",
     "wof:parent_id":1108709371,
     "wof:placetype":"locality",

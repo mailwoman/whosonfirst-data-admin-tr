@@ -26,6 +26,12 @@
     "lbl:bbox":"35.79932,41.57806,35.83932,41.61806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943826714515: \"ee9e3692-8158-48de-be0e-5f3c1bd76969\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698223
+        "gn:id":7698223,
+        "ovtr:id":"ee9e3692-8158-48de-be0e-5f3c1bd76969"
     },
     "wof:country":"TR",
     "wof:geomhash":"2c3b0c61d4885f283020e8c13212d496",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209029583,
-    "wof:lastmodified":1566584654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkavakpinari",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

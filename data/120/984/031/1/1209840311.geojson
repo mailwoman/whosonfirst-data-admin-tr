@@ -26,6 +26,12 @@
     "lbl:bbox":"36.97183,39.8923,37.01183,39.9323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310506773398: \"2b780395-6d32-4d79-a274-a160d3386a92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310012
+        "gn:id":310012,
+        "ovtr:id":"2b780395-6d32-4d79-a274-a160d3386a92"
     },
     "wof:country":"TR",
     "wof:geomhash":"8f69c75ad9ecd691c3094e9e183bb601",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209840311,
-    "wof:lastmodified":1566584427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karacayir",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

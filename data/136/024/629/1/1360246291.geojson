@@ -26,6 +26,12 @@
     "lbl:bbox":"38.55365,40.91721,38.59365,40.95721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372577261496: \"1bd5a026-9e92-4582-a55d-be540f0aaf28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7569565
+        "gn:id":7569565,
+        "ovtr:id":"1bd5a026-9e92-4582-a55d-be540f0aaf28"
     },
     "wof:country":"TR",
     "wof:geomhash":"3b90c0916d2b222b607c741fbf7c8e61",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1360246291,
-    "wof:lastmodified":1566585806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yolagzi",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

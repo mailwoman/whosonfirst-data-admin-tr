@@ -26,6 +26,12 @@
     "lbl:bbox":"37.76333,39.04667,37.80333,39.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704565681762: \"3a6ff74e-6aff-47da-8019-78a832b2ba0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309400
+        "gn:id":309400,
+        "ovtr:id":"3a6ff74e-6aff-47da-8019-78a832b2ba0e"
     },
     "wof:country":"TR",
     "wof:geomhash":"9139a941986b3d4f37802dec060b6704",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467931,
-    "wof:lastmodified":1566587980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karapinar",
     "wof:parent_id":890463221,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.27283,41.06695,37.31283,41.10695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979575025463: \"1eb8d3ea-a63f-4cd3-8c9f-43e6549bfa6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7579925
+        "gn:id":7579925,
+        "ovtr:id":"1eb8d3ea-a63f-4cd3-8c9f-43e6549bfa6b"
     },
     "wof:country":"TR",
     "wof:geomhash":"2a98492f08be8f427a79895c7d3fdf0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260096793,
-    "wof:lastmodified":1566585125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazikonagi",
     "wof:parent_id":890463343,
     "wof:placetype":"locality",

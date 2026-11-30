@@ -26,6 +26,12 @@
     "lbl:bbox":"36.45207,38.53891,36.49207,38.57891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641445109938: \"e2e484d5-8d04-4f99-9523-4e2a9219570f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7651059
+        "gn:id":7651059,
+        "ovtr:id":"e2e484d5-8d04-4f99-9523-4e2a9219570f"
     },
     "wof:country":"TR",
     "wof:geomhash":"67b1994b32d182d589276ccff4fa1b01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326481597,
-    "wof:lastmodified":1566581989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiskacli",
     "wof:parent_id":1108709853,
     "wof:placetype":"locality",

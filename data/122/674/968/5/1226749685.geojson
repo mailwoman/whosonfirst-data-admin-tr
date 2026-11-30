@@ -26,6 +26,12 @@
     "lbl:bbox":"37.50386,37.72698,37.54386,37.76698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683766706932: \"3a994f46-6d77-4314-8ab6-70240656267c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323466
+        "gn:id":323466,
+        "ovtr:id":"3a994f46-6d77-4314-8ab6-70240656267c"
     },
     "wof:country":"TR",
     "wof:geomhash":"30cd1b7ade2e26c8176e5b80c0b7b4e4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226749685,
-    "wof:lastmodified":1566587646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiazapli",
     "wof:parent_id":890460139,
     "wof:placetype":"locality",

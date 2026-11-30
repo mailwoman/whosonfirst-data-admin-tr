@@ -26,6 +26,12 @@
     "lbl:bbox":"36.16694,37.5501,36.20694,37.5901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878081541772: \"cb642b32-fb8a-4d59-995b-65de7f188337\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -281,7 +287,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639550
+        "gn:id":7639550,
+        "ovtr:id":"cb642b32-fb8a-4d59-995b-65de7f188337"
     },
     "wof:country":"TR",
     "wof:geomhash":"9728000b8d890ea71aed65b0871b0de8",
@@ -295,7 +302,7 @@
         }
     ],
     "wof:id":1293800579,
-    "wof:lastmodified":1566583621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayseri",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

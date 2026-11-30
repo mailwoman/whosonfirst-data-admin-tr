@@ -26,6 +26,12 @@
     "lbl:bbox":"31.81539,40.76507,31.85539,40.80507",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502002545563: \"0e9c807e-d1b1-4454-936f-7f303e52f583\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185534
+        "gn:id":8185534,
+        "ovtr:id":"0e9c807e-d1b1-4454-936f-7f303e52f583"
     },
     "wof:country":"TR",
     "wof:geomhash":"a93bdce42805f937da3d6c6267b9cd09",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360268399,
-    "wof:lastmodified":1566585969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kandamis",
     "wof:parent_id":890462577,
     "wof:placetype":"locality",

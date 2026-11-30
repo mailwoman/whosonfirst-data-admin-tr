@@ -26,6 +26,12 @@
     "lbl:bbox":"36.78524,39.67006,36.82524,39.71006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275039503832: \"c7e3bc9e-76e9-4aed-935a-12801f047162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320827
+        "gn:id":320827,
+        "ovtr:id":"c7e3bc9e-76e9-4aed-935a-12801f047162"
     },
     "wof:country":"TR",
     "wof:geomhash":"524e73180fde46bab49409e64dcfca4e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344182807,
-    "wof:lastmodified":1566582716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostancik",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

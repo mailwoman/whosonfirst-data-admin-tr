@@ -26,6 +26,12 @@
     "lbl:bbox":"34.12001,37.55111,34.16001,37.59111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380081413625: \"1a4f0dd7-c294-48bb-9001-5f1d89b49114\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325424
+        "gn:id":325424,
+        "ovtr:id":"1a4f0dd7-c294-48bb-9001-5f1d89b49114"
     },
     "wof:country":"TR",
     "wof:geomhash":"78b0f60423c2fdd6153e465b6eb4f265",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209732059,
-    "wof:lastmodified":1566584719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Acipinar",
     "wof:parent_id":890461839,
     "wof:placetype":"locality",

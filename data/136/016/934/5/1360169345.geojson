@@ -26,6 +26,12 @@
     "lbl:bbox":"41.33881,41.30359,41.37881,41.34359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953429050854: \"9e9e82db-9572-4773-9889-e56e44aa4c66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751733
+        "gn:id":751733,
+        "ovtr:id":"9e9e82db-9572-4773-9889-e56e44aa4c66"
     },
     "wof:country":"TR",
     "wof:geomhash":"e79104ec2a7bbf989efef60c36cbbf35",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360169345,
-    "wof:lastmodified":1566585937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagisahinler",
     "wof:parent_id":890461623,
     "wof:placetype":"locality",

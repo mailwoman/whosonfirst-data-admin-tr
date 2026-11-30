@@ -26,6 +26,12 @@
     "lbl:bbox":"27.29122,41.56122,27.33122,41.60122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139877492126: \"34d0a0d3-ee3f-4ee0-a24c-0479abac1313\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748189
+        "gn:id":748189,
+        "ovtr:id":"34d0a0d3-ee3f-4ee0-a24c-0479abac1313"
     },
     "wof:country":"TR",
     "wof:geomhash":"f3f75b48fd4011586f8480c28ff3cca1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309931551,
-    "wof:lastmodified":1566586129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Devecatagi",
     "wof:parent_id":890462611,
     "wof:placetype":"locality",

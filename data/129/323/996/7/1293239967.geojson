@@ -26,6 +26,12 @@
     "lbl:bbox":"31.11,39.40194,31.15,39.44194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665653386931: \"050fe1a0-c37f-4402-a530-8249c8d4edc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296700
+        "gn:id":296700,
+        "ovtr:id":"050fe1a0-c37f-4402-a530-8249c8d4edc4"
     },
     "wof:country":"TR",
     "wof:geomhash":"d55d9d80353d17a2a4a5946d7fb26e5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293239967,
-    "wof:lastmodified":1566583269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildizoren",
     "wof:parent_id":890464417,
     "wof:placetype":"locality",

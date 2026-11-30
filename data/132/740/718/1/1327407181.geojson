@@ -26,6 +26,12 @@
     "lbl:bbox":"32.3106,40.6938,32.3506,40.7338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328358094864: \"a7135e2b-ca72-47f6-a01d-dc58b3245563\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195074
+        "gn:id":8195074,
+        "ovtr:id":"a7135e2b-ca72-47f6-a01d-dc58b3245563"
     },
     "wof:country":"TR",
     "wof:geomhash":"f9e9c1c48807ad1fb809d42ae3fd71a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327407181,
-    "wof:lastmodified":1566581784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agizorenguney",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

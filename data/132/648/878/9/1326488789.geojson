@@ -26,6 +26,12 @@
     "lbl:bbox":"26.92821,41.7161,26.96821,41.7561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703552616604: \"b3f77546-394c-4a00-b1fd-a0587ea72489\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750195
+        "gn:id":750195,
+        "ovtr:id":"b3f77546-394c-4a00-b1fd-a0587ea72489"
     },
     "wof:country":"TR",
     "wof:geomhash":"60613483fe2b759b7e2b77f2d808dffa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326488789,
-    "wof:lastmodified":1566581992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukgerdelli",
     "wof:parent_id":1108709913,
     "wof:placetype":"locality",

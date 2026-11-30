@@ -26,6 +26,12 @@
     "lbl:bbox":"41.44829,41.27982,41.48829,41.31982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034867098837: \"419d3c59-9522-47af-98cb-eb0501ad9aa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7547613
+        "gn:id":7547613,
+        "ovtr:id":"419d3c59-9522-47af-98cb-eb0501ad9aa2"
     },
     "wof:country":"TR",
     "wof:geomhash":"8b2295c351f47297d29e1e66f6ae1f5c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276855775,
-    "wof:lastmodified":1566584073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boyuncak",
     "wof:parent_id":890461623,
     "wof:placetype":"locality",

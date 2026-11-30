@@ -26,6 +26,12 @@
     "lbl:bbox":"28.20388,40.12804,28.24388,40.16804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695355534300: \"6a022bee-9aae-4862-95d6-c20b905851f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8523950
+        "gn:id":8523950,
+        "ovtr:id":"6a022bee-9aae-4862-95d6-c20b905851f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"8571a6205901187fa01f7e7d318d1066",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326911753,
-    "wof:lastmodified":1566582042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenisaribey",
     "wof:parent_id":890461019,
     "wof:placetype":"locality",

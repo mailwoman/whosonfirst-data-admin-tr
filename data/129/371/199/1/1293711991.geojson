@@ -26,6 +26,12 @@
     "lbl:bbox":"43.57252,39.9445,43.61252,39.9845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637063993338: \"95c06df3-03d3-44ef-8ea6-ff2c9870ec4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7509649
+        "gn:id":7509649,
+        "ovtr:id":"95c06df3-03d3-44ef-8ea6-ff2c9870ec4e"
     },
     "wof:country":"TR",
     "wof:geomhash":"cd49577ed49dbe7a17a936abc77918c5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293711991,
-    "wof:lastmodified":1566583316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariabdal",
     "wof:parent_id":890463299,
     "wof:placetype":"locality",

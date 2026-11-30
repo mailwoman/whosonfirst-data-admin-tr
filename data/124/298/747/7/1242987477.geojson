@@ -26,6 +26,12 @@
     "lbl:bbox":"26.96333,41.19667,27.00333,41.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708204171356: \"042712ab-d833-4379-8224-230009c9e95a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745004
+        "gn:id":745004,
+        "ovtr:id":"042712ab-d833-4379-8224-230009c9e95a"
     },
     "wof:country":"TR",
     "wof:geomhash":"aeb6a811efe7102af05bfbec61a2cdb1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242987477,
-    "wof:lastmodified":1566587049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabahuyuk",
     "wof:parent_id":1108709583,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.85401,41.5,32.89401,41.54",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320142293739: \"cd8cfe7c-44a9-4158-b879-ac32f4973043\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746032
+        "gn:id":746032,
+        "ovtr:id":"cd8cfe7c-44a9-4158-b879-ac32f4973043"
     },
     "wof:country":"TR",
     "wof:geomhash":"6a6041e0adc846b582f25c266f209a85",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292929483,
-    "wof:lastmodified":1566583169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacisaban",
     "wof:parent_id":890460371,
     "wof:placetype":"locality",

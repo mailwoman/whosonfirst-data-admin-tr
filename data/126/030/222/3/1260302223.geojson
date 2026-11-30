@@ -26,6 +26,12 @@
     "lbl:bbox":"35.7752,37.04898,35.8152,37.08898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824055527130: \"1667f3c9-f27c-4413-8536-6cc5e4747475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305886
+        "gn:id":305886,
+        "ovtr:id":"1667f3c9-f27c-4413-8536-6cc5e4747475"
     },
     "wof:country":"TR",
     "wof:geomhash":"af42892b5c21fe8fbe0472b0c9b3df05",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260302223,
-    "wof:lastmodified":1566585161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukmangit",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

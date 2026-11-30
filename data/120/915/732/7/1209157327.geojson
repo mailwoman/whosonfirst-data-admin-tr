@@ -26,6 +26,12 @@
     "lbl:bbox":"33.98035,41.68252,34.02035,41.72252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563155251920: \"120bf40e-7125-4f28-8b2f-959c77cdf1f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738460
+        "gn:id":738460,
+        "ovtr:id":"120bf40e-7125-4f28-8b2f-959c77cdf1f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"56fe7e656a7c2e3a93191c9276bd8e19",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209157327,
-    "wof:lastmodified":1566584454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulamis",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

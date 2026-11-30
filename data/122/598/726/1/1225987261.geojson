@@ -26,6 +26,12 @@
     "lbl:bbox":"33.35539,41.29817,33.39539,41.33817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308990750876: \"a288e347-3d8c-4511-bceb-73c1105607f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737289
+        "gn:id":737289,
+        "ovtr:id":"a288e347-3d8c-4511-bceb-73c1105607f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"03a5658fd648f70162ccb0d99a05c8d3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225987261,
-    "wof:lastmodified":1566587902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukari Iksizoren",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

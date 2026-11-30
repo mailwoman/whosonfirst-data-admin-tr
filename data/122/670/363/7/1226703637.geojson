@@ -26,6 +26,12 @@
     "lbl:bbox":"29.62884,41.13106,29.66884,41.17106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956580050621: \"52659947-c10b-44e5-854b-4e6fabab66f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6955978
+        "gn:id":6955978,
+        "ovtr:id":"52659947-c10b-44e5-854b-4e6fabab66f5"
     },
     "wof:country":"TR",
     "wof:geomhash":"773fc9dd94cd254cab8e82caf93911b6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226703637,
-    "wof:lastmodified":1566587994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cayirbasi",
     "wof:parent_id":890461727,
     "wof:placetype":"locality",

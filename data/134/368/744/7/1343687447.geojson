@@ -26,6 +26,12 @@
     "lbl:bbox":"41.23702,37.88744,41.27702,37.92744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324091343231: \"f81bde32-f353-4216-be6d-bd7c5864cd32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451776
+        "gn:id":7451776,
+        "ovtr:id":"f81bde32-f353-4216-be6d-bd7c5864cd32"
     },
     "wof:country":"TR",
     "wof:geomhash":"4bb39b53e3c4cbbd129db6a67bb945f0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343687447,
-    "wof:lastmodified":1566582570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agilcik",
     "wof:parent_id":1108709369,
     "wof:placetype":"locality",

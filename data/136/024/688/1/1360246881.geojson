@@ -26,6 +26,12 @@
     "lbl:bbox":"35.11087,40.63434,35.15087,40.67434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802597627898: \"e420259b-9a0b-4609-b08a-63c725b5b32f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7742458
+        "gn:id":7742458,
+        "ovtr:id":"e420259b-9a0b-4609-b08a-63c725b5b32f"
     },
     "wof:country":"TR",
     "wof:geomhash":"36c221d386f3dfd02878769b6ed4640d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360246881,
-    "wof:lastmodified":1566585805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogacik",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

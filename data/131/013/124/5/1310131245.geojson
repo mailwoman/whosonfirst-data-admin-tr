@@ -26,6 +26,12 @@
     "lbl:bbox":"29.11472,39.50806,29.15472,39.54806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903639343488: \"820633b1-dac4-4025-8471-62eabc69d5ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297560
+        "gn:id":297560,
+        "ovtr:id":"820633b1-dac4-4025-8471-62eabc69d5ca"
     },
     "wof:country":"TR",
     "wof:geomhash":"fa9d9ec17ca5cc82d94564de953cbb86",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310131245,
-    "wof:lastmodified":1566585451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yatakli",
     "wof:parent_id":890463043,
     "wof:placetype":"locality",

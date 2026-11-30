@@ -26,6 +26,12 @@
     "lbl:bbox":"30.2645,36.52679,30.3045,36.56679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760133824845: \"47a47a6a-91c1-4a62-aa07-e6df6e4a97f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319747
+        "gn:id":319747,
+        "ovtr:id":"47a47a6a-91c1-4a62-aa07-e6df6e4a97f6"
     },
     "wof:country":"TR",
     "wof:geomhash":"48652b0ddeb7027456c5399ce12f8eab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310325115,
-    "wof:lastmodified":1566585719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calti",
     "wof:parent_id":890463099,
     "wof:placetype":"locality",

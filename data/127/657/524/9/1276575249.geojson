@@ -26,6 +26,12 @@
     "lbl:bbox":"35.20879,37.16048,35.24879,37.20048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037272919264: \"9ca6fcc1-5322-4665-83d2-d6799ae8caf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307649
+        "gn:id":307649,
+        "ovtr:id":"9ca6fcc1-5322-4665-83d2-d6799ae8caf3"
     },
     "wof:country":"TR",
     "wof:geomhash":"a58d0a0e452674cc9f2df1ed916d222d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276575249,
-    "wof:lastmodified":1566583970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirikli",
     "wof:parent_id":890461559,
     "wof:placetype":"locality",

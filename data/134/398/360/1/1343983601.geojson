@@ -26,6 +26,12 @@
     "lbl:bbox":"36.9913,38.95597,37.0313,38.99597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264195990064: \"236f56b4-1813-4d44-b49a-af493b0d6348\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303982
+        "gn:id":303982,
+        "ovtr:id":"236f56b4-1813-4d44-b49a-af493b0d6348"
     },
     "wof:country":"TR",
     "wof:geomhash":"5bb10c56cade78f054ba8d4d200d988b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343983601,
-    "wof:lastmodified":1566582230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nadiroglu",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

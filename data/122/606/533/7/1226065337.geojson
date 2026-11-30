@@ -26,6 +26,12 @@
     "lbl:bbox":"30.33562,37.06806,30.37562,37.10806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778568248871: \"d1292d8e-f018-4491-aa73-4a5edd26d377\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309116
+        "gn:id":309116,
+        "ovtr:id":"d1292d8e-f018-4491-aa73-4a5edd26d377"
     },
     "wof:country":"TR",
     "wof:geomhash":"9fecbe4741acd613bc253073ffdd223e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226065337,
-    "wof:lastmodified":1566588047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kargin",
     "wof:parent_id":890460807,
     "wof:placetype":"locality",

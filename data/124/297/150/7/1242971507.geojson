@@ -26,6 +26,12 @@
     "lbl:bbox":"30.67278,38.72417,30.71278,38.76417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621380477710: \"7e49a75f-6865-452e-8de0-2be707969ed4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319169
+        "gn:id":319169,
+        "ovtr:id":"7e49a75f-6865-452e-8de0-2be707969ed4"
     },
     "wof:country":"TR",
     "wof:geomhash":"2e71d4a5f01978bec084a87a7c86f494",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242971507,
-    "wof:lastmodified":1566587072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cavdarli",
     "wof:parent_id":890461281,
     "wof:placetype":"locality",

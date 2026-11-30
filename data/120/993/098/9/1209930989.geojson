@@ -26,6 +26,12 @@
     "lbl:bbox":"32.504,41.44717,32.544,41.48717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631502775136: \"24458fb7-6aad-4bb2-83ae-2002df16d7b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029362
+        "gn:id":8029362,
+        "ovtr:id":"24458fb7-6aad-4bb2-83ae-2002df16d7b0"
     },
     "wof:country":"TR",
     "wof:geomhash":"af2960fd885b18e90f4fb0795d9da407",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209930989,
-    "wof:lastmodified":1566584596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiyiklar",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

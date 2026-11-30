@@ -26,6 +26,12 @@
     "lbl:bbox":"33.02099,36.82528,33.06099,36.86528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905538404844: \"8a459855-6156-4b93-bd0c-af2ee2a89561\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7855644
+        "gn:id":7855644,
+        "ovtr:id":"8a459855-6156-4b93-bd0c-af2ee2a89561"
     },
     "wof:country":"TR",
     "wof:geomhash":"5077a73dd3ec4f42466e4ed1ddd03d04",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327082951,
-    "wof:lastmodified":1566581553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gozle Yaylasi",
     "wof:parent_id":890464447,
     "wof:placetype":"locality",

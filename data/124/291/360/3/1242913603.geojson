@@ -26,6 +26,12 @@
     "lbl:bbox":"27.38414,38.4637,27.42414,38.5037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447818863252: \"0f5ace6a-5070-4608-a092-9fd1fd6b6205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323781
+        "gn:id":323781,
+        "ovtr:id":"0f5ace6a-5070-4608-a092-9fd1fd6b6205"
     },
     "wof:country":"TR",
     "wof:geomhash":"beeb6c16adbad997d289144a56d3ec82",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242913603,
-    "wof:lastmodified":1566587062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ansizca",
     "wof:parent_id":890464235,
     "wof:placetype":"locality",

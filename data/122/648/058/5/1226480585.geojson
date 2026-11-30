@@ -27,6 +27,12 @@
     "lbl:bbox":"33.87833,39.15972,33.91833,39.19972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602539043352: \"e6eeb0a2-356a-4efa-ad74-e0c6fe7e4123\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320045
+        "gn:id":320045,
+        "ovtr:id":"e6eeb0a2-356a-4efa-ad74-e0c6fe7e4123"
     },
     "wof:country":"TR",
     "wof:geomhash":"a9364ea559e5c7a7fb2ad93d8fb4e0be",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226480585,
-    "wof:lastmodified":1566588022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cadirlihaciyusuf",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

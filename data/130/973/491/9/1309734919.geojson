@@ -26,6 +26,12 @@
     "lbl:bbox":"31.5486,38.71472,31.5886,38.75472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347241638429: \"c4690640-4682-41fa-925e-f1711507455a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309140
+        "gn:id":309140,
+        "ovtr:id":"c4690640-4682-41fa-925e-f1711507455a"
     },
     "wof:country":"TR",
     "wof:geomhash":"cca528b1f1bd67a24f3dbb939bf2d560",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309734919,
-    "wof:lastmodified":1566586158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kargali",
     "wof:parent_id":890461887,
     "wof:placetype":"locality",

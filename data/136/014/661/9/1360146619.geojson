@@ -26,6 +26,12 @@
     "lbl:bbox":"34.36626,40.6749,34.40626,40.7149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936192191268: \"8f2b21cb-092f-4758-9d69-f954c0d17f21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737256
+        "gn:id":737256,
+        "ovtr:id":"8f2b21cb-092f-4758-9d69-f954c0d17f21"
     },
     "wof:country":"TR",
     "wof:geomhash":"bba068e87cbf0d9791442d04accae576",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360146619,
-    "wof:lastmodified":1566585826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariorenseki",
     "wof:parent_id":1108709215,
     "wof:placetype":"locality",

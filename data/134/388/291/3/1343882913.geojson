@@ -26,6 +26,12 @@
     "lbl:bbox":"32.89134,41.17617,32.93134,41.21617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818601301984: \"9f5421e2-c160-4624-99d8-0a0937a54c2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749031
+        "gn:id":749031,
+        "ovtr:id":"9f5421e2-c160-4624-99d8-0a0937a54c2e"
     },
     "wof:country":"TR",
     "wof:geomhash":"124143c81c164a7b903bc8e0179a44a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343882913,
-    "wof:lastmodified":1566582900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciraklar",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

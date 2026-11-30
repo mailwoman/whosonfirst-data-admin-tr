@@ -26,6 +26,12 @@
     "lbl:bbox":"30.35006,39.32595,30.39006,39.36595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967042398559: \"97b2045d-70a4-4535-82c3-3036eaaab3c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313799
+        "gn:id":313799,
+        "ovtr:id":"97b2045d-70a4-4535-82c3-3036eaaab3c1"
     },
     "wof:country":"TR",
     "wof:geomhash":"7507552d5fdbd1dfabe477a4acef0dfb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276493383,
-    "wof:lastmodified":1566584067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gucenoluk",
     "wof:parent_id":890464477,
     "wof:placetype":"locality",

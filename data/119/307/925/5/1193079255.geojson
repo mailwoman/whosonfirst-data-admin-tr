@@ -26,6 +26,12 @@
     "lbl:bbox":"33.48813,39.33399,33.52813,39.37399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718751514878: \"2a910433-db73-4592-9d47-16b21866f6fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309099
+        "gn:id":309099,
+        "ovtr:id":"2a910433-db73-4592-9d47-16b21866f6fa"
     },
     "wof:country":"TR",
     "wof:geomhash":"38a9c4a102c0f2f333be9117e91e3a7c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193079255,
-    "wof:lastmodified":1566584906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karginyenice",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.2114,36.99117,31.2514,37.03117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457567775413: \"f3b6e9c0-6734-4899-9768-8591afdcac32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308148
+        "gn:id":308148,
+        "ovtr:id":"f3b6e9c0-6734-4899-9768-8591afdcac32"
     },
     "wof:country":"TR",
     "wof:geomhash":"835805dd9a8d3950ebe41b7e5d40601e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327427363,
-    "wof:lastmodified":1566582121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagirin",
     "wof:parent_id":890464359,
     "wof:placetype":"locality",

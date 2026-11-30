@@ -26,6 +26,12 @@
     "lbl:bbox":"30.47813,40.74639,30.51813,40.78639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772820860431: \"9acf237b-9e45-4caa-aca1-e616e95d536f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281605
+        "gn:id":8281605,
+        "ovtr:id":"9acf237b-9e45-4caa-aca1-e616e95d536f"
     },
     "wof:country":"TR",
     "wof:geomhash":"47b157c6a0d442094ae9ab22097b6b58",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343687339,
-    "wof:lastmodified":1566582562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukesence",
     "wof:parent_id":1108709489,
     "wof:placetype":"locality",

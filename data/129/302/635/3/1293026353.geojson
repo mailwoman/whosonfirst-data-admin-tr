@@ -26,6 +26,12 @@
     "lbl:bbox":"27.32635,40.90385,27.36635,40.94385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596158037406: \"f0403317-16b4-4e90-a932-a01d0c19e256\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737297
+        "gn:id":737297,
+        "ovtr:id":"f0403317-16b4-4e90-a932-a01d0c19e256"
     },
     "wof:country":"TR",
     "wof:geomhash":"4d1a6c4f55553349e43a0e98229ecea2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293026353,
-    "wof:lastmodified":1566583529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikilicli",
     "wof:parent_id":890461857,
     "wof:placetype":"locality",

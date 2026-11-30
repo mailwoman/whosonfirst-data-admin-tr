@@ -26,6 +26,12 @@
     "lbl:bbox":"30.08056,38.1625,30.12056,38.2025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107521150275: \"b7341f3e-0cc5-418a-ac51-b48f12153b8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318783
+        "gn:id":318783,
+        "ovtr:id":"b7341f3e-0cc5-418a-ac51-b48f12153b8e"
     },
     "wof:country":"TR",
     "wof:geomhash":"b8a3ba473e13d4685b5606356420a7eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310406455,
-    "wof:lastmodified":1566585499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerityaylasi",
     "wof:parent_id":890461199,
     "wof:placetype":"locality",

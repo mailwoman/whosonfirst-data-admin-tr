@@ -26,6 +26,12 @@
     "lbl:bbox":"33.81272,40.04716,33.85272,40.08716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886720366025: \"4d00bd5c-f293-4ae2-87ea-3c3db22f89e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7754625
+        "gn:id":7754625,
+        "ovtr:id":"4d00bd5c-f293-4ae2-87ea-3c3db22f89e5"
     },
     "wof:country":"TR",
     "wof:geomhash":"7ea6a54e0f4e56575fcf7fefec04d2c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360210171,
-    "wof:lastmodified":1566585977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikarakisik",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.87764,39.49601,33.91764,39.53601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904601420179: \"7327996c-f752-44f9-a4dd-e74445b4ee30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312934
+        "gn:id":312934,
+        "ovtr:id":"7327996c-f752-44f9-a4dd-e74445b4ee30"
     },
     "wof:country":"TR",
     "wof:geomhash":"2dc8eb6b24231aa431a9f83b6d292966",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310143949,
-    "wof:lastmodified":1566585455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciselimli",
     "wof:parent_id":890460539,
     "wof:placetype":"locality",

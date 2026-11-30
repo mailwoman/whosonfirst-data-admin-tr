@@ -26,6 +26,12 @@
     "lbl:bbox":"27.08809,39.80854,27.12809,39.84854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219309148211: \"07660091-91dc-4250-9351-bbc8c152f50c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296480
+        "gn:id":296480,
+        "ovtr:id":"07660091-91dc-4250-9351-bbc8c152f50c"
     },
     "wof:country":"TR",
     "wof:geomhash":"16eb56a8867735fcf0c641df0c27facc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309969327,
-    "wof:lastmodified":1566586024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaricavus",
     "wof:parent_id":1108709985,
     "wof:placetype":"locality",

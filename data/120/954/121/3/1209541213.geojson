@@ -26,6 +26,12 @@
     "lbl:bbox":"36.92076,37.36729,36.96076,37.40729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171260926516: \"d8b2eb1c-c8dd-4a0e-9ee6-f01bb66fa591\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299915
+        "gn:id":299915,
+        "ovtr:id":"d8b2eb1c-c8dd-4a0e-9ee6-f01bb66fa591"
     },
     "wof:country":"TR",
     "wof:geomhash":"e7d3193846c0f54ceaf1ab52911e98d1",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209541213,
-    "wof:lastmodified":1566584298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahtalidedeler",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

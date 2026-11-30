@@ -26,6 +26,12 @@
     "lbl:bbox":"35.42279,36.82475,35.46279,36.86475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878642694245: \"c663254e-9efb-4177-a2a0-3cd603eddab3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642384
+        "gn:id":7642384,
+        "ovtr:id":"c663254e-9efb-4177-a2a0-3cd603eddab3"
     },
     "wof:country":"TR",
     "wof:geomhash":"d0679cb63516b2143a2de8fa352f768a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293406733,
-    "wof:lastmodified":1566583335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagdicli",
     "wof:parent_id":890463425,
     "wof:placetype":"locality",

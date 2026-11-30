@@ -26,6 +26,12 @@
     "lbl:bbox":"38.40864,37.55537,38.44864,37.59537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706140520893: \"9a32cf34-2afb-4a2d-b36a-1154905140cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10972854
+        "gn:id":10972854,
+        "ovtr:id":"9a32cf34-2afb-4a2d-b36a-1154905140cf"
     },
     "wof:country":"TR",
     "wof:geomhash":"67a68729844b601e0985296511760aa6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226551753,
-    "wof:lastmodified":1566588028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulpinar",
     "wof:parent_id":890464159,
     "wof:placetype":"locality",

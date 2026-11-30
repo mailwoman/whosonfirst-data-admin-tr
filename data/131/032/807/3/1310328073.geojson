@@ -26,6 +26,12 @@
     "lbl:bbox":"35.31773,37.12929,35.35773,37.16929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781837352748: \"eddd69ce-3574-45a9-8d41-978ff7a209d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642429
+        "gn:id":7642429,
+        "ovtr:id":"eddd69ce-3574-45a9-8d41-978ff7a209d0"
     },
     "wof:country":"TR",
     "wof:geomhash":"ac82aa49e4ac9545f8b12a38fa0bde60",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310328073,
-    "wof:lastmodified":1566585727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilbas",
     "wof:parent_id":1108709855,
     "wof:placetype":"locality",

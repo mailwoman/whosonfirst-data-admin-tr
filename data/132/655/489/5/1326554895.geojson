@@ -26,6 +26,12 @@
     "lbl:bbox":"38.78547,38.26031,38.82547,38.30031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469197447485: \"6e76651d-1478-4680-8580-cd281be17dae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10948230
+        "gn:id":10948230,
+        "ovtr:id":"6e76651d-1478-4680-8580-cd281be17dae"
     },
     "wof:country":"TR",
     "wof:geomhash":"043f5b1aa6f7d48a74c57010b4a29d01",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326554895,
-    "wof:lastmodified":1566582010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karsikaya",
     "wof:parent_id":1108709831,
     "wof:placetype":"locality",

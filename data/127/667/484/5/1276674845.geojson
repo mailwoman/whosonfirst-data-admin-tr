@@ -26,6 +26,12 @@
     "lbl:bbox":"27.50097,38.49736,27.54097,38.53736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735021309116: \"bb5bf20a-9df1-4024-b0de-5f9f16ba50b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10026716
+        "gn:id":10026716,
+        "ovtr:id":"bb5bf20a-9df1-4024-b0de-5f9f16ba50b3"
     },
     "wof:country":"TR",
     "wof:geomhash":"e3f5539d35e52fcac0a053c4aaf88615",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276674845,
-    "wof:lastmodified":1566583866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanjakli Uzuncinar",
     "wof:parent_id":890463535,
     "wof:placetype":"locality",

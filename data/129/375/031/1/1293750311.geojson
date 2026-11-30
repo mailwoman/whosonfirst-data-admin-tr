@@ -26,6 +26,12 @@
     "lbl:bbox":"30.38569,39.90554,30.42569,39.94554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592422455253: \"a0700dee-60a3-47a9-9931-244675e1c428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310003
+        "gn:id":310003,
+        "ovtr:id":"a0700dee-60a3-47a9-9931-244675e1c428"
     },
     "wof:country":"TR",
     "wof:geomhash":"a39dc308efca6c3a595ae968eb6af96a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293750311,
-    "wof:lastmodified":1566583658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocacobanpinari",
     "wof:parent_id":1108709923,
     "wof:placetype":"locality",

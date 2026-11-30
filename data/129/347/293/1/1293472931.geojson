@@ -26,6 +26,12 @@
     "lbl:bbox":"31.57324,40.37785,31.61324,40.41785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455877772438: \"9a87de6a-f9e7-4e83-afe7-77c6987a9dd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8184803
+        "gn:id":8184803,
+        "ovtr:id":"9a87de6a-f9e7-4e83-afe7-77c6987a9dd3"
     },
     "wof:country":"TR",
     "wof:geomhash":"f3d39d1ab1047501a21453132bf5aaa4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293472931,
-    "wof:lastmodified":1566583349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokaliler",
     "wof:parent_id":890463577,
     "wof:placetype":"locality",

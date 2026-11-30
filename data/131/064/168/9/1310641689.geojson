@@ -26,6 +26,12 @@
     "lbl:bbox":"30.92584,38.24362,30.96584,38.28362",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191292937926: \"041b8cd5-44bd-422f-a179-89694dacea6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296212
+        "gn:id":296212,
+        "ovtr:id":"041b8cd5-44bd-422f-a179-89694dacea6b"
     },
     "wof:country":"TR",
     "wof:geomhash":"fddd1976495b39d156a8103bfd7c9c74",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310641689,
-    "wof:lastmodified":1566585580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaritirtar",
     "wof:parent_id":890464741,
     "wof:placetype":"locality",

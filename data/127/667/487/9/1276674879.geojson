@@ -26,6 +26,12 @@
     "lbl:bbox":"35.89769,36.38447,35.93769,36.42447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434122426165: \"f4949921-5f2c-4697-adce-09eec2b40865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":388287
+        "gn:id":388287,
+        "ovtr:id":"f4949921-5f2c-4697-adce-09eec2b40865"
     },
     "wof:country":"TR",
     "wof:geomhash":"7a39a4f3505ebde7a1af5402d5001ce1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276674879,
-    "wof:lastmodified":1566583871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cetilik",
     "wof:parent_id":890464451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.69134,39.47433,28.73134,39.51433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534337865257: \"886f48a0-c600-49ba-87be-f747ad5c5dd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317421
+        "gn:id":317421,
+        "ovtr:id":"886f48a0-c600-49ba-87be-f747ad5c5dd1"
     },
     "wof:country":"TR",
     "wof:geomhash":"db8eb9023004f8c661ee015ebed45498",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225823583,
-    "wof:lastmodified":1566588132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Degirmencilar",
     "wof:parent_id":1108709459,
     "wof:placetype":"locality",

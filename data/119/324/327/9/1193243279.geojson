@@ -26,6 +26,12 @@
     "lbl:bbox":"34.98982,40.36532,35.02982,40.40532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074765749816: \"0c7780eb-d0fb-46d1-86b9-b77e040e3bf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749961
+        "gn:id":749961,
+        "ovtr:id":"0c7780eb-d0fb-46d1-86b9-b77e040e3bf6"
     },
     "wof:country":"TR",
     "wof:geomhash":"037f6481cefb3bff2e94021a8c21ce8d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193243279,
-    "wof:lastmodified":1566584931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calkisla",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

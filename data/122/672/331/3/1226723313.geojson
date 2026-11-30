@@ -26,6 +26,12 @@
     "lbl:bbox":"30.74411,40.16163,30.78411,40.20163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847747041683: \"6bc52b57-744a-435b-b0b3-ad251f9d0ec0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749691
+        "gn:id":749691,
+        "ovtr:id":"6bc52b57-744a-435b-b0b3-ad251f9d0ec0"
     },
     "wof:country":"TR",
     "wof:geomhash":"a3fd2cd63cc3f38d14f6c8e809b675a6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226723313,
-    "wof:lastmodified":1566587582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikinik",
     "wof:parent_id":890461159,
     "wof:placetype":"locality",

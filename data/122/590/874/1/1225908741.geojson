@@ -26,6 +26,12 @@
     "lbl:bbox":"29.04152,37.39541,29.08152,37.43541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998648323514: \"87fce3a0-7912-4c08-8478-ba68068e2946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311938
+        "gn:id":311938,
+        "ovtr:id":"87fce3a0-7912-4c08-8478-ba68068e2946"
     },
     "wof:country":"TR",
     "wof:geomhash":"2edc71b89d11649bb130e808bdb4d609",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225908741,
-    "wof:lastmodified":1566587854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horasanli",
     "wof:parent_id":890461955,
     "wof:placetype":"locality",

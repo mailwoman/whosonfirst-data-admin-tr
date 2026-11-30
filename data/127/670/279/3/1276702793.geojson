@@ -26,6 +26,12 @@
     "lbl:bbox":"35.21333,38.93,35.25333,38.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070027133091: \"4410647b-5f7f-42ec-8062-614d984cac25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315206
+        "gn:id":315206,
+        "ovtr:id":"4410647b-5f7f-42ec-8062-614d984cac25"
     },
     "wof:country":"TR",
     "wof:geomhash":"30780608da3f97591062b1dc998050d7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276702793,
-    "wof:lastmodified":1566584170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskiomerler",
     "wof:parent_id":890462393,
     "wof:placetype":"locality",

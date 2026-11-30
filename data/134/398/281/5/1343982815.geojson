@@ -26,6 +26,12 @@
     "lbl:bbox":"36.41412,39.23315,36.45412,39.27315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614297502936: \"aac38372-7861-47c0-a143-92c9637d9b4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303166
+        "gn:id":303166,
+        "ovtr:id":"aac38372-7861-47c0-a143-92c9637d9b4c"
     },
     "wof:country":"TR",
     "wof:geomhash":"18e42dd46592f48722d126dc7d488d7a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343982815,
-    "wof:lastmodified":1566582222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osmanpinari",
     "wof:parent_id":890460123,
     "wof:placetype":"locality",

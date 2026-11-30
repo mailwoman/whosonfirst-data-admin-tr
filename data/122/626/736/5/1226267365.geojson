@@ -26,6 +26,12 @@
     "lbl:bbox":"30.64646,40.75044,30.68646,40.79044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395076515269: \"ac14e207-5079-4e3d-bbdb-08de339d48de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281598
+        "gn:id":8281598,
+        "ovtr:id":"ac14e207-5079-4e3d-bbdb-08de339d48de"
     },
     "wof:country":"TR",
     "wof:geomhash":"8259c97a764a4c7343e21d12db57e267",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226267365,
-    "wof:lastmodified":1566587610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uzuncaorman",
     "wof:parent_id":890460359,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09025,40.7823,31.13025,40.8223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607209129656: \"0fc88365-8025-4523-9dbf-6e63b0de4686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142865
+        "gn:id":8142865,
+        "ovtr:id":"0fc88365-8025-4523-9dbf-6e63b0de4686"
     },
     "wof:country":"TR",
     "wof:geomhash":"af610f47724da04a4b9c41a18e3421e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326756057,
-    "wof:lastmodified":1566581588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batakliciftlik",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

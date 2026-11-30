@@ -26,6 +26,12 @@
     "lbl:bbox":"30.63061,40.97457,30.67061,41.01457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947480367421: \"a344735c-1e81-49f7-ab11-ff3293b52d7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281783
+        "gn:id":8281783,
+        "ovtr:id":"a344735c-1e81-49f7-ab11-ff3293b52d7b"
     },
     "wof:country":"TR",
     "wof:geomhash":"522eb4416389cc3a81bb65efbabbdc46",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209340209,
-    "wof:lastmodified":1566584665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cataluvez",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

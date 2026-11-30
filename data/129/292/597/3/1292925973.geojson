@@ -26,6 +26,12 @@
     "lbl:bbox":"30.14282,36.32406,30.18282,36.36406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447631881141: \"86340236-5b20-4071-b995-6df6a7e1737e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8077679
+        "gn:id":8077679,
+        "ovtr:id":"86340236-5b20-4071-b995-6df6a7e1737e"
     },
     "wof:country":"TR",
     "wof:geomhash":"b96c66144b2cd917354677afae2ae725",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292925973,
-    "wof:lastmodified":1566583175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuvalilar",
     "wof:parent_id":890462847,
     "wof:placetype":"locality",

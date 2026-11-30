@@ -26,6 +26,12 @@
     "lbl:bbox":"33.66913,36.35207,33.70913,36.39207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401948862629: \"bd280a34-a69f-4043-a862-50242be3c287\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318480
+        "gn:id":318480,
+        "ovtr:id":"bd280a34-a69f-4043-a862-50242be3c287"
     },
     "wof:country":"TR",
     "wof:geomhash":"d0a11a19025f70f66139d321f956d82a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326779313,
-    "wof:lastmodified":1566581987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cilbayir",
     "wof:parent_id":890464483,
     "wof:placetype":"locality",

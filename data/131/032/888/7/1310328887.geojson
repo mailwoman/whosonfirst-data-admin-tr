@@ -26,6 +26,12 @@
     "lbl:bbox":"34.72945,38.80812,34.76945,38.84812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728364936211: \"527ebc50-0bf4-4962-a614-6a4e1b5e5367\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7757923
+        "gn:id":7757923,
+        "ovtr:id":"527ebc50-0bf4-4962-a614-6a4e1b5e5367"
     },
     "wof:country":"TR",
     "wof:geomhash":"53bf85e866006151f97ed63b07c7672d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310328887,
-    "wof:lastmodified":1566585709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukayhan",
     "wof:parent_id":890464241,
     "wof:placetype":"locality",

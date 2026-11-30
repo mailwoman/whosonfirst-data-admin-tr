@@ -26,6 +26,12 @@
     "lbl:bbox":"29.8438,39.61715,29.8838,39.65715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731436513503: \"8b57a933-c107-422f-80b0-561f80af72f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317582
+        "gn:id":317582,
+        "ovtr:id":"8b57a933-c107-422f-80b0-561f80af72f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"5291734735342c5948973608c717723c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276565141,
-    "wof:lastmodified":1566583852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darica",
     "wof:parent_id":890461533,
     "wof:placetype":"locality",

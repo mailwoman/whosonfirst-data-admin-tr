@@ -26,6 +26,12 @@
     "lbl:bbox":"30.97758,40.80237,31.01758,40.84237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115975791380: \"860df954-4994-4084-ae55-fb53ed7e86fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140676
+        "gn:id":8140676,
+        "ovtr:id":"860df954-4994-4084-ae55-fb53ed7e86fa"
     },
     "wof:country":"TR",
     "wof:geomhash":"8d44a1e5e2a23f2c2a2c8956b4eb8d02",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327457561,
-    "wof:lastmodified":1566582138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saridere",
     "wof:parent_id":1108709529,
     "wof:placetype":"locality",

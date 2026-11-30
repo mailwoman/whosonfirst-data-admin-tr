@@ -26,6 +26,12 @@
     "lbl:bbox":"31.87197,39.363,31.91197,39.403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991973460454: \"a0bffa08-9115-4c0b-96ee-8c24c6ff20bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297930
+        "gn:id":297930,
+        "ovtr:id":"a0bffa08-9115-4c0b-96ee-8c24c6ff20bf"
     },
     "wof:country":"TR",
     "wof:geomhash":"d3abad4de2ec307ef1ac2cfbbb43258a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226489929,
-    "wof:lastmodified":1566588020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagri Yaylasi",
     "wof:parent_id":1108709539,
     "wof:placetype":"locality",

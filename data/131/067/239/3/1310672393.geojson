@@ -26,6 +26,12 @@
     "lbl:bbox":"28.98044,39.7504,29.02044,39.7904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128360752584: \"4db079e8-7491-42b5-9559-9790e37e4eff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522451
+        "gn:id":8522451,
+        "ovtr:id":"4db079e8-7491-42b5-9559-9790e37e4eff"
     },
     "wof:country":"TR",
     "wof:geomhash":"316ae2d3372891cd473cbec4609a2de7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310672393,
-    "wof:lastmodified":1566585797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semerici",
     "wof:parent_id":1108709781,
     "wof:placetype":"locality",

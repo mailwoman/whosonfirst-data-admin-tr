@@ -26,6 +26,12 @@
     "lbl:bbox":"32.59144,36.39884,32.63144,36.43884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644972920689: \"fec0a33f-b1ec-4f34-8651-14042b940862\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7849992
+        "gn:id":7849992,
+        "ovtr:id":"fec0a33f-b1ec-4f34-8651-14042b940862"
     },
     "wof:country":"TR",
     "wof:geomhash":"1e2846fa4ccdaa022eda86e694bfb8ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293149545,
-    "wof:lastmodified":1566583355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elbalak Yaylasi",
     "wof:parent_id":890462615,
     "wof:placetype":"locality",

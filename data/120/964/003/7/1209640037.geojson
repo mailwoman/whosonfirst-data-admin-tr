@@ -26,6 +26,12 @@
     "lbl:bbox":"32.90907,37.43535,32.94907,37.47535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391726401567: \"40cd2c76-bb21-4a89-b30d-eb24a9c267c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323630
+        "gn:id":323630,
+        "ovtr:id":"40cd2c76-bb21-4a89-b30d-eb24a9c267c7"
     },
     "wof:country":"TR",
     "wof:geomhash":"fce62894d49db78ea214b876b4eeab32",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209640037,
-    "wof:lastmodified":1566584388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arikoren",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.10046,39.69513,30.14046,39.73513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903870153653: \"c50876fe-e5d8-4224-a786-e9c908c623ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305709
+        "gn:id":305709,
+        "ovtr:id":"c50876fe-e5d8-4224-a786-e9c908c623ae"
     },
     "wof:country":"TR",
     "wof:geomhash":"8e2cd807cd0dac61ce9ba08fe8c2cb10",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242828643,
-    "wof:lastmodified":1566587040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumbetakpinar",
     "wof:parent_id":1108709213,
     "wof:placetype":"locality",

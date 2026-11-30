@@ -26,6 +26,12 @@
     "lbl:bbox":"32.00023,40.7405,32.04023,40.7805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656588453245: \"2b35fc8a-60a2-4907-bfc0-2d3216281c34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8194993
+        "gn:id":8194993,
+        "ovtr:id":"2b35fc8a-60a2-4907-bfc0-2d3216281c34"
     },
     "wof:country":"TR",
     "wof:geomhash":"166ef85e91ea557795dd134162343a21",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226115683,
-    "wof:lastmodified":1566587679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikuldan",
     "wof:parent_id":1108709997,
     "wof:placetype":"locality",

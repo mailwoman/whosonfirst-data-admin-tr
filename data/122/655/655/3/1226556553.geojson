@@ -26,6 +26,12 @@
     "lbl:bbox":"31.32245,40.75566,31.36245,40.79566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497021111837: \"9effc05a-ad42-4a67-aaa2-f940f3142567\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8182390
+        "gn:id":8182390,
+        "ovtr:id":"9effc05a-ad42-4a67-aaa2-f940f3142567"
     },
     "wof:country":"TR",
     "wof:geomhash":"95fcc013ecbdf994bad944b918699b68",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226556553,
-    "wof:lastmodified":1566588030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dariyerihasanbey",
     "wof:parent_id":1108709643,
     "wof:placetype":"locality",

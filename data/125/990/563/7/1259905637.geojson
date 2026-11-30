@@ -26,6 +26,12 @@
     "lbl:bbox":"35.88921,39.87747,35.92921,39.91747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604916628072: \"d6f372ce-5619-4a8d-af4c-333243efca20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302235
+        "gn:id":302235,
+        "ovtr:id":"d6f372ce-5619-4a8d-af4c-333243efca20"
     },
     "wof:country":"TR",
     "wof:geomhash":"8722646c4bc8249f47d8d16d6c9ab48a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259905637,
-    "wof:lastmodified":1566587258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagiroglu",
     "wof:parent_id":1108709255,
     "wof:placetype":"locality",

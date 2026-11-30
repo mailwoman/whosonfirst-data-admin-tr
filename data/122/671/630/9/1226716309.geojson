@@ -26,6 +26,12 @@
     "lbl:bbox":"27.4578,40.22524,27.4978,40.26524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329907838356: \"9dd0d52e-2597-4643-af63-f89acdff51d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7318642
+        "gn:id":7318642,
+        "ovtr:id":"9dd0d52e-2597-4643-af63-f89acdff51d6"
     },
     "wof:country":"TR",
     "wof:geomhash":"ad1abb054616ad5e3effa61e56e60cc7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226716309,
-    "wof:lastmodified":1566587944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilyasalani",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

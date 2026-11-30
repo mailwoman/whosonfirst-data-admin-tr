@@ -26,6 +26,12 @@
     "lbl:bbox":"29.61,38.67917,29.65,38.71917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746288013852: \"30b0ec9b-8c75-439f-bfe0-b2f9042dfcd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307209
+        "gn:id":307209,
+        "ovtr:id":"30b0ec9b-8c75-439f-bfe0-b2f9042dfcd3"
     },
     "wof:country":"TR",
     "wof:geomhash":"1cf91b84235cbc6ce17c650eb0f8f14d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242802375,
-    "wof:lastmodified":1566586708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilhisar",
     "wof:parent_id":1108709357,
     "wof:placetype":"locality",

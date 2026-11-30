@@ -26,6 +26,12 @@
     "lbl:bbox":"26.97734,41.42685,27.01734,41.46685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929695261437: \"960a3afc-1cd5-403b-9e8c-e5e463362c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10307305
+        "gn:id":10307305,
+        "ovtr:id":"960a3afc-1cd5-403b-9e8c-e5e463362c33"
     },
     "wof:country":"TR",
     "wof:geomhash":"61d3d1e27f05ce7517cf2969405d4f1f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293605729,
-    "wof:lastmodified":1566583498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ertugulkoy",
     "wof:parent_id":1108709337,
     "wof:placetype":"locality",

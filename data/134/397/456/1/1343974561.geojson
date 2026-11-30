@@ -26,6 +26,12 @@
     "lbl:bbox":"39.36058,41.0279,39.40058,41.0679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163897280596: \"7e8be176-bd13-463d-8c83-72a90e00a244\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7548017
+        "gn:id":7548017,
+        "ovtr:id":"7e8be176-bd13-463d-8c83-72a90e00a244"
     },
     "wof:country":"TR",
     "wof:geomhash":"6957fc0c2b967d598e4b7f700eaed56f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343974561,
-    "wof:lastmodified":1566582275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinarli",
     "wof:parent_id":890462825,
     "wof:placetype":"locality",

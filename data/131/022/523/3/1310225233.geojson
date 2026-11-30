@@ -26,6 +26,12 @@
     "lbl:bbox":"31.71943,37.02595,31.75943,37.06595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605808996939: \"2217e31f-ee2e-4d00-a510-b77c2a82f95f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8072993
+        "gn:id":8072993,
+        "ovtr:id":"2217e31f-ee2e-4d00-a510-b77c2a82f95f"
     },
     "wof:country":"TR",
     "wof:geomhash":"04433c9729dba2dafdc2df33224f5e17",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310225233,
-    "wof:lastmodified":1566585479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bucakkisla",
     "wof:parent_id":890464323,
     "wof:placetype":"locality",

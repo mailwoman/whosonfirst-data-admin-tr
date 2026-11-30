@@ -26,6 +26,12 @@
     "lbl:bbox":"31.305,38.44471,31.345,38.48471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774420958563: \"fea1e9c9-7bc2-48d2-a968-c0080ee5c228\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314126
+        "gn:id":314126,
+        "ovtr:id":"fea1e9c9-7bc2-48d2-a968-c0080ee5c228"
     },
     "wof:country":"TR",
     "wof:geomhash":"ce2f54fe71b7f6ca06be868af1bbc8fe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243380113,
-    "wof:lastmodified":1566586619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golcayir",
     "wof:parent_id":890463507,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.21922,40.13353,34.25922,40.17353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617875870118: \"136539b0-c304-4363-8b05-229f848b6afd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751787
+        "gn:id":751787,
+        "ovtr:id":"136539b0-c304-4363-8b05-229f848b6afd"
     },
     "wof:country":"TR",
     "wof:geomhash":"cc82b133423be298063ca5e846c6183c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293355317,
-    "wof:lastmodified":1566583450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagibespinar",
     "wof:parent_id":1108709907,
     "wof:placetype":"locality",

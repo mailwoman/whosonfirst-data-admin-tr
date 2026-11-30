@@ -26,6 +26,12 @@
     "lbl:bbox":"37.30039,39.95129,37.34039,39.99129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877207718755: \"7c90e88d-c8fc-44a8-840f-3433a15bde10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321769
+        "gn:id":321769,
+        "ovtr:id":"7c90e88d-c8fc-44a8-840f-3433a15bde10"
     },
     "wof:country":"TR",
     "wof:geomhash":"8ab5b3886f425fc6b108c9487b3bda35",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226671679,
-    "wof:lastmodified":1566587733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayiralti",
     "wof:parent_id":890463517,
     "wof:placetype":"locality",

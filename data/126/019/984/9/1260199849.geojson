@@ -26,6 +26,12 @@
     "lbl:bbox":"28.80028,38.78249,28.84028,38.82249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176632213437: \"dd253c25-683f-411f-acd4-4f5de6dd35eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9998148
+        "gn:id":9998148,
+        "ovtr:id":"dd253c25-683f-411f-acd4-4f5de6dd35eb"
     },
     "wof:country":"TR",
     "wof:geomhash":"bca14acb396bdf0020efa89bd7159d4c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260199849,
-    "wof:lastmodified":1566585230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akcakertik",
     "wof:parent_id":1108709871,
     "wof:placetype":"locality",

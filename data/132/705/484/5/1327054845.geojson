@@ -26,6 +26,12 @@
     "lbl:bbox":"35.93899,41.06922,35.97899,41.10922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386309095602: \"2baa022e-e2de-454d-aff2-62c5f8820f07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742390
+        "gn:id":742390,
+        "ovtr:id":"2baa022e-e2de-454d-aff2-62c5f8820f07"
     },
     "wof:country":"TR",
     "wof:geomhash":"b5710c4746360a71b6aa67c920a0f194",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327054845,
-    "wof:lastmodified":1566581857,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukcukur",
     "wof:parent_id":890462155,
     "wof:placetype":"locality",

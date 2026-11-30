@@ -26,6 +26,12 @@
     "lbl:bbox":"33.93452,41.46973,33.97452,41.50973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870505481587: \"8c6801f6-4586-4987-953e-bbbb6715756e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8021227
+        "gn:id":8021227,
+        "ovtr:id":"8c6801f6-4586-4987-953e-bbbb6715756e"
     },
     "wof:country":"TR",
     "wof:geomhash":"eb7c2a4e2f78272c693a59445a0e0dd1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225883183,
-    "wof:lastmodified":1566587826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayvali",
     "wof:parent_id":1108709917,
     "wof:placetype":"locality",

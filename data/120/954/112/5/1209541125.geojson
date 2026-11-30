@@ -26,6 +26,12 @@
     "lbl:bbox":"31.47897,41.10668,31.51897,41.14668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411961415560: \"7bc39914-8bf0-495b-8f95-23ec9f4975e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10645837
+        "gn:id":10645837,
+        "ovtr:id":"7bc39914-8bf0-495b-8f95-23ec9f4975e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"bdbc281e6a497b0d526130145ef2cc9b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209541125,
-    "wof:lastmodified":1566584305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Dagkoy",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

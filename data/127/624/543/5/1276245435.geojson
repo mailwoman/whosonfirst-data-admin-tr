@@ -26,6 +26,12 @@
     "lbl:bbox":"42.25706,37.27449,42.29706,37.31449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964272245264: \"61a900cd-3b10-4998-8345-688a4113902b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":448131
+        "gn:id":448131,
+        "ovtr:id":"61a900cd-3b10-4998-8345-688a4113902b"
     },
     "wof:country":"TR",
     "wof:geomhash":"0f2609ce4a9daf91629f702d0bc8e27d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276245435,
-    "wof:lastmodified":1566584108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keruh",
     "wof:parent_id":890462509,
     "wof:placetype":"locality",

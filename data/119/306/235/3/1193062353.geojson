@@ -26,6 +26,12 @@
     "lbl:bbox":"33.60301,41.13491,33.64301,41.17491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236996419469: \"9c8961c4-c6ef-471a-aa9f-4d1f6430a2ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738832
+        "gn:id":738832,
+        "ovtr:id":"9c8961c4-c6ef-471a-aa9f-4d1f6430a2ae"
     },
     "wof:country":"TR",
     "wof:geomhash":"106cc6e4149b3959efd352b54ad2656c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193062353,
-    "wof:lastmodified":1566584923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catalyazi",
     "wof:parent_id":890461663,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.37633,39.98008,27.41633,40.02008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052234822697: \"e5b98a9c-1af2-45a7-aa0a-9bc2dad61f0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503323
+        "gn:id":7503323,
+        "ovtr:id":"e5b98a9c-1af2-45a7-aa0a-9bc2dad61f0d"
     },
     "wof:country":"TR",
     "wof:geomhash":"6c877eccc76e5dfcd8a351fc6b10a657",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209992483,
-    "wof:lastmodified":1566584394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballicay",
     "wof:parent_id":1108709985,
     "wof:placetype":"locality",

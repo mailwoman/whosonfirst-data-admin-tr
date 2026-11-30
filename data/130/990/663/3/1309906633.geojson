@@ -26,6 +26,12 @@
     "lbl:bbox":"30.03139,37.79417,30.07139,37.83417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328300032431: \"17dcc8af-831f-4e34-aeea-81723ae592a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318512
+        "gn:id":318512,
+        "ovtr:id":"17dcc8af-831f-4e34-aeea-81723ae592a8"
     },
     "wof:country":"TR",
     "wof:geomhash":"a84bd9b5a6a27696e9cb01ce99d0dd5d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309906633,
-    "wof:lastmodified":1566586031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cigri",
     "wof:parent_id":1108709331,
     "wof:placetype":"locality",

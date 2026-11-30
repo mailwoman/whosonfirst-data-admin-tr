@@ -26,6 +26,12 @@
     "lbl:bbox":"38.40072,39.65039,38.44072,39.69039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949339705147: \"2f1bb1dd-d1ec-4174-9537-ab936dd9cf75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320118
+        "gn:id":320118,
+        "ovtr:id":"2f1bb1dd-d1ec-4174-9537-ab936dd9cf75"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e6e5afdbac17e7ffbea51a505aa8be7",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260236711,
-    "wof:lastmodified":1566585072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapurikebir",
     "wof:parent_id":1108709205,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.62676,39.53856,27.66676,39.57856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642104621032: \"8b8a353b-79f6-4fe8-b51e-849b46bc4a61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305490
+        "gn:id":305490,
+        "ovtr:id":"8b8a353b-79f6-4fe8-b51e-849b46bc4a61"
     },
     "wof:country":"TR",
     "wof:geomhash":"1fd4dc12eacd356440933794f73aafa8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259561707,
-    "wof:lastmodified":1566587486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurtludugun",
     "wof:parent_id":890462339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.45644,38.70085,28.49644,38.74085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516708196895: \"938c4c5a-31c7-47dd-aedd-94edcae3ac50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309220
+        "gn:id":309220,
+        "ovtr:id":"938c4c5a-31c7-47dd-aedd-94edcae3ac50"
     },
     "wof:country":"TR",
     "wof:geomhash":"e3ed74cf33898e17a7a89fed77538f8b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293406673,
-    "wof:lastmodified":1566583338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karayagdi",
     "wof:parent_id":1108709429,
     "wof:placetype":"locality",

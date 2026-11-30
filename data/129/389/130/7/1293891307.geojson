@@ -26,6 +26,12 @@
     "lbl:bbox":"44.54331,39.84458,44.58331,39.88458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800035318519: \"9342d3cf-58d3-4233-800a-f7407b89cb0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7509994
+        "gn:id":7509994,
+        "ovtr:id":"9342d3cf-58d3-4233-800a-f7407b89cb0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"cc6f0fc8f5b934a91f929bc34c1b4317",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293891307,
-    "wof:lastmodified":1566583585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukari Ciftlikkoy",
     "wof:parent_id":890461749,
     "wof:placetype":"locality",

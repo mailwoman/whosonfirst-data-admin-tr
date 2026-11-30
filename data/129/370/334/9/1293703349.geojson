@@ -26,6 +26,12 @@
     "lbl:bbox":"32.84048,41.19912,32.88048,41.23912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387242183436: \"af14cfef-b353-4c6a-8132-95805beec2af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029664
+        "gn:id":8029664,
+        "ovtr:id":"af14cfef-b353-4c6a-8132-95805beec2af"
     },
     "wof:country":"TR",
     "wof:geomhash":"6f6d7feea0c50b8020b60550e804cd22",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293703349,
-    "wof:lastmodified":1566583256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davutobasi",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

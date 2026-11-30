@@ -26,6 +26,12 @@
     "lbl:bbox":"38.91489,37.47621,38.95489,37.51621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668828285184: \"6b9b4d43-15f7-4c83-a7f4-5929a4acf342\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323376
+        "gn:id":323376,
+        "ovtr:id":"6b9b4d43-15f7-4c83-a7f4-5929a4acf342"
     },
     "wof:country":"TR",
     "wof:geomhash":"030d6b1aae6f7a8d2a22c3d673525655",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209640073,
-    "wof:lastmodified":1566584381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikamis",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

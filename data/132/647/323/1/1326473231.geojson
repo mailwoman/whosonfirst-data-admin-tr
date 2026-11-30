@@ -26,6 +26,12 @@
     "lbl:bbox":"33.09884,41.23382,33.13884,41.27382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945651607993: \"e5a4df79-0080-4582-bca5-fb2b31566878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028514
+        "gn:id":8028514,
+        "ovtr:id":"e5a4df79-0080-4582-bca5-fb2b31566878"
     },
     "wof:country":"TR",
     "wof:geomhash":"80981ee4209e8f136df423b6ecc6ecdc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326473231,
-    "wof:lastmodified":1566581956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicobanozu",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

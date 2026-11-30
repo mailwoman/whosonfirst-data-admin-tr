@@ -26,6 +26,12 @@
     "lbl:bbox":"36.83844,41.2063,36.87844,41.2463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977321271009: \"6107143c-a69b-4c1b-88ac-b85a852a7a0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7736957
+        "gn:id":7736957,
+        "ovtr:id":"6107143c-a69b-4c1b-88ac-b85a852a7a0d"
     },
     "wof:country":"TR",
     "wof:geomhash":"67e9d7aeb56f4c905bd751ea4bd8a484",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343384957,
-    "wof:lastmodified":1566582191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarisogutlu",
     "wof:parent_id":890462731,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.73915,40.7604,34.77915,40.8004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337518724900: \"a28507ac-8ac0-46ad-9f19-9e59bb3fd954\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7752488
+        "gn:id":7752488,
+        "ovtr:id":"a28507ac-8ac0-46ad-9f19-9e59bb3fd954"
     },
     "wof:country":"TR",
     "wof:geomhash":"fc1fa846e076d8f568c92fcd3934573c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193102111,
-    "wof:lastmodified":1566585051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehmetdedetekkesi",
     "wof:parent_id":1108709453,
     "wof:placetype":"locality",

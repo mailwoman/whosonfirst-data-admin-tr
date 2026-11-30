@@ -26,6 +26,12 @@
     "lbl:bbox":"34.58611,41.60667,34.62611,41.64667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160732811342: \"7d8810b8-f664-46b7-9ebd-507f30138d10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746830
+        "gn:id":746830,
+        "ovtr:id":"7d8810b8-f664-46b7-9ebd-507f30138d10"
     },
     "wof:country":"TR",
     "wof:geomhash":"fbb71f5d2bfe94ad706448b7236f5247",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327054945,
-    "wof:lastmodified":1566581869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokceagacsakizi",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

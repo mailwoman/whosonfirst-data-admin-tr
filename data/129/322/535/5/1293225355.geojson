@@ -26,6 +26,12 @@
     "lbl:bbox":"36.87364,40.4404,36.91364,40.4804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828114258600: \"84f90b07-f178-4685-a60e-0a6492edb018\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691117
+        "gn:id":7691117,
+        "ovtr:id":"84f90b07-f178-4685-a60e-0a6492edb018"
     },
     "wof:country":"TR",
     "wof:geomhash":"a0dae89673fd68b52cbad6aa812a34be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293225355,
-    "wof:lastmodified":1566583361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabakbogazi",
     "wof:parent_id":890463149,
     "wof:placetype":"locality",

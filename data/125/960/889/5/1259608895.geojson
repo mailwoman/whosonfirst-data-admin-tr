@@ -26,6 +26,12 @@
     "lbl:bbox":"32.58819,38.06787,32.62819,38.10787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272021551436: \"d6474df3-42c2-45c5-9537-ad9be6fc801e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301773
+        "gn:id":301773,
+        "ovtr:id":"d6474df3-42c2-45c5-9537-ad9be6fc801e"
     },
     "wof:country":"TR",
     "wof:geomhash":"8ef110ea069d744c773f5e7e8b4e4ad3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259608895,
-    "wof:lastmodified":1566587462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saricalar",
     "wof:parent_id":1108709873,
     "wof:placetype":"locality",

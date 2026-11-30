@@ -27,6 +27,12 @@
     "lbl:bbox":"38.56028,36.95278,38.60028,36.99278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514503574751: \"437bfc97-b7b6-40d3-8bc2-0e3899188cf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":436329
+        "gn:id":436329,
+        "ovtr:id":"437bfc97-b7b6-40d3-8bc2-0e3899188cf0"
     },
     "wof:country":"TR",
     "wof:geomhash":"07a5ea0c7f663e99485012893eb0aca6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343375657,
-    "wof:lastmodified":1566582252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biromer",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.15351,39.98022,38.19351,40.02022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341290384322: \"36331c9a-24f1-444b-b181-f978f80e6eda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7582978
+        "gn:id":7582978,
+        "ovtr:id":"36331c9a-24f1-444b-b181-f978f80e6eda"
     },
     "wof:country":"TR",
     "wof:geomhash":"9143ef74fc15e0283cb3bed846079caa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276352657,
-    "wof:lastmodified":1566583904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavsit",
     "wof:parent_id":1108709895,
     "wof:placetype":"locality",

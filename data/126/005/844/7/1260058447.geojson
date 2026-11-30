@@ -26,6 +26,12 @@
     "lbl:bbox":"27.91531,39.54473,27.95531,39.58473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619706577693: \"3362fcc2-2ade-4538-986f-8a7ed5c504c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320286
+        "gn:id":320286,
+        "ovtr:id":"3362fcc2-2ade-4538-986f-8a7ed5c504c0"
     },
     "wof:country":"TR",
     "wof:geomhash":"b7d8ec74c9d99ad6b406c7e391507f43",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260058447,
-    "wof:lastmodified":1566585264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukbostanci",
     "wof:parent_id":890462339,
     "wof:placetype":"locality",

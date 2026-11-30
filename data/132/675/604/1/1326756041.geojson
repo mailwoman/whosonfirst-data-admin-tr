@@ -26,6 +26,12 @@
     "lbl:bbox":"37.2461,40.90023,37.2861,40.94023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649955729235: \"94c7f978-be88-4c72-a8c1-cd6c98776a76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7579784
+        "gn:id":7579784,
+        "ovtr:id":"94c7f978-be88-4c72-a8c1-cd6c98776a76"
     },
     "wof:country":"TR",
     "wof:geomhash":"17de8a2bf4af4550b2ca2bc9cf25bb76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326756041,
-    "wof:lastmodified":1566581589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskicokdegirmen",
     "wof:parent_id":890462041,
     "wof:placetype":"locality",

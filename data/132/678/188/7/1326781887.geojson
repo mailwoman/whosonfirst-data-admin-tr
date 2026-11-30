@@ -26,6 +26,12 @@
     "lbl:bbox":"36.24533,38.68583,36.28533,38.72583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029776307850: \"447ab671-015a-4b2c-9b91-fed5e3b3572b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7651075
+        "gn:id":7651075,
+        "ovtr:id":"447ab671-015a-4b2c-9b91-fed5e3b3572b"
     },
     "wof:country":"TR",
     "wof:geomhash":"5885fa1a69b6aed40604bf1eab1f3d16",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326781887,
-    "wof:lastmodified":1566581963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akpinar",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

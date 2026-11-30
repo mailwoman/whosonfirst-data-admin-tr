@@ -26,6 +26,12 @@
     "lbl:bbox":"35.68565,40.33849,35.72565,40.37849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273348997466: \"161529db-96c2-4fd1-ba1a-f14ac9818338\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742350
+        "gn:id":742350,
+        "ovtr:id":"161529db-96c2-4fd1-ba1a-f14ac9818338"
     },
     "wof:country":"TR",
     "wof:geomhash":"1df607be6fca6e899feb0b5a5d99e75c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310031095,
-    "wof:lastmodified":1566585687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkozluca",
     "wof:parent_id":890461509,
     "wof:placetype":"locality",

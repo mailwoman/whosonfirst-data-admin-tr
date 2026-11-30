@@ -26,6 +26,12 @@
     "lbl:bbox":"38.70123,37.01154,38.74123,37.05154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450802772550: \"48a3b707-4d49-400c-93b5-65dce04914ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11181118
+        "gn:id":11181118,
+        "ovtr:id":"48a3b707-4d49-400c-93b5-65dce04914ac"
     },
     "wof:country":"TR",
     "wof:geomhash":"b96c6fa8030d3d3743d3b95fde944262",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226367265,
-    "wof:lastmodified":1566588118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashagy-Demirdzhik",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

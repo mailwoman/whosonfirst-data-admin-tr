@@ -26,6 +26,12 @@
     "lbl:bbox":"36.33585,39.62551,36.37585,39.66551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674138680236: \"27c67569-2321-4d33-9452-92cfb3a9a6b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303954
+        "gn:id":303954,
+        "ovtr:id":"27c67569-2321-4d33-9452-92cfb3a9a6b0"
     },
     "wof:country":"TR",
     "wof:geomhash":"9b490d30e777b50c7ad2e541c3d9e025",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259405697,
-    "wof:lastmodified":1566587350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nalli",
     "wof:parent_id":890461429,
     "wof:placetype":"locality",

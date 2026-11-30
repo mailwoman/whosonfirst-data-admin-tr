@@ -26,6 +26,12 @@
     "lbl:bbox":"31.49574,40.61105,31.53574,40.65105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690672479423: \"d23bfd72-68af-4247-b566-f228e98dc7e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740453
+        "gn:id":740453,
+        "ovtr:id":"d23bfd72-68af-4247-b566-f228e98dc7e4"
     },
     "wof:country":"TR",
     "wof:geomhash":"8baf1a2648ebfba5d6b5037560cfeb36",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343245197,
-    "wof:lastmodified":1566582451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saccilar",
     "wof:parent_id":890462577,
     "wof:placetype":"locality",

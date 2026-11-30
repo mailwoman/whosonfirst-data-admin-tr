@@ -26,6 +26,12 @@
     "lbl:bbox":"35.48871,37.18369,35.52871,37.22369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994801532967: \"38854421-aff1-4ae5-aeb2-ab37e0d3fd00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309049
+        "gn:id":309049,
+        "ovtr:id":"38854421-aff1-4ae5-aeb2-ab37e0d3fd00"
     },
     "wof:country":"TR",
     "wof:geomhash":"09bdaf517df07f6fc6bc003d0d1512e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309820321,
-    "wof:lastmodified":1566586083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karlik",
     "wof:parent_id":1108709855,
     "wof:placetype":"locality",

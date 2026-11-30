@@ -26,6 +26,12 @@
     "lbl:bbox":"35.47272,39.60609,35.51272,39.64609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298915713270: \"d0abc174-1bdf-421e-ac9a-9bc09d98095d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309137
+        "gn:id":309137,
+        "ovtr:id":"d0abc174-1bdf-421e-ac9a-9bc09d98095d"
     },
     "wof:country":"TR",
     "wof:geomhash":"042b73dfd5fce15327e0e78554a0a86d",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209030411,
-    "wof:lastmodified":1566584577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kargalik",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

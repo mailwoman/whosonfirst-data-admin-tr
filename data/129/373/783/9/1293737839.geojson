@@ -26,6 +26,12 @@
     "lbl:bbox":"31.08667,38.09694,31.12667,38.13694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688915987450: \"67807b2a-b426-4cd5-99d9-fac35e6edf10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322203
+        "gn:id":322203,
+        "ovtr:id":"67807b2a-b426-4cd5-99d9-fac35e6edf10"
     },
     "wof:country":"TR",
     "wof:geomhash":"30b816745bb2431c218f70eff7c7b9bd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293737839,
-    "wof:lastmodified":1566583590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balci",
     "wof:parent_id":890460809,
     "wof:placetype":"locality",

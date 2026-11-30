@@ -26,6 +26,12 @@
     "lbl:bbox":"33.70991,40.25905,33.74991,40.29905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236654336732: \"2a78302b-f70d-4f80-b426-c61f9f7d9a93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740054
+        "gn:id":740054,
+        "ovtr:id":"2a78302b-f70d-4f80-b426-c61f9f7d9a93"
     },
     "wof:country":"TR",
     "wof:geomhash":"0d11f08e1f5ccc570904c6c5b8e70d08",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326946785,
-    "wof:lastmodified":1566581690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarimbey",
     "wof:parent_id":1108709897,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.55605,39.31765,28.59605,39.35765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023664758917: \"daa7c0be-b039-4b4d-aa33-38665bc22874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312958
+        "gn:id":312958,
+        "ovtr:id":"daa7c0be-b039-4b4d-aa33-38665bc22874"
     },
     "wof:country":"TR",
     "wof:geomhash":"f1857ca7db3295e8fbcda1ecc6221ad5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226130919,
-    "wof:lastmodified":1566587904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciomerderesi",
     "wof:parent_id":1108709389,
     "wof:placetype":"locality",

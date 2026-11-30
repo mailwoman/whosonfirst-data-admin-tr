@@ -26,6 +26,12 @@
     "lbl:bbox":"37.39869,40.42242,37.43869,40.46242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752789404109: \"0539620b-b6d9-4b59-9eaa-87ec4d044c9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691163
+        "gn:id":7691163,
+        "ovtr:id":"0539620b-b6d9-4b59-9eaa-87ec4d044c9b"
     },
     "wof:country":"TR",
     "wof:geomhash":"778cd6d8a21e46e13b469a7a030607bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276145139,
-    "wof:lastmodified":1566584029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuzbagi",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

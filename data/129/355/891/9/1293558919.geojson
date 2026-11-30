@@ -26,6 +26,12 @@
     "lbl:bbox":"30.55986,37.26424,30.59986,37.30424",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805661121420: \"4d66b7d1-ce82-4064-8d34-cf8225331c64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8208049
+        "gn:id":8208049,
+        "ovtr:id":"4d66b7d1-ce82-4064-8d34-cf8225331c64"
     },
     "wof:country":"TR",
     "wof:geomhash":"6064044c335e546384b9603f97ee640f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293558919,
-    "wof:lastmodified":1566583097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hanyiki",
     "wof:parent_id":890460843,
     "wof:placetype":"locality",

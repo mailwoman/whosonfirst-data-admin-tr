@@ -26,6 +26,12 @@
     "lbl:bbox":"30.01973,37.0466,30.05973,37.0866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604259394700: \"f173ab40-2cae-42ba-8c8a-994b2549c752\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8074219
+        "gn:id":8074219,
+        "ovtr:id":"f173ab40-2cae-42ba-8c8a-994b2549c752"
     },
     "wof:country":"TR",
     "wof:geomhash":"905f834c78d80d52f137ae50ce729fab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310594601,
-    "wof:lastmodified":1566585752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikaraman",
     "wof:parent_id":890460807,
     "wof:placetype":"locality",

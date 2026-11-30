@@ -26,6 +26,12 @@
     "lbl:bbox":"26.75472,39.89056,26.79472,39.93056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158755728503: \"80071f54-3ec5-46e5-b4ad-6c67b8efc7e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313113
+        "gn:id":313113,
+        "ovtr:id":"80071f54-3ec5-46e5-b4ad-6c67b8efc7e6"
     },
     "wof:country":"TR",
     "wof:geomhash":"376283221166541406360828eb8c700a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260352327,
-    "wof:lastmodified":1566585253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacibekirler",
     "wof:parent_id":890461167,
     "wof:placetype":"locality",

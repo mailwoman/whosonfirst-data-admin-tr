@@ -26,6 +26,12 @@
     "lbl:bbox":"31.27445,40.77387,31.31445,40.81387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740629979380: \"29c68d9e-be5a-4b57-97a7-61e3f8d88644\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737153
+        "gn:id":737153,
+        "ovtr:id":"29c68d9e-be5a-4b57-97a7-61e3f8d88644"
     },
     "wof:country":"TR",
     "wof:geomhash":"4a34d15bdb6718ff55a0823b39fe721d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344181979,
-    "wof:lastmodified":1566582730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dariyeriyurukler",
     "wof:parent_id":1108709643,
     "wof:placetype":"locality",

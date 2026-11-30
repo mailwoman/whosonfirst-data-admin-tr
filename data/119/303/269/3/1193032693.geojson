@@ -26,6 +26,12 @@
     "lbl:bbox":"34.80901,41.26961,34.84901,41.30961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022829458766: \"c5bce87c-1623-49f8-b138-a6c0e2c3ca05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744453
+        "gn:id":744453,
+        "ovtr:id":"c5bce87c-1623-49f8-b138-a6c0e2c3ca05"
     },
     "wof:country":"TR",
     "wof:geomhash":"a8dbe5bd6aff7f59952fdc23d2d0cb7d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193032693,
-    "wof:lastmodified":1566584967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karacaygoleti",
     "wof:parent_id":890461103,
     "wof:placetype":"locality",

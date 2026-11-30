@@ -26,6 +26,12 @@
     "lbl:bbox":"32.02751,39.28786,32.06751,39.32786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8652763849255: \"5be5e77a-b1bb-4ba3-b646-be27f9f46f5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":442462
+        "gn:id":442462,
+        "ovtr:id":"5be5e77a-b1bb-4ba3-b646-be27f9f46f5e"
     },
     "wof:country":"TR",
     "wof:geomhash":"2740a2c7401c6772cbe7563fea15c38f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242594311,
-    "wof:lastmodified":1566586781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocahacili",
     "wof:parent_id":1108709821,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.25674,39.52543,34.29674,39.56543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495736684632: \"564d7ebe-a181-433e-9d11-331aa6b394e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7756309
+        "gn:id":7756309,
+        "ovtr:id":"564d7ebe-a181-433e-9d11-331aa6b394e7"
     },
     "wof:country":"TR",
     "wof:geomhash":"15d5371f5763fab309b5d92feee1c3f0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293832367,
-    "wof:lastmodified":1566583241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ortahaciahmetli",
     "wof:parent_id":1108710071,
     "wof:placetype":"locality",

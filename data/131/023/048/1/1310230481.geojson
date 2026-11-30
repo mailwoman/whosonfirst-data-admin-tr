@@ -26,6 +26,12 @@
     "lbl:bbox":"32.6653,41.68387,32.7053,41.72387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847262447823: \"ef5a8207-8c7d-4c2e-bc0b-b5150b626454\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028636
+        "gn:id":8028636,
+        "ovtr:id":"ef5a8207-8c7d-4c2e-bc0b-b5150b626454"
     },
     "wof:country":"TR",
     "wof:geomhash":"81fbc7012f8cf79ddb02e10f6d8a642e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310230481,
-    "wof:lastmodified":1566585396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydinlar",
     "wof:parent_id":1108709723,
     "wof:placetype":"locality",

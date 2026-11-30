@@ -26,6 +26,12 @@
     "lbl:bbox":"44.19667,37.73,44.23667,37.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672189773861: \"5565535a-d221-4f84-9cff-448272de59ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304731
+        "gn:id":304731,
+        "ovtr:id":"5565535a-d221-4f84-9cff-448272de59ac"
     },
     "wof:country":"TR",
     "wof:geomhash":"7fe6dea39ee704c0547f6fa760ff733d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343882899,
-    "wof:lastmodified":1566582883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazili",
     "wof:parent_id":890460983,
     "wof:placetype":"locality",

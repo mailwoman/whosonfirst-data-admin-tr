@@ -26,6 +26,12 @@
     "lbl:bbox":"33.70417,39.9825,33.74417,40.0225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960910945363: \"0b937132-0413-4dac-84c2-b28c71c17b08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305794
+        "gn:id":305794,
+        "ovtr:id":"0b937132-0413-4dac-84c2-b28c71c17b08"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a77d1aedf41fdf916ee636c31256dd6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193032585,
-    "wof:lastmodified":1566584966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulaksiz",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

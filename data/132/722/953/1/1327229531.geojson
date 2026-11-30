@@ -26,6 +26,12 @@
     "lbl:bbox":"36.02519,40.62671,36.06519,40.66671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854406935007: \"808d4ed9-d9c1-4824-bb90-c7426bc7fef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752931
+        "gn:id":752931,
+        "ovtr:id":"808d4ed9-d9c1-4824-bb90-c7426bc7fef8"
     },
     "wof:country":"TR",
     "wof:geomhash":"9dbe05060c7c71a73a414e8b78260f20",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327229531,
-    "wof:lastmodified":1566581753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abaci",
     "wof:parent_id":890463241,
     "wof:placetype":"locality",

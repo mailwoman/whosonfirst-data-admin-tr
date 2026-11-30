@@ -26,6 +26,12 @@
     "lbl:bbox":"31.06279,40.83691,31.10279,40.87691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732865547363: \"0bc59c5e-b4d5-4102-8117-22c9b2430e33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142976
+        "gn:id":8142976,
+        "ovtr:id":"0bc59c5e-b4d5-4102-8117-22c9b2430e33"
     },
     "wof:country":"TR",
     "wof:geomhash":"12b83777b83db6fc4b2fcb3d780ccf86",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260105077,
-    "wof:lastmodified":1566585217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dikmenli",
     "wof:parent_id":1108710065,
     "wof:placetype":"locality",

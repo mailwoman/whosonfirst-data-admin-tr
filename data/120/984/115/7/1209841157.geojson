@@ -26,6 +26,12 @@
     "lbl:bbox":"38.29667,39.64667,38.33667,39.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829021822658: \"edeaf433-a05e-4c5d-aea4-53e9ae5da596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317557
+        "gn:id":317557,
+        "ovtr:id":"edeaf433-a05e-4c5d-aea4-53e9ae5da596"
     },
     "wof:country":"TR",
     "wof:geomhash":"d749490d35a6e3881636dc1b29d3f724",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209841157,
-    "wof:lastmodified":1566584440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dariseki",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

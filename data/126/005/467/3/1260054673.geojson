@@ -26,6 +26,12 @@
     "lbl:bbox":"35.07967,40.45021,35.11967,40.49021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372271414527: \"606b5177-1b16-4e53-8615-16ae1a86a7ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7741577
+        "gn:id":7741577,
+        "ovtr:id":"606b5177-1b16-4e53-8615-16ae1a86a7ea"
     },
     "wof:country":"TR",
     "wof:geomhash":"611f64be0c0366221fdcb9ca78ccf2fa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260054673,
-    "wof:lastmodified":1566585266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vakiflar",
     "wof:parent_id":1108709717,
     "wof:placetype":"locality",

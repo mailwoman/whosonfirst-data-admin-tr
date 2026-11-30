@@ -26,6 +26,12 @@
     "lbl:bbox":"40.36512,40.96659,40.40512,41.00659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759727799712: \"2da5bab0-90f5-4272-a5d5-49deab2e9027\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7552994
+        "gn:id":7552994,
+        "ovtr:id":"2da5bab0-90f5-4272-a5d5-49deab2e9027"
     },
     "wof:country":"TR",
     "wof:geomhash":"c23ab82fb50fc857360c14d2aed47eb7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226368201,
-    "wof:lastmodified":1566588102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyuk Ciftlikkoyu",
     "wof:parent_id":1108709223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.51346,36.73665,35.55346,36.77665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442477218542: \"1719272b-85a6-4c20-8f6c-4263ca1412d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323053
+        "gn:id":323053,
+        "ovtr:id":"1719272b-85a6-4c20-8f6c-4263ca1412d5"
     },
     "wof:country":"TR",
     "wof:geomhash":"f4f7a624650c96b966d62606ae70fa94",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259399203,
-    "wof:lastmodified":1566587235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asmali",
     "wof:parent_id":1108710001,
     "wof:placetype":"locality",

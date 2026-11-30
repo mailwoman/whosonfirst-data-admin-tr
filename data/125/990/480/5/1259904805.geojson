@@ -26,6 +26,12 @@
     "lbl:bbox":"31.9984,41.39885,32.0384,41.43885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351193451006: \"dadc3a2d-a426-43c4-ad59-95eac0fb8216\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041605
+        "gn:id":8041605,
+        "ovtr:id":"dadc3a2d-a426-43c4-ad59-95eac0fb8216"
     },
     "wof:country":"TR",
     "wof:geomhash":"38505466268bc17231ee6c04e035623a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259904805,
-    "wof:lastmodified":1566587264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadioglu",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

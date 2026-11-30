@@ -26,6 +26,12 @@
     "lbl:bbox":"28.00181,41.32029,28.04181,41.36029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281727637124: \"62911e0a-04f6-4eec-b062-be5026dbf9c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740576
+        "gn:id":740576,
+        "ovtr:id":"62911e0a-04f6-4eec-b062-be5026dbf9c7"
     },
     "wof:country":"TR",
     "wof:geomhash":"d124ec9195904a150be9ae4c7fc1cd7e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293712939,
-    "wof:lastmodified":1566583309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinarca",
     "wof:parent_id":890463263,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.71868,37.01611,31.75868,37.05611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504781452914: \"c5090a94-3039-496c-aa0b-65911512ee9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8072994
+        "gn:id":8072994,
+        "ovtr:id":"c5090a94-3039-496c-aa0b-65911512ee9a"
     },
     "wof:country":"TR",
     "wof:geomhash":"aee38ee3d0c79b9b2a42a4dd32722ff7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310425769,
-    "wof:lastmodified":1566585611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emirasiklar",
     "wof:parent_id":890464323,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.69275,41.34932,31.73275,41.38932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558807410961: \"987ec0f3-0303-4efc-9c8e-66e6ce3f89fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":751775,
+        "ovtr:id":"987ec0f3-0303-4efc-9c8e-66e6ce3f89fc",
         "wk:page":"A%C5%9Fa%C4%9F%C4%B1%C3%A7ay%C4%B1r%2C_Zonguldak"
     },
     "wof:country":"TR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343982747,
-    "wof:lastmodified":1566582220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicayir",
     "wof:parent_id":1108709749,
     "wof:placetype":"locality",

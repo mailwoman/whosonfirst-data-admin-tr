@@ -26,6 +26,12 @@
     "lbl:bbox":"33.34635,39.70234,33.38635,39.74234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129200945927: \"beaa6696-88aa-4b3d-a717-b7380a0669b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305592
+        "gn:id":305592,
+        "ovtr:id":"beaa6696-88aa-4b3d-a717-b7380a0669b9"
     },
     "wof:country":"TR",
     "wof:geomhash":"92c2ca2bee4c5de789269446e76393a1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226359213,
-    "wof:lastmodified":1566587766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurebogazi",
     "wof:parent_id":890462829,
     "wof:placetype":"locality",

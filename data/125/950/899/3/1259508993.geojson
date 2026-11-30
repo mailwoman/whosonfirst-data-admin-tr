@@ -26,6 +26,12 @@
     "lbl:bbox":"30.72392,40.57244,30.76392,40.61244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432279818724: \"881a9dd3-f62b-439b-a8e2-6d2e76c7172f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8277211
+        "gn:id":8277211,
+        "ovtr:id":"881a9dd3-f62b-439b-a8e2-6d2e76c7172f"
     },
     "wof:country":"TR",
     "wof:geomhash":"8980ae331b24e14e3456733d1bbd0572",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259508993,
-    "wof:lastmodified":1566587415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dumuslar",
     "wof:parent_id":890463201,
     "wof:placetype":"locality",

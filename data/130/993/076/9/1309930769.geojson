@@ -26,6 +26,12 @@
     "lbl:bbox":"33.47591,39.50488,33.51591,39.54488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568659484509: \"2ada13ff-6c6e-4f1c-b6e7-52f9d1a1b2d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310340
+        "gn:id":310340,
+        "ovtr:id":"2ada13ff-6c6e-4f1c-b6e7-52f9d1a1b2d0"
     },
     "wof:country":"TR",
     "wof:geomhash":"e96fd691b4354e3224524d0b84a3112a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309930769,
-    "wof:lastmodified":1566586121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaagil",
     "wof:parent_id":890462633,
     "wof:placetype":"locality",

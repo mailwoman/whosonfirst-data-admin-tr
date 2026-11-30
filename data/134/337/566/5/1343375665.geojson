@@ -26,6 +26,12 @@
     "lbl:bbox":"38.21768,39.14921,38.25768,39.18921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046692540185: \"0c51d6e5-1a82-43ae-83c2-07c347ba7c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325273
+        "gn:id":325273,
+        "ovtr:id":"0c51d6e5-1a82-43ae-83c2-07c347ba7c33"
     },
     "wof:country":"TR",
     "wof:geomhash":"b7733562b95776bf79aa2400df579415",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343375665,
-    "wof:lastmodified":1566582245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agacligol",
     "wof:parent_id":890462009,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.35951,37.59442,42.39951,37.63442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251627110586: \"f3ffaebb-fe25-41ee-80aa-846bedeb20a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9644977
+        "gn:id":9644977,
+        "ovtr:id":"f3ffaebb-fe25-41ee-80aa-846bedeb20a3"
     },
     "wof:country":"TR",
     "wof:geomhash":"325e7ca8759b7dca3749563573a4a46c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360201249,
-    "wof:lastmodified":1566585918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeniaslanbasar",
     "wof:parent_id":890460285,
     "wof:placetype":"locality",

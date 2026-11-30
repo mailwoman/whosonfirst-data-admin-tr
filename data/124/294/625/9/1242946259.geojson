@@ -26,6 +26,12 @@
     "lbl:bbox":"31.75057,40.38955,31.79057,40.42955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229688994532: \"c0722e79-72e3-426e-9a42-49b9a31bd2ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743329
+        "gn:id":743329,
+        "ovtr:id":"c0722e79-72e3-426e-9a42-49b9a31bd2ee"
     },
     "wof:country":"TR",
     "wof:geomhash":"05ec4e869d10aece34674b0e627f2027",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242946259,
-    "wof:lastmodified":1566586796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilkara",
     "wof:parent_id":890462019,
     "wof:placetype":"locality",

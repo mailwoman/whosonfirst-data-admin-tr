@@ -26,6 +26,12 @@
     "lbl:bbox":"39.34667,40.63,39.38667,40.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289045536634: \"1a949897-fe62-4b13-a22f-d187abc6b3e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752477
+        "gn:id":752477,
+        "ovtr:id":"1a949897-fe62-4b13-a22f-d187abc6b3e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"b259d956b7ca075869942e9b68cb3846",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293513097,
-    "wof:lastmodified":1566583456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akinci",
     "wof:parent_id":890460757,
     "wof:placetype":"locality",

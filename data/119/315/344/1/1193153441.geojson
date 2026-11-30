@@ -26,6 +26,12 @@
     "lbl:bbox":"37.14,39.64,37.18,39.68",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090496324450: \"6fcaba5f-ae00-4f7b-9edd-4cb7ee10b0a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315277
+        "gn:id":315277,
+        "ovtr:id":"6fcaba5f-ae00-4f7b-9edd-4cb7ee10b0a6"
     },
     "wof:country":"TR",
     "wof:geomhash":"d55b4b3ec720a66f11772b35f32d5942",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193153441,
-    "wof:lastmodified":1566584948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskibogazkesen",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.74067,41.20323,36.78067,41.24323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247314543370: \"c89922aa-ef81-4e41-b325-8ef5f3c8b1c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751333
+        "gn:id":751333,
+        "ovtr:id":"c89922aa-ef81-4e41-b325-8ef5f3c8b1c9"
     },
     "wof:country":"TR",
     "wof:geomhash":"e93f911cbb3dd1f50fe4e0b12103abf9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310022519,
-    "wof:lastmodified":1566585771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bafracali",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.04723,38.26641,33.08723,38.30641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895026029927: \"c4740601-427a-45b8-a40b-6dad2b42fb70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309265
+        "gn:id":309265,
+        "ovtr:id":"c4740601-427a-45b8-a40b-6dad2b42fb70"
     },
     "wof:country":"TR",
     "wof:geomhash":"7000ef43746c72df2d8d2d7cbc714b6b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310617745,
-    "wof:lastmodified":1566585748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Topraklik",
     "wof:parent_id":890463075,
     "wof:placetype":"locality",

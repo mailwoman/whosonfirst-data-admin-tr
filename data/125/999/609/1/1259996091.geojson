@@ -26,6 +26,12 @@
     "lbl:bbox":"30.95041,41.05075,30.99041,41.09075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308980031104: \"48df8e6a-6ec3-4c17-a0e3-0d9494dd787d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741671
+        "gn:id":741671,
+        "ovtr:id":"48df8e6a-6ec3-4c17-a0e3-0d9494dd787d"
     },
     "wof:country":"TR",
     "wof:geomhash":"25fc285d339b9424faacc6b3d6a0b9df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259996091,
-    "wof:lastmodified":1566587289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melenagzi",
     "wof:parent_id":890461627,
     "wof:placetype":"locality",

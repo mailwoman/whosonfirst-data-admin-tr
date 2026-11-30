@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09704,40.41412,31.13704,40.45412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786365052982: \"76e00432-b4f1-4aee-8177-0408ba9a924d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8184026
+        "gn:id":8184026,
+        "ovtr:id":"76e00432-b4f1-4aee-8177-0408ba9a924d"
     },
     "wof:country":"TR",
     "wof:geomhash":"bcd301f223171dc65f41931383690c0e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243537681,
-    "wof:lastmodified":1566586664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ormanpinar",
     "wof:parent_id":890463475,
     "wof:placetype":"locality",

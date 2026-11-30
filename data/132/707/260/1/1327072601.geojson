@@ -26,6 +26,12 @@
     "lbl:bbox":"35.36804,37.77002,35.40804,37.81002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506274911753: \"f051244b-3e39-463b-816c-2edca98d4eab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7664498
+        "gn:id":7664498,
+        "ovtr:id":"f051244b-3e39-463b-816c-2edca98d4eab"
     },
     "wof:country":"TR",
     "wof:geomhash":"4fc8b729d83b5b5074a2b2ff7ce674ba",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327072601,
-    "wof:lastmodified":1566581569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karpuzbasi",
     "wof:parent_id":1108709965,
     "wof:placetype":"locality",

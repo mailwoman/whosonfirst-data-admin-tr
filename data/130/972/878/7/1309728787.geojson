@@ -26,6 +26,12 @@
     "lbl:bbox":"36.02049,37.27994,36.06049,37.31994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157096599885: \"59177470-24f0-4831-9fad-d76fb0188048\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298077
+        "gn:id":298077,
+        "ovtr:id":"59177470-24f0-4831-9fad-d76fb0188048"
     },
     "wof:country":"TR",
     "wof:geomhash":"59bc6dbc833a1a4e4c09172f74fad471",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309728787,
-    "wof:lastmodified":1566586194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vayvayli",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

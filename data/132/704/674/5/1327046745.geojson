@@ -26,6 +26,12 @@
     "lbl:bbox":"32.62122,40.91802,32.66122,40.95802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177198074061: \"f9b835b2-81c1-4536-9ce9-7c1dc4d87906\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739128
+        "gn:id":739128,
+        "ovtr:id":"f9b835b2-81c1-4536-9ce9-7c1dc4d87906"
     },
     "wof:country":"TR",
     "wof:geomhash":"98e1309d76a78b625b267931ee47f837",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327046745,
-    "wof:lastmodified":1566581921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamislar",
     "wof:parent_id":890462325,
     "wof:placetype":"locality",

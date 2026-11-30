@@ -26,6 +26,12 @@
     "lbl:bbox":"35.83028,37.32207,35.87028,37.36207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273735694307: \"be9f6368-360a-4dcb-a1d1-ae8805a64625\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324179
+        "gn:id":324179,
+        "ovtr:id":"be9f6368-360a-4dcb-a1d1-ae8805a64625"
     },
     "wof:country":"TR",
     "wof:geomhash":"0e45a73f4633edd91de51590c2f07e10",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310527019,
-    "wof:lastmodified":1566585555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alapinar",
     "wof:parent_id":890462525,
     "wof:placetype":"locality",

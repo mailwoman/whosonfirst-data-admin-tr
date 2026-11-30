@@ -26,6 +26,12 @@
     "lbl:bbox":"30.61232,40.79529,30.65232,40.83529",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706137008510: \"cb751aea-daa3-482f-8f1d-1ee22dc9403e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281773
+        "gn:id":8281773,
+        "ovtr:id":"cb751aea-daa3-482f-8f1d-1ee22dc9403e"
     },
     "wof:country":"TR",
     "wof:geomhash":"f38c31528acfecaa84920b84e90a48bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259896445,
-    "wof:lastmodified":1566587536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicalica",
     "wof:parent_id":890460359,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.34318,38.1886,33.38318,38.2286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308010145684: \"ab52dcd7-77a7-4d7b-b19c-70573e2ff84a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321112
+        "gn:id":321112,
+        "ovtr:id":"ab52dcd7-77a7-4d7b-b19c-70573e2ff84a"
     },
     "wof:country":"TR",
     "wof:geomhash":"dc10885bb5da3c99859ff09bc276a8ca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293614789,
-    "wof:lastmodified":1566583388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozcamahmut Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

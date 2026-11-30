@@ -26,6 +26,12 @@
     "lbl:bbox":"38.58,38.76333,38.62,38.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409588590999: \"5cb5be5e-1fe1-4f56-82e4-7f9ac4822e86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322103
+        "gn:id":322103,
+        "ovtr:id":"5cb5be5e-1fe1-4f56-82e4-7f9ac4822e86"
     },
     "wof:country":"TR",
     "wof:geomhash":"44aaa6792c34b6dc9d4bb6651b7e3591",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310422409,
-    "wof:lastmodified":1566585607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballica",
     "wof:parent_id":890463461,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.79672,38.22353,28.83672,38.26353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702450880893: \"b42966e2-c6f6-4b44-8338-fbc2192ccca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313480
+        "gn:id":313480,
+        "ovtr:id":"b42966e2-c6f6-4b44-8338-fbc2192ccca9"
     },
     "wof:country":"TR",
     "wof:geomhash":"579e39e530bb8f24f64a2e567c2d0a77",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259708555,
-    "wof:lastmodified":1566587341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guney Damlari",
     "wof:parent_id":1108709843,
     "wof:placetype":"locality",

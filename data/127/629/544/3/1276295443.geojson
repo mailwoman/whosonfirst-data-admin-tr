@@ -26,6 +26,12 @@
     "lbl:bbox":"28.87046,39.83562,28.91046,39.87562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352117138540: \"0b9faf2d-f5c7-49dc-9344-6fd9c9e28c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8522461
+        "gn:id":8522461,
+        "ovtr:id":"0b9faf2d-f5c7-49dc-9344-6fd9c9e28c50"
     },
     "wof:country":"TR",
     "wof:geomhash":"fad1099299dc8026ba977e66cfdc2d07",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276295443,
-    "wof:lastmodified":1566583825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakinyenice",
     "wof:parent_id":1108709409,
     "wof:placetype":"locality",

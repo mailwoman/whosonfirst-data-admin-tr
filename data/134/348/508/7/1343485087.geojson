@@ -26,6 +26,12 @@
     "lbl:bbox":"33.89527,40.05155,33.93527,40.09155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085833394307: \"01d1790a-863e-4537-aeb3-5c7fef0a5f3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748720
+        "gn:id":748720,
+        "ovtr:id":"01d1790a-863e-4537-aeb3-5c7fef0a5f3a"
     },
     "wof:country":"TR",
     "wof:geomhash":"f3919e0109c96c7461df26e39d808732",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343485087,
-    "wof:lastmodified":1566582429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dagobasi",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

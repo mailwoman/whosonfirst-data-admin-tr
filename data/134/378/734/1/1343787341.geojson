@@ -26,6 +26,12 @@
     "lbl:bbox":"31.50334,37.49187,31.54334,37.53187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994249488565: \"62e6c3f1-16ae-4754-863c-fb38dae7ffeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308687
+        "gn:id":308687,
+        "ovtr:id":"62e6c3f1-16ae-4754-863c-fb38dae7ffeb"
     },
     "wof:country":"TR",
     "wof:geomhash":"0ecd11969b5b7ff17abdb862e221b469",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343787341,
-    "wof:lastmodified":1566582510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayabasi",
     "wof:parent_id":890463499,
     "wof:placetype":"locality",

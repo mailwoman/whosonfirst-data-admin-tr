@@ -26,6 +26,12 @@
     "lbl:bbox":"32.83658,40.75916,32.87658,40.79916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285421377608: \"12888f0b-7f97-4a48-a565-b03fee2326c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738625
+        "gn:id":738625,
+        "ovtr:id":"12888f0b-7f97-4a48-a565-b03fee2326c8"
     },
     "wof:country":"TR",
     "wof:geomhash":"2bf62010f3d1cebb5afcda5a042a12f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309820287,
-    "wof:lastmodified":1566586082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turbasi",
     "wof:parent_id":890460977,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.08567,39.60156,36.12567,39.64156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454328974767: \"f73bcd28-e0af-4bdb-9608-67269ddb86b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323681
+        "gn:id":323681,
+        "ovtr:id":"f73bcd28-e0af-4bdb-9608-67269ddb86b2"
     },
     "wof:country":"TR",
     "wof:geomhash":"52dc92ba8104b360b64c7612e41962a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242603213,
-    "wof:lastmodified":1566586815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ardicalani",
     "wof:parent_id":1108709255,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.34667,40.78,34.38667,40.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804646396051: \"bbd9ba20-9bf2-4523-9b0a-a158381a0c6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739898
+        "gn:id":739898,
+        "ovtr:id":"bbd9ba20-9bf2-4523-9b0a-a158381a0c6f"
     },
     "wof:country":"TR",
     "wof:geomhash":"13e92f8ebcc48780c0e2b1aefb3d46d5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209790303,
-    "wof:lastmodified":1566584447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sehircay",
     "wof:parent_id":1108709215,
     "wof:placetype":"locality",

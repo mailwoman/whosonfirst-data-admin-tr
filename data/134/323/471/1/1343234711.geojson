@@ -26,6 +26,12 @@
     "lbl:bbox":"30.42831,37.30813,30.46831,37.34813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901240203441: \"efbc00c8-8a4d-4eac-a1d4-86f092f4247d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307331
+        "gn:id":307331,
+        "ovtr:id":"efbc00c8-8a4d-4eac-a1d4-86f092f4247d"
     },
     "wof:country":"TR",
     "wof:geomhash":"52d3242e3fa54edc08e21a886ab9339b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343234711,
-    "wof:lastmodified":1566582453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilcaagac",
     "wof:parent_id":890460843,
     "wof:placetype":"locality",

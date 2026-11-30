@@ -26,6 +26,12 @@
     "lbl:bbox":"37.45361,39.62861,37.49361,39.66861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603917814110: \"db04a4fb-eff0-4503-bf22-6d3cde195911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310979
+        "gn:id":310979,
+        "ovtr:id":"db04a4fb-eff0-4503-bf22-6d3cde195911"
     },
     "wof:country":"TR",
     "wof:geomhash":"b8bca1754ccf2024f3769da05b1cbc0e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259500197,
-    "wof:lastmodified":1566587408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabali",
     "wof:parent_id":890463517,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.12187,39.30627,35.16187,39.34627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109668140428: \"59bf116b-a470-49e7-9d03-94d5fdd9cb4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":300667
+        "gn:id":300667,
+        "ovtr:id":"59bf116b-a470-49e7-9d03-94d5fdd9cb4b"
     },
     "wof:country":"TR",
     "wof:geomhash":"e4fe749ed22f62fd15f26f1faf92184d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310221767,
-    "wof:lastmodified":1566585479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sircali",
     "wof:parent_id":890463279,
     "wof:placetype":"locality",

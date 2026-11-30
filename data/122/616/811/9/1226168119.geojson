@@ -26,6 +26,12 @@
     "lbl:bbox":"36.59193,41.17245,36.63193,41.21245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130759447553: \"1412e1bd-5939-47e4-85e1-765cedbdb95e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7700570
+        "gn:id":7700570,
+        "ovtr:id":"1412e1bd-5939-47e4-85e1-765cedbdb95e"
     },
     "wof:country":"TR",
     "wof:geomhash":"3bc38fef277564767f00a96cf51fd51b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226168119,
-    "wof:lastmodified":1566587666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tilkilli",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

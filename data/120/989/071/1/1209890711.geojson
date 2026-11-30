@@ -26,6 +26,12 @@
     "lbl:bbox":"34.59053,40.57091,34.63053,40.61091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035764625334: \"96cd3bae-19e0-4309-915e-36c4137fad6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746133
+        "gn:id":746133,
+        "ovtr:id":"96cd3bae-19e0-4309-915e-36c4137fad6d"
     },
     "wof:country":"TR",
     "wof:geomhash":"65a25cbfd144a597f1e43e2ef561b266",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209890711,
-    "wof:lastmodified":1566584746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacibey",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

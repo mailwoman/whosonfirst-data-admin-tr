@@ -26,6 +26,12 @@
     "lbl:bbox":"33.98,40.43,34.02,40.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998113305632: \"74b9726d-d59e-4e71-b42e-c422d1630e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750953
+        "gn:id":750953,
+        "ovtr:id":"74b9726d-d59e-4e71-b42e-c422d1630e58"
     },
     "wof:country":"TR",
     "wof:geomhash":"f223273892b7d93e913ceaf7baf07807",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209122773,
-    "wof:lastmodified":1566584463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayanpinar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.32154,39.95627,35.36154,39.99627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556496622897: \"af2aa080-3f3c-48d1-b35d-c1dcc7f576b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310475
+        "gn:id":310475,
+        "ovtr:id":"af2aa080-3f3c-48d1-b35d-c1dcc7f576b7"
     },
     "wof:country":"TR",
     "wof:geomhash":"975554ee5f319b4987a355349113c699",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243389115,
-    "wof:lastmodified":1566586629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapakli",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

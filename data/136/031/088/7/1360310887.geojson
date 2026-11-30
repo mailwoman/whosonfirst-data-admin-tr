@@ -26,6 +26,12 @@
     "lbl:bbox":"34.6274,38.92097,34.6674,38.96097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232526307755: \"e759aaaf-12cd-43eb-aca2-015a174007f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307835
+        "gn:id":307835,
+        "ovtr:id":"e759aaaf-12cd-43eb-aca2-015a174007f1"
     },
     "wof:country":"TR",
     "wof:geomhash":"279b8f61e45a480940ba7ece33870c72",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360310887,
-    "wof:lastmodified":1566585856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hidirlar",
     "wof:parent_id":890460573,
     "wof:placetype":"locality",

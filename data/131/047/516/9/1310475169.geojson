@@ -26,6 +26,12 @@
     "lbl:bbox":"32.21537,40.74179,32.25537,40.78179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313213794624: \"42e75afd-084d-42ea-8d39-e6f1884f844b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737822
+        "gn:id":737822,
+        "ovtr:id":"42e75afd-084d-42ea-8d39-e6f1884f844b"
     },
     "wof:country":"TR",
     "wof:geomhash":"0ac51bd374077af587a83cb164536161",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310475169,
-    "wof:lastmodified":1566585503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazikoy",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

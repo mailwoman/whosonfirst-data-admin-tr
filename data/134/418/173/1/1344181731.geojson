@@ -26,6 +26,12 @@
     "lbl:bbox":"43.29588,38.08168,43.33588,38.12168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903713340771: \"e4f3e572-1a11-47e8-b1d1-aaca16f8a711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298521
+        "gn:id":298521,
+        "ovtr:id":"e4f3e572-1a11-47e8-b1d1-aaca16f8a711"
     },
     "wof:country":"TR",
     "wof:geomhash":"125e35774b68aa54175ff1d9e8e25ceb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344181731,
-    "wof:lastmodified":1566582724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ucyuzler",
     "wof:parent_id":1108710025,
     "wof:placetype":"locality",

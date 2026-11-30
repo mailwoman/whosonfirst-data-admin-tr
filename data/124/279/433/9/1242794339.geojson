@@ -26,6 +26,12 @@
     "lbl:bbox":"33.21972,40.67133,33.25972,40.71133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431031607725: \"121e88c8-69ff-4f36-b0d9-354504c36fb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747854
+        "gn:id":747854,
+        "ovtr:id":"121e88c8-69ff-4f36-b0d9-354504c36fb7"
     },
     "wof:country":"TR",
     "wof:geomhash":"368ec3ec81283239245e411f8fa40be2",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242794339,
-    "wof:lastmodified":1566587032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dumanli",
     "wof:parent_id":890463143,
     "wof:placetype":"locality",

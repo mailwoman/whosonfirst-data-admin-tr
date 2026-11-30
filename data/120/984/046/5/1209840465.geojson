@@ -26,6 +26,12 @@
     "lbl:bbox":"35.71763,40.91598,35.75763,40.95598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922886513350: \"30421dd8-4a1c-4953-95e1-17b296c182f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737228
+        "gn:id":737228,
+        "ovtr:id":"30421dd8-4a1c-4953-95e1-17b296c182f0"
     },
     "wof:country":"TR",
     "wof:geomhash":"474617f62ab672bc949eff51b460b121",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209840465,
-    "wof:lastmodified":1566584424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarisusuz",
     "wof:parent_id":890461859,
     "wof:placetype":"locality",

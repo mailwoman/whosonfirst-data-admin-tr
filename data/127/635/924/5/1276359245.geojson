@@ -26,6 +26,12 @@
     "lbl:bbox":"36.40765,41.18485,36.44765,41.22485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803745385405: \"0238d220-023c-4a65-8271-aa0b3b61cd7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749029
+        "gn:id":749029,
+        "ovtr:id":"0238d220-023c-4a65-8271-aa0b3b61cd7f"
     },
     "wof:country":"TR",
     "wof:geomhash":"c6336fc6749736137edb04cf2d14110c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276359245,
-    "wof:lastmodified":1566583896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cirakman",
     "wof:parent_id":1108709921,
     "wof:placetype":"locality",

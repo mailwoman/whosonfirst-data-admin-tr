@@ -26,6 +26,12 @@
     "lbl:bbox":"32.62921,39.60665,32.66921,39.64665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922873118296: \"8e402364-5d32-40ff-bbbe-feae2dd02766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299030
+        "gn:id":299030,
+        "ovtr:id":"8e402364-5d32-40ff-bbbe-feae2dd02766"
     },
     "wof:country":"TR",
     "wof:geomhash":"257fc078e3d64d768f3b3ba624fa765e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276684373,
-    "wof:lastmodified":1566583933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Topakli",
     "wof:parent_id":890464523,
     "wof:placetype":"locality",

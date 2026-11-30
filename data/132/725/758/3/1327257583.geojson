@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88644,39.60461,34.92644,39.64461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115922496870: \"63b62e6f-3d5a-4eb7-ae44-ef32d22be4c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8535517
+        "gn:id":8535517,
+        "ovtr:id":"63b62e6f-3d5a-4eb7-ae44-ef32d22be4c2"
     },
     "wof:country":"TR",
     "wof:geomhash":"46c5191ec810e4014455043717f87690",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327257583,
-    "wof:lastmodified":1566581768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukincirli",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

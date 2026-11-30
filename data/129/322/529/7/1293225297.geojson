@@ -27,6 +27,12 @@
     "lbl:bbox":"36.61222,36.87833,36.65222,36.91833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115924349449: \"0d666cb8-2d63-48ee-8f6c-a5871e4a393c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":437101
+        "gn:id":437101,
+        "ovtr:id":"0d666cb8-2d63-48ee-8f6c-a5871e4a393c"
     },
     "wof:country":"TR",
     "wof:geomhash":"999712d86006d9c72dd82dbca20acb51",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293225297,
-    "wof:lastmodified":1566583368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagibilenler",
     "wof:parent_id":1108709219,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.52666,39.40634,27.56666,39.44634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465900983982: \"2543e040-8edb-43e1-898c-624ad45f5c03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306196
+        "gn:id":306196,
+        "ovtr:id":"2543e040-8edb-43e1-898c-624ad45f5c03"
     },
     "wof:country":"TR",
     "wof:geomhash":"2a17fb8537b205c8d840c58a54efdd30",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242566059,
-    "wof:lastmodified":1566586822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovukyurt",
     "wof:parent_id":1108709867,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.06833,40.88172,31.10833,40.92172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890489980599: \"be29730b-95a5-44e7-b0d1-3898140dfc4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142997
+        "gn:id":8142997,
+        "ovtr:id":"be29730b-95a5-44e7-b0d1-3898140dfc4e"
     },
     "wof:country":"TR",
     "wof:geomhash":"b70026ca98183734c67e86254af8cef5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326555581,
-    "wof:lastmodified":1566581996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenivakif",
     "wof:parent_id":1108710065,
     "wof:placetype":"locality",

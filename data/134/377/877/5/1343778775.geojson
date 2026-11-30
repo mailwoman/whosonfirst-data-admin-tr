@@ -26,6 +26,12 @@
     "lbl:bbox":"35.4862,41.05221,35.5262,41.09221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103735724134: \"7063bb86-8624-4b1a-9dbb-80776dc56fee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698656
+        "gn:id":7698656,
+        "ovtr:id":"7063bb86-8624-4b1a-9dbb-80776dc56fee"
     },
     "wof:country":"TR",
     "wof:geomhash":"1492238588cd4cfc0693379be291c4a9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343778775,
-    "wof:lastmodified":1566582410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pazarci",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

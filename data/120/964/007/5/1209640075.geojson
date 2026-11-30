@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09653,40.90663,31.13653,40.94663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117037746497: \"88d25279-533e-442c-8c6d-a6c0b19472c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8143003
+        "gn:id":8143003,
+        "ovtr:id":"88d25279-533e-442c-8c6d-a6c0b19472c2"
     },
     "wof:country":"TR",
     "wof:geomhash":"8926f6a349965a7a23aa3b43cb6c05f6",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209640075,
-    "wof:lastmodified":1566584381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aybasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.49928,38.18786,28.53928,38.22786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067058587897: \"e072e559-9ce6-42ec-a84f-2b67805865ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317759
+        "gn:id":317759,
+        "ovtr:id":"e072e559-9ce6-42ec-a84f-2b67805865ea"
     },
     "wof:country":"TR",
     "wof:geomhash":"8ae5cb089dede0b0a3d5e7519ff015ff",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276245251,
-    "wof:lastmodified":1566584114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daghaciyusuf",
     "wof:parent_id":890463319,
     "wof:placetype":"locality",

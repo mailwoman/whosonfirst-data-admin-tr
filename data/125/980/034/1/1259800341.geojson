@@ -26,6 +26,12 @@
     "lbl:bbox":"36.17254,39.80941,36.21254,39.84941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692138468278: \"83f001a7-a78f-45a3-bdde-ab5ed8609a11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296431
+        "gn:id":296431,
+        "ovtr:id":"83f001a7-a78f-45a3-bdde-ab5ed8609a11"
     },
     "wof:country":"TR",
     "wof:geomhash":"bd832fd2e1074021c7fa5d8f81cd27a0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259800341,
-    "wof:lastmodified":1566587530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariekecik",
     "wof:parent_id":890461429,
     "wof:placetype":"locality",

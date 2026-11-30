@@ -26,6 +26,12 @@
     "lbl:bbox":"35.88306,37.86389,35.92306,37.90389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994718513051: \"d81cadbf-f4ad-4b2b-92c8-51bdcd00aa9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307061
+        "gn:id":307061,
+        "ovtr:id":"d81cadbf-f4ad-4b2b-92c8-51bdcd00aa9d"
     },
     "wof:country":"TR",
     "wof:geomhash":"633e5bfd6171bca3a4844754e8ba3352",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259709207,
-    "wof:lastmodified":1566587342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilyer",
     "wof:parent_id":890461379,
     "wof:placetype":"locality",

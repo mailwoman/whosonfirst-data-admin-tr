@@ -26,6 +26,12 @@
     "lbl:bbox":"29.14786,39.44612,29.18786,39.48612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301221417249: \"8a60ca3c-b6c9-432d-b8c7-ae57c4675c12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319052
+        "gn:id":319052,
+        "ovtr:id":"8a60ca3c-b6c9-432d-b8c7-ae57c4675c12"
     },
     "wof:country":"TR",
     "wof:geomhash":"63f9de0bea04f2bcaf132bea89a13de3",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209541273,
-    "wof:lastmodified":1566584297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cayirkoy",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

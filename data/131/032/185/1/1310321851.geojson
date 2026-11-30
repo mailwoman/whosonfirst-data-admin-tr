@@ -26,6 +26,12 @@
     "lbl:bbox":"33.97607,39.72921,34.01607,39.76921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014636472978: \"298231a8-e4d2-43c5-92a2-f36483772ca5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303723
+        "gn:id":303723,
+        "ovtr:id":"298231a8-e4d2-43c5-92a2-f36483772ca5"
     },
     "wof:country":"TR",
     "wof:geomhash":"bbc651f4f441569317a4e0211bfa6c3d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310321851,
-    "wof:lastmodified":1566585735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocakbasi",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.23851,40.15635,28.27851,40.19635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759844577545: \"22b4be6a-f1fb-4de7-ac97-db4610d44b2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742364
+        "gn:id":742364,
+        "ovtr:id":"22b4be6a-f1fb-4de7-ac97-db4610d44b2d"
     },
     "wof:country":"TR",
     "wof:geomhash":"92e883cd5c165e66532a7d5e1f6084a6",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209596719,
-    "wof:lastmodified":1566584571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkaraagac",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.16528,36.89,40.20528,36.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030941712933: \"347b4dc8-1b0e-404d-bfaa-1198ddafcec8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323928
+        "gn:id":323928,
+        "ovtr:id":"347b4dc8-1b0e-404d-bfaa-1198ddafcec8"
     },
     "wof:country":"TR",
     "wof:geomhash":"67567e55b5132d6afdea960f1a81a6a5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243197833,
-    "wof:lastmodified":1566587177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altinharabesi",
     "wof:parent_id":1108709413,
     "wof:placetype":"locality",

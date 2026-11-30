@@ -26,6 +26,12 @@
     "lbl:bbox":"33.89667,39.11333,33.93667,39.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056259893248: \"8c082832-1686-4ee2-be10-edc8f3a2d4ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305988
+        "gn:id":305988,
+        "ovtr:id":"8c082832-1686-4ee2-be10-edc8f3a2d4ca"
     },
     "wof:country":"TR",
     "wof:geomhash":"e34142a9c3f973c710fb680e7cb1cf48",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276810149,
-    "wof:lastmodified":1566583740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidiklikucukbogaz",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

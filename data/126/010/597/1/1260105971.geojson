@@ -26,6 +26,12 @@
     "lbl:bbox":"35.68425,40.31756,35.72425,40.35756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730875075038: \"4fa0b442-14e5-48f4-8ab3-f35ff72ecb33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750167
+        "gn:id":750167,
+        "ovtr:id":"4fa0b442-14e5-48f4-8ab3-f35ff72ecb33"
     },
     "wof:country":"TR",
     "wof:geomhash":"aed63ec6f9ea7bb77696ef7e0def24c6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260105971,
-    "wof:lastmodified":1566585217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkozluca",
     "wof:parent_id":890461509,
     "wof:placetype":"locality",

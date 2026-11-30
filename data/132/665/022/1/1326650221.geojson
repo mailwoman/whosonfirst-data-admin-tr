@@ -26,6 +26,12 @@
     "lbl:bbox":"32.02949,36.54457,32.06949,36.58457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338140313553: \"3ca8c000-be80-4332-a451-f484e418fd7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8068986
+        "gn:id":8068986,
+        "ovtr:id":"3ca8c000-be80-4332-a451-f484e418fd7d"
     },
     "wof:country":"TR",
     "wof:geomhash":"eadbec7a180b70fa71ad7c8c389fbcc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326650221,
-    "wof:lastmodified":1566582052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciplakli",
     "wof:parent_id":890463831,
     "wof:placetype":"locality",

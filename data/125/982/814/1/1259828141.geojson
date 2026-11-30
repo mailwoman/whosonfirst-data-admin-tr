@@ -26,6 +26,12 @@
     "lbl:bbox":"33.88588,39.54246,33.92588,39.58246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615770727601: \"86033edd-c531-4233-bf0d-3c3d27a0452e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7756272
+        "gn:id":7756272,
+        "ovtr:id":"86033edd-c531-4233-bf0d-3c3d27a0452e"
     },
     "wof:country":"TR",
     "wof:geomhash":"c2cf8c2909475b1425856a993126cc68",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259828141,
-    "wof:lastmodified":1566587380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Celebiusagi",
     "wof:parent_id":890460539,
     "wof:placetype":"locality",

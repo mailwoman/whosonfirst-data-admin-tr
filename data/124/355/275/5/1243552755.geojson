@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37686,40.74099,35.41686,40.78099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048219058088: \"f4c8c24b-716b-478b-97f2-42d4f6cd3ca5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743204
+        "gn:id":743204,
+        "ovtr:id":"f4c8c24b-716b-478b-97f2-42d4f6cd3ca5"
     },
     "wof:country":"TR",
     "wof:geomhash":"114fdf900673b5c70e8c560f6df61bd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243552755,
-    "wof:lastmodified":1566586690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kireymir",
     "wof:parent_id":890461589,
     "wof:placetype":"locality",

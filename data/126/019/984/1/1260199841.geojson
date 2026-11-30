@@ -26,6 +26,12 @@
     "lbl:bbox":"30.98705,40.84133,31.02705,40.88133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202984467803: \"8374b743-18e9-45c7-9a31-a62fdd19e53d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140666
+        "gn:id":8140666,
+        "ovtr:id":"8374b743-18e9-45c7-9a31-a62fdd19e53d"
     },
     "wof:country":"TR",
     "wof:geomhash":"cca0504a98b7342642760a92aa2deb2f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260199841,
-    "wof:lastmodified":1566585231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kahveleryani",
     "wof:parent_id":890461351,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99841,39.91216,36.03841,39.95216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722219394943: \"65e1c73e-ec3a-4ca3-8a27-697b7970c916\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301559
+        "gn:id":301559,
+        "ovtr:id":"65e1c73e-ec3a-4ca3-8a27-697b7970c916"
     },
     "wof:country":"TR",
     "wof:geomhash":"64ce5c0fce54e4dad40a8398ee5ff77a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326646507,
-    "wof:lastmodified":1566582025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariyaprak",
     "wof:parent_id":890461689,
     "wof:placetype":"locality",

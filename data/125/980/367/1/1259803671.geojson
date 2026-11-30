@@ -26,6 +26,12 @@
     "lbl:bbox":"31.835,37.1525,31.875,37.1925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458483727740: \"a503ab74-6f11-4752-ae5d-4c306eaefd3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309680
+        "gn:id":309680,
+        "ovtr:id":"a503ab74-6f11-4752-ae5d-4c306eaefd3d"
     },
     "wof:country":"TR",
     "wof:geomhash":"a8a3c1c510808d262060d7016a5c019e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259803671,
-    "wof:lastmodified":1566587520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karakisla",
     "wof:parent_id":890464323,
     "wof:placetype":"locality",

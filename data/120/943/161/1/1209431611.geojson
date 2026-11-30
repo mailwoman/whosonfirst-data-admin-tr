@@ -26,6 +26,12 @@
     "lbl:bbox":"33.72182,38.95454,33.76182,38.99454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130161034899: \"95247577-a56c-4448-bda0-3ad738cc88aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7781300
+        "gn:id":7781300,
+        "ovtr:id":"95247577-a56c-4448-bda0-3ad738cc88aa"
     },
     "wof:country":"TR",
     "wof:geomhash":"b3991c6c7c006f4d621ab342ccd5b16a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209431611,
-    "wof:lastmodified":1566584791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenitorunobasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

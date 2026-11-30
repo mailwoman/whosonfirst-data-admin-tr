@@ -26,6 +26,12 @@
     "lbl:bbox":"27.12652,39.15519,27.16652,39.19519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411213345994: \"cc5b4248-3108-4f07-a2c9-a65c0731e4f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310437
+        "gn:id":310437,
+        "ovtr:id":"cc5b4248-3108-4f07-a2c9-a65c0731e4f0"
     },
     "wof:country":"TR",
     "wof:geomhash":"2f8cbde8ab9388cd9e0bf0533cfa6971",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209059313,
-    "wof:lastmodified":1566584639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapikaya",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

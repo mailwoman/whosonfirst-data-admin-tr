@@ -26,6 +26,12 @@
     "lbl:bbox":"35.65116,39.61922,35.69116,39.65922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647515452932: \"ba2b67bc-8175-489a-b9a3-abbf93bf375f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321598
+        "gn:id":321598,
+        "ovtr:id":"ba2b67bc-8175-489a-b9a3-abbf93bf375f"
     },
     "wof:country":"TR",
     "wof:geomhash":"64a43fc22de3fa18449ce748337f184f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226467091,
-    "wof:lastmodified":1566587973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belekcahan",
     "wof:parent_id":1108709255,
     "wof:placetype":"locality",

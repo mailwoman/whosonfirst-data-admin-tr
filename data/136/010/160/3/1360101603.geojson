@@ -26,6 +26,12 @@
     "lbl:bbox":"27.86469,37.0688,27.90469,37.1088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725283342876: \"9879b5fb-4fd8-4948-b1c6-5d7f5db2b8b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321760
+        "gn:id":321760,
+        "ovtr:id":"9879b5fb-4fd8-4948-b1c6-5d7f5db2b8b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"e803eb0aa5cd3be4d208bbfba91114ea",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360101603,
-    "wof:lastmodified":1566585949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayirkoy",
     "wof:parent_id":890462233,
     "wof:placetype":"locality",

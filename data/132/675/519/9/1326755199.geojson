@@ -26,6 +26,12 @@
     "lbl:bbox":"35.87564,41.58881,35.91564,41.62881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302807063847: \"ed8638cb-44f0-440c-bd43-5fef6db6d5d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744836
+        "gn:id":744836,
+        "ovtr:id":"ed8638cb-44f0-440c-bd43-5fef6db6d5d0"
     },
     "wof:country":"TR",
     "wof:geomhash":"e1ad55793e9fd7c52ac1d1292080ba23",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326755199,
-    "wof:lastmodified":1566581594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalaycili",
     "wof:parent_id":1108709339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.29916,40.28258,37.33916,40.32258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061031918784: \"ba0843bb-b6e2-4065-bdb2-d3e1b6050a39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738654
+        "gn:id":738654,
+        "ovtr:id":"ba0843bb-b6e2-4065-bdb2-d3e1b6050a39"
     },
     "wof:country":"TR",
     "wof:geomhash":"13eaccd83248105996d91521fbcca14c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293115249,
-    "wof:lastmodified":1566583575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tozanlifindicak",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

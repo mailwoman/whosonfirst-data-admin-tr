@@ -26,6 +26,12 @@
     "lbl:bbox":"32.016,41.47423,32.056,41.51423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179450358597: \"f0377f81-8e32-4689-8db3-9dcb13b251bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737329
+        "gn:id":737329,
+        "ovtr:id":"f0377f81-8e32-4689-8db3-9dcb13b251bf"
     },
     "wof:country":"TR",
     "wof:geomhash":"9bc8c2e62f4baa105c0a3cc463b1d633",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242899347,
-    "wof:lastmodified":1566586740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarigoynuk",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

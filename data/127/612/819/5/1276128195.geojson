@@ -26,6 +26,12 @@
     "lbl:bbox":"42.90367,40.55517,42.94367,40.59517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076238368659: \"9e8cc377-06c9-43a7-9fe9-9cddf0eacb8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744677
+        "gn:id":744677,
+        "ovtr:id":"9e8cc377-06c9-43a7-9fe9-9cddf0eacb8f"
     },
     "wof:country":"TR",
     "wof:geomhash":"e1457519d00b3b902b4afd1ec0630f91",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276128195,
-    "wof:lastmodified":1566584118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapanli",
     "wof:parent_id":890462489,
     "wof:placetype":"locality",

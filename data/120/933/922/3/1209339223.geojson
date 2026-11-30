@@ -26,6 +26,12 @@
     "lbl:bbox":"35.75895,39.49398,35.79895,39.53398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505909632481: \"bf767a42-d3f9-4104-851e-549b7b89a3b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296200
+        "gn:id":296200,
+        "ovtr:id":"bf767a42-d3f9-4104-851e-549b7b89a3b4"
     },
     "wof:country":"TR",
     "wof:geomhash":"d8f3100ead622b2b375a306c1c67a390",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209339223,
-    "wof:lastmodified":1566584677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariyahyasaray",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

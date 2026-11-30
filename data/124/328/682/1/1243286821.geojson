@@ -26,6 +26,12 @@
     "lbl:bbox":"33.68,38.91333,33.72,38.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056552626265: \"cdd61846-4c28-4afa-a21b-7f63c5027e8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318365
+        "gn:id":318365,
+        "ovtr:id":"cdd61846-4c28-4afa-a21b-7f63c5027e8d"
     },
     "wof:country":"TR",
     "wof:geomhash":"2584bb1b150a76f08e86bbb85b4943cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243286821,
-    "wof:lastmodified":1566587152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cingil",
     "wof:parent_id":890464457,
     "wof:placetype":"locality",

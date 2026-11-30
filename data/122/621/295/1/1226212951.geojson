@@ -26,6 +26,12 @@
     "lbl:bbox":"32.42534,40.77946,32.46534,40.81946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821144452317: \"51f6a6ec-932e-4da1-b1dd-29332ebfb895\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195992
+        "gn:id":8195992,
+        "ovtr:id":"51f6a6ec-932e-4da1-b1dd-29332ebfb895"
     },
     "wof:country":"TR",
     "wof:geomhash":"310d72a0d7d625990d931f983bd49496",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226212951,
-    "wof:lastmodified":1566587603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayisopran",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.62921,41.03972,36.66921,41.07972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448237630119: \"ed389ff9-33b4-4542-9560-7caa8fad7470\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7700579
+        "gn:id":7700579,
+        "ovtr:id":"ed389ff9-33b4-4542-9560-7caa8fad7470"
     },
     "wof:country":"TR",
     "wof:geomhash":"e2b9731f6f1bda815bc9f2b859a61981",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310321753,
-    "wof:lastmodified":1566585719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sogpinari",
     "wof:parent_id":1108709319,
     "wof:placetype":"locality",

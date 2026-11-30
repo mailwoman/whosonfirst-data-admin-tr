@@ -26,6 +26,12 @@
     "lbl:bbox":"35.66849,36.7773,35.70849,36.8173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387490448997: \"ed111f76-2c3d-4196-b9ff-e8a795317b7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322674
+        "gn:id":322674,
+        "ovtr:id":"ed111f76-2c3d-4196-b9ff-e8a795317b7f"
     },
     "wof:country":"TR",
     "wof:geomhash":"a868203f32c3f57145865712b85cf06f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310131339,
-    "wof:lastmodified":1566585432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayvalik",
     "wof:parent_id":1108710001,
     "wof:placetype":"locality",

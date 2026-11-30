@@ -26,6 +26,12 @@
     "lbl:bbox":"31.17585,37.54113,31.21585,37.58113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736093899817: \"63f72d19-8359-4052-b651-9488c7e0269e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317585
+        "gn:id":317585,
+        "ovtr:id":"63f72d19-8359-4052-b651-9488c7e0269e"
     },
     "wof:country":"TR",
     "wof:geomhash":"07aed1db86a283516e212bab91ee47cf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226496305,
-    "wof:lastmodified":1566587940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daribuku",
     "wof:parent_id":890463435,
     "wof:placetype":"locality",

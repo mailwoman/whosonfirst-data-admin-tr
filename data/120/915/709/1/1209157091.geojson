@@ -26,6 +26,12 @@
     "lbl:bbox":"35.81599,39.12732,35.85599,39.16732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956646444351: \"64520ce1-1c0d-47cb-981b-65dcad7cb113\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307110
+        "gn:id":307110,
+        "ovtr:id":"64520ce1-1c0d-47cb-981b-65dcad7cb113"
     },
     "wof:country":"TR",
     "wof:geomhash":"ee83200f3ed03a1176a606bc8c05d12a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209157091,
-    "wof:lastmodified":1566584453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilpinar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

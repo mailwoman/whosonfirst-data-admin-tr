@@ -26,6 +26,12 @@
     "lbl:bbox":"33.05584,41.05853,33.09584,41.09853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792856996813: \"5f0cd7b1-961b-4e94-9439-1d98bb4cb89b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744563
+        "gn:id":744563,
+        "ovtr:id":"5f0cd7b1-961b-4e94-9439-1d98bb4cb89b"
     },
     "wof:country":"TR",
     "wof:geomhash":"dec49490dc021ece5ff09f07c41bccb6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293039461,
-    "wof:lastmodified":1566583443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaoren",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

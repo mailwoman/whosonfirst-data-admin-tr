@@ -26,6 +26,12 @@
     "lbl:bbox":"36.62269,40.33351,36.66269,40.37351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8419412576551: \"a8ce8d7c-04e3-43d8-9d2a-4e806270614d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7690202
+        "gn:id":7690202,
+        "ovtr:id":"a8ce8d7c-04e3-43d8-9d2a-4e806270614d"
     },
     "wof:country":"TR",
     "wof:geomhash":"7436445d6e3a756877e7661b05d4cb23",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655693,
-    "wof:lastmodified":1566582044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballidere",
     "wof:parent_id":890463149,
     "wof:placetype":"locality",

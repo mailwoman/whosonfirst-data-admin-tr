@@ -26,6 +26,12 @@
     "lbl:bbox":"35.28882,41.36255,35.32882,41.40255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800562641906: \"1bd96728-3200-49dd-98a8-d41d860c17bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740017
+        "gn:id":740017,
+        "ovtr:id":"1bd96728-3200-49dd-98a8-d41d860c17bd"
     },
     "wof:country":"TR",
     "wof:geomhash":"75c390882a62f00ff786c4bf62cd5456",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276145093,
-    "wof:lastmodified":1566584023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariyar",
     "wof:parent_id":890463441,
     "wof:placetype":"locality",

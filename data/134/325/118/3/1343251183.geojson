@@ -26,6 +26,12 @@
     "lbl:bbox":"27.72361,37.68935,27.76361,37.72935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924017522756: \"cf500adb-003d-4726-8f3a-53ccf360e63d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10189973
+        "gn:id":10189973,
+        "ovtr:id":"cf500adb-003d-4726-8f3a-53ccf360e63d"
     },
     "wof:country":"TR",
     "wof:geomhash":"9100822ec20101e96459c6834ca83b67",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343251183,
-    "wof:lastmodified":1566582524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuslarbeleni",
     "wof:parent_id":1108709677,
     "wof:placetype":"locality",

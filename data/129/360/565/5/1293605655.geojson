@@ -26,6 +26,12 @@
     "lbl:bbox":"28.87417,39.23278,28.91417,39.27278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182259343230: \"8ada90b5-d7c0-4697-ad15-db99c1bc6172\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308594
+        "gn:id":308594,
+        "ovtr:id":"8ada90b5-d7c0-4697-ad15-db99c1bc6172"
     },
     "wof:country":"TR",
     "wof:geomhash":"55eb4ff7a73f23cd712431ffb5800d9f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293605655,
-    "wof:lastmodified":1566583502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayalidere",
     "wof:parent_id":1108709885,
     "wof:placetype":"locality",

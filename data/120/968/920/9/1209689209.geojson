@@ -26,6 +26,12 @@
     "lbl:bbox":"31.60953,40.75606,31.64953,40.79606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037539780897: \"da72b70e-2865-4ecd-8799-cd3c796c2033\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185193
+        "gn:id":8185193,
+        "ovtr:id":"da72b70e-2865-4ecd-8799-cd3c796c2033"
     },
     "wof:country":"TR",
     "wof:geomhash":"8cacc507232141cafb3cbdfe486439c4",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209689209,
-    "wof:lastmodified":1566584559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakirli",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

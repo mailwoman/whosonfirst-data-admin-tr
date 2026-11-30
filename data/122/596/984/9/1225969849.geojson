@@ -26,6 +26,12 @@
     "lbl:bbox":"35.30056,36.86204,35.34056,36.90204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362332152623: \"c483c0b4-3d9a-42b7-9ff2-bc88d809080d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299791
+        "gn:id":299791,
+        "ovtr:id":"c483c0b4-3d9a-42b7-9ff2-bc88d809080d"
     },
     "wof:country":"TR",
     "wof:geomhash":"6c4626c505a11b395076fb1a5304acf9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225969849,
-    "wof:lastmodified":1566587879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasci",
     "wof:parent_id":890463425,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.28049,38.19882,35.32049,38.23882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094661987426: \"d27741bc-821b-4d48-a2b4-0b70496bfcee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304067
+        "gn:id":304067,
+        "ovtr:id":"d27741bc-821b-4d48-a2b4-0b70496bfcee"
     },
     "wof:country":"TR",
     "wof:geomhash":"5d02749024713145100bbe2b5cb33dc6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326972583,
-    "wof:lastmodified":1566582034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musahacili",
     "wof:parent_id":890461717,
     "wof:placetype":"locality",

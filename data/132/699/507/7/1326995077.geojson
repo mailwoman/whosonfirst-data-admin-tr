@@ -26,6 +26,12 @@
     "lbl:bbox":"34.34828,40.40305,34.38828,40.44305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888553511313: \"c7713f2d-862b-45cb-b026-c5550d4de60b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750198
+        "gn:id":750198,
+        "ovtr:id":"c7713f2d-862b-45cb-b026-c5550d4de60b"
     },
     "wof:country":"TR",
     "wof:geomhash":"fd2ed72db18c12d238816e9d75110b8a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326995077,
-    "wof:lastmodified":1566582019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukerikli",
     "wof:parent_id":1108709947,
     "wof:placetype":"locality",

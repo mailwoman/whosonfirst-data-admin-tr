@@ -27,6 +27,12 @@
     "lbl:bbox":"40.62083,37.84444,40.66083,37.88444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521002939835: \"f4094895-2acc-4365-b935-cc286f88d717\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":439286
+        "gn:id":439286,
+        "ovtr:id":"f4094895-2acc-4365-b935-cc286f88d717"
     },
     "wof:country":"TR",
     "wof:geomhash":"dacc558bb4bab1d2d077aa1501f652c0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226098621,
-    "wof:lastmodified":1566588126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaridarlu",
     "wof:parent_id":890461785,
     "wof:placetype":"locality",

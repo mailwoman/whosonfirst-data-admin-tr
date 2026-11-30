@@ -26,6 +26,12 @@
     "lbl:bbox":"31.38765,41.14208,31.42765,41.18208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589232133936: \"d0e67841-297f-44ae-b5cb-02f257d39da2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8042688
+        "gn:id":8042688,
+        "ovtr:id":"d0e67841-297f-44ae-b5cb-02f257d39da2"
     },
     "wof:country":"TR",
     "wof:geomhash":"31193ee58b6b614458008525ac9b5ff1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343485129,
-    "wof:lastmodified":1566582442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camlibel",
     "wof:parent_id":890461687,
     "wof:placetype":"locality",

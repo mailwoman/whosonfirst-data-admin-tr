@@ -26,6 +26,12 @@
     "lbl:bbox":"37.9752,38.23618,38.0152,38.27618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206731143717: \"2c76f8c2-9672-4442-89f0-31d71186bf41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310629
+        "gn:id":310629,
+        "ovtr:id":"2c76f8c2-9672-4442-89f0-31d71186bf41"
     },
     "wof:country":"TR",
     "wof:geomhash":"2bbf7a4f59c44d72c8a3e69afed0cedb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243578797,
-    "wof:lastmodified":1566586936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumekavak",
     "wof:parent_id":890464597,
     "wof:placetype":"locality",

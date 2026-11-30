@@ -26,6 +26,12 @@
     "lbl:bbox":"27.40133,40.8979,27.44133,40.9379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154180565879: \"71b381cb-64d5-4747-99a2-eb80d530f4e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737811
+        "gn:id":737811,
+        "ovtr:id":"71b381cb-64d5-4747-99a2-eb80d530f4e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"911d9c030088f9153476b158d782bcd6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360311011,
-    "wof:lastmodified":1566585852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazir",
     "wof:parent_id":890461857,
     "wof:placetype":"locality",

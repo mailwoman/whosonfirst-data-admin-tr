@@ -27,6 +27,12 @@
     "lbl:bbox":"36.14944,39.78,36.18944,39.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028712413931: \"e830b34e-740a-49c3-ab01-8d8bab1dadd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323386
+        "gn:id":323386,
+        "ovtr:id":"e830b34e-740a-49c3-ab01-8d8bab1dadd0"
     },
     "wof:country":"TR",
     "wof:geomhash":"f6512f79d3741e78a3444b158bce5a45",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259508235,
-    "wof:lastmodified":1566587403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiekecik",
     "wof:parent_id":890461429,
     "wof:placetype":"locality",

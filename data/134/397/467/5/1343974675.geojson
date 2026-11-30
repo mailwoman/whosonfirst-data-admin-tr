@@ -26,6 +26,12 @@
     "lbl:bbox":"32.77387,40.5611,32.81387,40.6011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641086811822: \"6fd230bf-8415-40b7-88e5-53c69396f007\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747697
+        "gn:id":747697,
+        "ovtr:id":"6fd230bf-8415-40b7-88e5-53c69396f007"
     },
     "wof:country":"TR",
     "wof:geomhash":"fc3929bfe436608a0d178f61f36ec770",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343974675,
-    "wof:lastmodified":1566582273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egerlibaskoy",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.66579,41.27496,32.70579,41.31496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580888439243: \"0ac16f91-b0f5-4b1b-8b16-6547c0e5254f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751764
+        "gn:id":751764,
+        "ovtr:id":"0ac16f91-b0f5-4b1b-8b16-6547c0e5254f"
     },
     "wof:country":"TR",
     "wof:geomhash":"8b4888c7f602eb7b5d786ff4cd5adefd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360110371,
-    "wof:lastmodified":1566585930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagidana",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

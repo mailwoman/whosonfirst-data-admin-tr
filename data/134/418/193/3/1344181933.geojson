@@ -26,6 +26,12 @@
     "lbl:bbox":"32.82966,41.38817,32.86966,41.42817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679967542522: \"b882a867-213f-4dee-9336-66e2159482e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742881
+        "gn:id":742881,
+        "ovtr:id":"b882a867-213f-4dee-9336-66e2159482e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"b4023d5a22cd37b5e6f75ad544b8f782",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344181933,
-    "wof:lastmodified":1566582716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocacik",
     "wof:parent_id":890460371,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.32801,41.28434,32.36801,41.32434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053674347498: \"9c4abf29-39e6-438a-ab02-b17c8c6a88c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10646576
+        "gn:id":10646576,
+        "ovtr:id":"9c4abf29-39e6-438a-ab02-b17c8c6a88c5"
     },
     "wof:country":"TR",
     "wof:geomhash":"4456b538b022c8ccf8f74deff28dda05",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209740849,
-    "wof:lastmodified":1566584727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Degirmenvani",
     "wof:parent_id":1108709987,
     "wof:placetype":"locality",

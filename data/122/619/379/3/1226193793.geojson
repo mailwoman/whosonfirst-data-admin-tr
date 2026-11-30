@@ -26,6 +26,12 @@
     "lbl:bbox":"33.73662,41.91804,33.77662,41.95804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430442234937: \"7bbe6cd4-da2b-44d4-8b8f-b12400148884\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751772
+        "gn:id":751772,
+        "ovtr:id":"7bbe6cd4-da2b-44d4-8b8f-b12400148884"
     },
     "wof:country":"TR",
     "wof:geomhash":"a744b50ed83e058f8e851b4c1e599be4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226193793,
-    "wof:lastmodified":1566587606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagicayli",
     "wof:parent_id":890461659,
     "wof:placetype":"locality",

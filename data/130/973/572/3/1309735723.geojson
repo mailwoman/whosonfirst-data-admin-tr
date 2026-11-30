@@ -26,6 +26,12 @@
     "lbl:bbox":"33.74275,39.55856,33.78275,39.59856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309033924673: \"17152a09-da92-4caf-8964-d570c84ef801\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308912
+        "gn:id":308912,
+        "ovtr:id":"17152a09-da92-4caf-8964-d570c84ef801"
     },
     "wof:country":"TR",
     "wof:geomhash":"0878ce1dbd9fed08e519af8cf8bce3ad",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309735723,
-    "wof:lastmodified":1566586159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasimaga",
     "wof:parent_id":890464139,
     "wof:placetype":"locality",

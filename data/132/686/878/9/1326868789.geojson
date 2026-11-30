@@ -26,6 +26,12 @@
     "lbl:bbox":"33.47051,41.69894,33.51051,41.73894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840750537060: \"d0388ac3-a5da-453c-8b10-2e9084200002\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740375
+        "gn:id":740375,
+        "ovtr:id":"d0388ac3-a5da-453c-8b10-2e9084200002"
     },
     "wof:country":"TR",
     "wof:geomhash":"48524a366a18d31d88c8c5d69002a194",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326868789,
-    "wof:lastmodified":1566581578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesilkoypinar",
     "wof:parent_id":890460195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.81804,40.33157,33.85804,40.37157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410244378850: \"155b7ac4-c6a4-4067-97eb-ef05eeecd7fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752123
+        "gn:id":752123,
+        "ovtr:id":"155b7ac4-c6a4-4067-97eb-ef05eeecd7fd"
     },
     "wof:country":"TR",
     "wof:geomhash":"bad9123c39dda878a049519dde2256a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225960987,
-    "wof:lastmodified":1566587875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alica",
     "wof:parent_id":1108709731,
     "wof:placetype":"locality",

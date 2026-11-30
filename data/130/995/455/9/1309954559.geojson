@@ -26,6 +26,12 @@
     "lbl:bbox":"32.73,36.41333,32.77,36.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647632687345: \"39324960-686b-42cf-b968-56d072d363bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321343
+        "gn:id":321343,
+        "ovtr:id":"39324960-686b-42cf-b968-56d072d363bc"
     },
     "wof:country":"TR",
     "wof:geomhash":"8aab483142cb97581de2965604bf7ef4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309954559,
-    "wof:lastmodified":1566586102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beskuyu Yaylasi",
     "wof:parent_id":890462615,
     "wof:placetype":"locality",

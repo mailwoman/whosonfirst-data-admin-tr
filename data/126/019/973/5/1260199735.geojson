@@ -26,6 +26,12 @@
     "lbl:bbox":"32.54905,41.75955,32.58905,41.79955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829738076141: \"f4bee7d4-366c-4dd2-9d3e-17adf76edc6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028581
+        "gn:id":8028581,
+        "ovtr:id":"f4bee7d4-366c-4dd2-9d3e-17adf76edc6d"
     },
     "wof:country":"TR",
     "wof:geomhash":"fd23f7f17115247fe7b7bcd3e93a98a6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260199735,
-    "wof:lastmodified":1566585236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cumayani",
     "wof:parent_id":890460803,
     "wof:placetype":"locality",

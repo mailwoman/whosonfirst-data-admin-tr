@@ -26,6 +26,12 @@
     "lbl:bbox":"27.58,38.58694,27.62,38.62694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407826635160: \"54e89e8d-348f-4411-9c98-1f8fe3a4c96d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313071
+        "gn:id":313071,
+        "ovtr:id":"54e89e8d-348f-4411-9c98-1f8fe3a4c96d"
     },
     "wof:country":"TR",
     "wof:geomhash":"4fafb4464e00607b53e95dc7efcdd842",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327457489,
-    "wof:lastmodified":1566582136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihaliller",
     "wof:parent_id":890463535,
     "wof:placetype":"locality",

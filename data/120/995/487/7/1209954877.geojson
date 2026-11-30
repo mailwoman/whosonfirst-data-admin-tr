@@ -26,6 +26,12 @@
     "lbl:bbox":"34.06266,39.34127,34.10266,39.38127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940628166807: \"a8bd666c-fe6e-48e0-b117-d15c61426af4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309800
+        "gn:id":309800,
+        "ovtr:id":"a8bd666c-fe6e-48e0-b117-d15c61426af4"
     },
     "wof:country":"TR",
     "wof:geomhash":"ab8116506eb79d29519a1b0a8215ddd0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209954877,
-    "wof:lastmodified":1566584562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karahidir",
     "wof:parent_id":890461355,
     "wof:placetype":"locality",

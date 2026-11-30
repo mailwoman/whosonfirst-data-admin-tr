@@ -26,6 +26,12 @@
     "lbl:bbox":"31.60484,40.76245,31.64484,40.80245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927448544056: \"6b018c20-0e61-4863-aebc-e849741ae606\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185192
+        "gn:id":8185192,
+        "ovtr:id":"6b018c20-0e61-4863-aebc-e849741ae606"
     },
     "wof:country":"TR",
     "wof:geomhash":"e547fca359a7eefc0c57fa468de0b317",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276517743,
-    "wof:lastmodified":1566583839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fasil",
     "wof:parent_id":890462577,
     "wof:placetype":"locality",

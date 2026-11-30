@@ -26,6 +26,12 @@
     "lbl:bbox":"28.02841,39.99004,28.06841,40.03004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686619369185: \"44f9c482-8990-40c2-9273-f0d9f9d70460\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739453
+        "gn:id":739453,
+        "ovtr:id":"44f9c482-8990-40c2-9273-f0d9f9d70460"
     },
     "wof:country":"TR",
     "wof:geomhash":"8736d23534973099c77b4d5077f0a39d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343639841,
-    "wof:lastmodified":1566582280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soguksu",
     "wof:parent_id":1108709709,
     "wof:placetype":"locality",

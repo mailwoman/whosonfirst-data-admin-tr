@@ -26,6 +26,12 @@
     "lbl:bbox":"34.07136,39.54056,34.11136,39.58056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292601327073: \"8648682f-cab7-4a6e-bbdd-2f88ff1af9d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317031
+        "gn:id":317031,
+        "ovtr:id":"8648682f-cab7-4a6e-bbdd-2f88ff1af9d5"
     },
     "wof:country":"TR",
     "wof:geomhash":"78c66d8a808474f2e605ba5630e2a244",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209864517,
-    "wof:lastmodified":1566584816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derefakili",
     "wof:parent_id":1108709269,
     "wof:placetype":"locality",

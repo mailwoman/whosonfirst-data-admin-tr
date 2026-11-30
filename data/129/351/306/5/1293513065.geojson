@@ -26,6 +26,12 @@
     "lbl:bbox":"32.52791,40.23803,32.56791,40.27803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630129673609: \"9e52623b-0161-4539-abbe-aaa9b5b3ac91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749009
+        "gn:id":749009,
+        "ovtr:id":"9e52623b-0161-4539-abbe-aaa9b5b3ac91"
     },
     "wof:country":"TR",
     "wof:geomhash":"456025fa2919cc383cb750f65476fd71",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293513065,
-    "wof:lastmodified":1566583457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cirpan",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

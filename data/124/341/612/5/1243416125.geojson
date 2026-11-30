@@ -26,6 +26,12 @@
     "lbl:bbox":"34.95238,40.73806,34.99238,40.77806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715649223890: \"d9dbca6b-0f36-4f1e-94dd-94cd81a2fd08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7752515
+        "gn:id":7752515,
+        "ovtr:id":"d9dbca6b-0f36-4f1e-94dd-94cd81a2fd08"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a210b2ecce1a432e308eca346ba5f1a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243416125,
-    "wof:lastmodified":1566586837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitma",
     "wof:parent_id":1108709699,
     "wof:placetype":"locality",

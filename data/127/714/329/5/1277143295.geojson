@@ -26,6 +26,12 @@
     "lbl:bbox":"27.35185,40.22413,27.39185,40.26413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662944098101: \"02292763-012c-4966-ab10-6c6fb57d4fb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7318644
+        "gn:id":7318644,
+        "ovtr:id":"02292763-012c-4966-ab10-6c6fb57d4fb1"
     },
     "wof:country":"TR",
     "wof:geomhash":"7779b84f4f2326bb8a4ce19930d5d72f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277143295,
-    "wof:lastmodified":1566583986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagidemirci",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

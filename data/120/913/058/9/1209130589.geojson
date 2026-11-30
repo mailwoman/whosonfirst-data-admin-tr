@@ -26,6 +26,12 @@
     "lbl:bbox":"28.55137,38.5005,28.59137,38.5405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912466273309: \"d7249534-3882-4ae9-809c-3a7a06343d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303923
+        "gn:id":303923,
+        "ovtr:id":"d7249534-3882-4ae9-809c-3a7a06343d48"
     },
     "wof:country":"TR",
     "wof:geomhash":"632747d666e4e0454148672c4e7e57c6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209130589,
-    "wof:lastmodified":1566584541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narincali Pitrak",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

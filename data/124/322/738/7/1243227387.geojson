@@ -26,6 +26,12 @@
     "lbl:bbox":"29.54487,40.35218,29.58487,40.39218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391552868138: \"8d08d4f9-ec73-4ca2-8ab2-58b54dc5a323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521915
+        "gn:id":8521915,
+        "ovtr:id":"8d08d4f9-ec73-4ca2-8ab2-58b54dc5a323"
     },
     "wof:country":"TR",
     "wof:geomhash":"828bfa47e1e8b6b06c011636b7c1a4f1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243227387,
-    "wof:lastmodified":1566586901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mustafaali",
     "wof:parent_id":890462667,
     "wof:placetype":"locality",

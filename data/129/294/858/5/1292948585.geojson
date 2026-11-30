@@ -26,6 +26,12 @@
     "lbl:bbox":"31.23972,39.81972,31.27972,39.85972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048737534497: \"b8fb2aab-c694-4940-9c87-c5dc1e43db72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296437
+        "gn:id":296437,
+        "ovtr:id":"b8fb2aab-c694-4940-9c87-c5dc1e43db72"
     },
     "wof:country":"TR",
     "wof:geomhash":"46c1b5f7e3fec397c0d9a3084ef276fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292948585,
-    "wof:lastmodified":1566583200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukari Dudas",
     "wof:parent_id":1108709383,
     "wof:placetype":"locality",

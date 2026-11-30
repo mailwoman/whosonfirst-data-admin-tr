@@ -26,6 +26,12 @@
     "lbl:bbox":"32.23965,36.56857,32.27965,36.60857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942265088909: \"2586f6b9-cb3d-4044-91cc-95fd8f5a7da7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299803
+        "gn:id":299803,
+        "ovtr:id":"2586f6b9-cb3d-4044-91cc-95fd8f5a7da7"
     },
     "wof:country":"TR",
     "wof:geomhash":"99e2ed8e44f9651dcabae55b54e8da86",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292899385,
-    "wof:lastmodified":1566583147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasbasi",
     "wof:parent_id":890463831,
     "wof:placetype":"locality",

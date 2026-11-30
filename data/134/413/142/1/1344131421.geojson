@@ -26,6 +26,12 @@
     "lbl:bbox":"35.33955,40.49541,35.37955,40.53541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484296216098: \"e5df8cc8-95b2-47c0-acf4-9be5e032591c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750926
+        "gn:id":750926,
+        "ovtr:id":"e5df8cc8-95b2-47c0-acf4-9be5e032591c"
     },
     "wof:country":"TR",
     "wof:geomhash":"4801839fe0ba65b5620d5f24bde954d4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344131421,
-    "wof:lastmodified":1566582305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayindir",
     "wof:parent_id":1108709717,
     "wof:placetype":"locality",

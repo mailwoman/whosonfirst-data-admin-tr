@@ -26,6 +26,12 @@
     "lbl:bbox":"33.69667,39.19667,33.73667,39.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392394968107: \"588ab1b9-5ab9-48c8-9c08-10c628327929\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301445
+        "gn:id":301445,
+        "ovtr:id":"588ab1b9-5ab9-48c8-9c08-10c628327929"
     },
     "wof:country":"TR",
     "wof:geomhash":"55a5bd3fda0ccf62be6d478d95a09c8b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260336655,
-    "wof:lastmodified":1566585263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Savciliebeyit",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

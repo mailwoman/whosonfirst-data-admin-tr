@@ -26,6 +26,12 @@
     "lbl:bbox":"36.31984,37.38948,36.35984,37.42948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335282526870: \"d72e4cf2-f563-487c-9034-79b74dab2ac0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307402
+        "gn:id":307402,
+        "ovtr:id":"d72e4cf2-f563-487c-9034-79b74dab2ac0"
     },
     "wof:country":"TR",
     "wof:geomhash":"83e2e99e42ca23a9a8d5255fcb43a6c5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243579597,
-    "wof:lastmodified":1566586933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizik",
     "wof:parent_id":890464105,
     "wof:placetype":"locality",

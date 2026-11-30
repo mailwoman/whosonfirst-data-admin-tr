@@ -26,6 +26,12 @@
     "lbl:bbox":"32.56132,41.52837,32.60132,41.56837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400452359855: \"1f96a003-44a6-4723-80b6-c82bb5cd4018\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028652
+        "gn:id":8028652,
+        "ovtr:id":"1f96a003-44a6-4723-80b6-c82bb5cd4018"
     },
     "wof:country":"TR",
     "wof:geomhash":"5340d5fd165a1e838568aab4bd4bd284",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310321825,
-    "wof:lastmodified":1566585734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balicak",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

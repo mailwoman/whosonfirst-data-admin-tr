@@ -26,6 +26,12 @@
     "lbl:bbox":"33.89206,39.23782,33.93206,39.27782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502658798115: \"ba51f3b8-b34e-48bc-9077-88e3c708824d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297934
+        "gn:id":297934,
+        "ovtr:id":"ba51f3b8-b34e-48bc-9077-88e3c708824d"
     },
     "wof:country":"TR",
     "wof:geomhash":"e7a6a6b7f7fb60c4c4af094dd2f4ca44",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193216363,
-    "wof:lastmodified":1566585066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagmurlusariusagi",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

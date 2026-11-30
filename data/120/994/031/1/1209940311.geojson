@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59329,37.06053,35.63329,37.10053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826829328760: \"46d013c5-f6ab-4fc4-bda2-74aab8cea4cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642436
+        "gn:id":7642436,
+        "ovtr:id":"46d013c5-f6ab-4fc4-bda2-74aab8cea4cb"
     },
     "wof:country":"TR",
     "wof:geomhash":"f84019056e4514d365150e412079c51b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209940311,
-    "wof:lastmodified":1566584625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camlica",
     "wof:parent_id":1108709855,
     "wof:placetype":"locality",

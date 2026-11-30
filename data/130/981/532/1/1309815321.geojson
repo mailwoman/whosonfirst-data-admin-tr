@@ -26,6 +26,12 @@
     "lbl:bbox":"37.93795,37.52166,37.97795,37.56166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616581100519: \"c01e4477-bc1b-44bf-93ef-e3cdf89852fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297380
+        "gn:id":297380,
+        "ovtr:id":"c01e4477-bc1b-44bf-93ef-e3cdf89852fe"
     },
     "wof:country":"TR",
     "wof:geomhash":"4089ddbaccd130a29079bb7d373d2ae5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309815321,
-    "wof:lastmodified":1566586179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazibeydili",
     "wof:parent_id":890464115,
     "wof:placetype":"locality",

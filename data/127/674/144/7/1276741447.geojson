@@ -26,6 +26,12 @@
     "lbl:bbox":"28.03918,39.90771,28.07918,39.94771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364601934552: \"7e2ceb3b-79e0-4475-adec-41cb4d64e9cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306413
+        "gn:id":306413,
+        "ovtr:id":"7e2ceb3b-79e0-4475-adec-41cb4d64e9cc"
     },
     "wof:country":"TR",
     "wof:geomhash":"aa6676b7880d9ba10936e886fe9720e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276741447,
-    "wof:lastmodified":1566583803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korucaoluk",
     "wof:parent_id":890462063,
     "wof:placetype":"locality",

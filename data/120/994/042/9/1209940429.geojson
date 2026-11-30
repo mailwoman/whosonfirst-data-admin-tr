@@ -26,6 +26,12 @@
     "lbl:bbox":"35.08668,41.45916,35.12668,41.49916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182371139959: \"1c46e1a5-8a18-40d7-bf7f-03f8a2b84946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737950
+        "gn:id":737950,
+        "ovtr:id":"1c46e1a5-8a18-40d7-bf7f-03f8a2b84946"
     },
     "wof:country":"TR",
     "wof:geomhash":"93e024ceb8b34d23e975576c1708cda8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209940429,
-    "wof:lastmodified":1566584627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yassialan",
     "wof:parent_id":890463441,
     "wof:placetype":"locality",

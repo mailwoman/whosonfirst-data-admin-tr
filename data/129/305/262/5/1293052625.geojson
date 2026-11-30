@@ -26,6 +26,12 @@
     "lbl:bbox":"32.98836,41.14234,33.02836,41.18234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533369372101: \"084cefa1-229d-4110-9a49-a58f40e7101c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028516
+        "gn:id":8028516,
+        "ovtr:id":"084cefa1-229d-4110-9a49-a58f40e7101c"
     },
     "wof:country":"TR",
     "wof:geomhash":"0bc316b59eb9786c65b4781374de79af",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293052625,
-    "wof:lastmodified":1566583520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariguney",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

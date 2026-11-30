@@ -26,6 +26,12 @@
     "lbl:bbox":"27.06333,39.34667,27.10333,39.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311405018003: \"15c61897-75d8-4e69-89b4-5f71bb39a5f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322862
+        "gn:id":322862,
+        "ovtr:id":"15c61897-75d8-4e69-89b4-5f71bb39a5f1"
     },
     "wof:country":"TR",
     "wof:geomhash":"76b012dbdec5f98eaa625f02bac8d253",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309700659,
-    "wof:lastmodified":1566586042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avundukyaylasi",
     "wof:parent_id":890464587,
     "wof:placetype":"locality",

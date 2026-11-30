@@ -26,6 +26,12 @@
     "lbl:bbox":"36.51535,41.11119,36.55535,41.15119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403196565758: \"d7af9829-f8bd-44dd-b94a-14cf6517b30a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7700571
+        "gn:id":7700571,
+        "ovtr:id":"d7af9829-f8bd-44dd-b94a-14cf6517b30a"
     },
     "wof:country":"TR",
     "wof:geomhash":"5c8be9c61fe46002fc849c4f615c1284",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209130661,
-    "wof:lastmodified":1566584537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kerpici",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

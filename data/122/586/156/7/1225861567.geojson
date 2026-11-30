@@ -26,6 +26,12 @@
     "lbl:bbox":"36.74105,41.2248,36.78105,41.2648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240120490618: \"51853d45-a353-4ee3-a5d3-191de1b7a681\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7701064
+        "gn:id":7701064,
+        "ovtr:id":"51853d45-a353-4ee3-a5d3-191de1b7a681"
     },
     "wof:country":"TR",
     "wof:geomhash":"32281cd469eab2c24031e63bb5759956",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225861567,
-    "wof:lastmodified":1566587805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikavacik",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

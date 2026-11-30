@@ -26,6 +26,12 @@
     "lbl:bbox":"35.32817,41.2818,35.36817,41.3218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595425446741: \"cbb2b2c5-1369-410b-8a59-3a0d1d5b087a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751798
+        "gn:id":751798,
+        "ovtr:id":"cbb2b2c5-1369-410b-8a59-3a0d1d5b087a"
     },
     "wof:country":"TR",
     "wof:geomhash":"51580d7acaa9f6e7c7f2fa17e43c3b23",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343485209,
-    "wof:lastmodified":1566582427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagialinca",
     "wof:parent_id":890463441,
     "wof:placetype":"locality",

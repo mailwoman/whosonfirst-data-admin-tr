@@ -26,6 +26,12 @@
     "lbl:bbox":"31.98012,40.7388,32.02012,40.7788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730131160877: \"0518d908-824d-4c27-b892-3e4bc48bfe4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748281
+        "gn:id":748281,
+        "ovtr:id":"0518d908-824d-4c27-b892-3e4bc48bfe4c"
     },
     "wof:country":"TR",
     "wof:geomhash":"5aa93d187b518163ddcfa1fce4bf1ff5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343634671,
-    "wof:lastmodified":1566582281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikuldan",
     "wof:parent_id":1108709997,
     "wof:placetype":"locality",

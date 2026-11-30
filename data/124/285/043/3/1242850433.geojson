@@ -26,6 +26,12 @@
     "lbl:bbox":"26.27806,39.93528,26.31806,39.97528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645652631385: \"ce01714a-439a-4081-a113-9eddd5d9bcda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314369
+        "gn:id":314369,
+        "ovtr:id":"ce01714a-439a-4081-a113-9eddd5d9bcda"
     },
     "wof:country":"TR",
     "wof:geomhash":"cb0fb479be27d40ef750ed107fbe5ca4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242850433,
-    "wof:lastmodified":1566587043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokcali",
     "wof:parent_id":890462343,
     "wof:placetype":"locality",

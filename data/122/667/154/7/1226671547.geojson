@@ -26,6 +26,12 @@
     "lbl:bbox":"32.90085,40.11791,32.94085,40.15791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772018941506: \"f6e122c0-3ce2-4acc-8e9f-6af290eab39a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743068
+        "gn:id":743068,
+        "ovtr:id":"f6e122c0-3ce2-4acc-8e9f-6af290eab39a"
     },
     "wof:country":"TR",
     "wof:geomhash":"c0f34a7b296970026304bb8429435e76",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226671547,
-    "wof:lastmodified":1566587741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilca",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

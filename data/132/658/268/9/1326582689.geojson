@@ -26,6 +26,12 @@
     "lbl:bbox":"26.38287,38.63408,26.42287,38.67408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263962222468: \"cc27ad5f-59a4-4f6d-bc1e-30de233f25c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301502
+        "gn:id":301502,
+        "ovtr:id":"cc27ad5f-59a4-4f6d-bc1e-30de233f25c3"
     },
     "wof:country":"TR",
     "wof:geomhash":"187120354bc070aa61ffd6cf5039264b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326582689,
-    "wof:lastmodified":1566581698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarpincik",
     "wof:parent_id":890461015,
     "wof:placetype":"locality",

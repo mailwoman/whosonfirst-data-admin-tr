@@ -26,6 +26,12 @@
     "lbl:bbox":"35.535,39.65806,35.575,39.69806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176597353499: \"93369102-40ac-4031-b5cc-40344dc232a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302868
+        "gn:id":302868,
+        "ovtr:id":"93369102-40ac-4031-b5cc-40344dc232a8"
     },
     "wof:country":"TR",
     "wof:geomhash":"e112f278340ee4d66c6ef4443a4f84e7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209840447,
-    "wof:lastmodified":1566584436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parmaksiz",
     "wof:parent_id":890462757,
     "wof:placetype":"locality",

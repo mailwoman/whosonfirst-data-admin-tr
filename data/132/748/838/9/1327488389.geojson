@@ -26,6 +26,12 @@
     "lbl:bbox":"41.77852,40.26374,41.81852,40.30374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851743558025: \"a328550b-d5bf-48c5-ba45-5d0b0407eacd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737219
+        "gn:id":737219,
+        "ovtr:id":"a328550b-d5bf-48c5-ba45-5d0b0407eacd"
     },
     "wof:country":"TR",
     "wof:geomhash":"a728316055c386f620145173bb06c46a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327488389,
-    "wof:lastmodified":1566581843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariyaylakoy",
     "wof:parent_id":1108709761,
     "wof:placetype":"locality",

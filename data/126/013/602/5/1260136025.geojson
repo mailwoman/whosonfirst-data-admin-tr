@@ -26,6 +26,12 @@
     "lbl:bbox":"39.59031,38.6009,39.63031,38.6409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362428268612: \"c1816375-5f3c-4f4c-acf2-63c640e26188\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":300932
+        "gn:id":300932,
+        "ovtr:id":"c1816375-5f3c-4f4c-acf2-63c640e26188"
     },
     "wof:country":"TR",
     "wof:geomhash":"5afd29ead9b21d34d5dfc7f3c59a38e4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260136025,
-    "wof:lastmodified":1566585080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seyhsuvar",
     "wof:parent_id":890462513,
     "wof:placetype":"locality",

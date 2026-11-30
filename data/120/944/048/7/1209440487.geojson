@@ -26,6 +26,12 @@
     "lbl:bbox":"34.58785,41.45452,34.62785,41.49452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719203725986: \"bc02e8e5-42f4-4729-b362-81d6f82cfaa8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751909
+        "gn:id":751909,
+        "ovtr:id":"bc02e8e5-42f4-4729-b362-81d6f82cfaa8"
     },
     "wof:country":"TR",
     "wof:geomhash":"20042a6f318e24d7c2c4a6ad3b789845",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209440487,
-    "wof:lastmodified":1566584772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arioglu",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

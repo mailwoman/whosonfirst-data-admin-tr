@@ -26,6 +26,12 @@
     "lbl:bbox":"35.47441,40.03619,35.51441,40.07619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283627428660: \"f8ce6c9a-57e7-4b53-b2a8-95f257418e02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745121
+        "gn:id":745121,
+        "ovtr:id":"f8ce6c9a-57e7-4b53-b2a8-95f257418e02"
     },
     "wof:country":"TR",
     "wof:geomhash":"e4e7d99b361dddc75f982f5cf215bf8e",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327151107,
-    "wof:lastmodified":1566581807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ishkli",
     "wof:parent_id":1108710049,
     "wof:placetype":"locality",

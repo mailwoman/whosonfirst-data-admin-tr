@@ -26,6 +26,12 @@
     "lbl:bbox":"33.64414,38.99184,33.68414,39.03184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256641035249: \"bdf777e9-f818-45ec-aa9d-5a306e1fef0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312313
+        "gn:id":312313,
+        "ovtr:id":"bdf777e9-f818-45ec-aa9d-5a306e1fef0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"7b01685243fb2f58edeb21bb1da209da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293809449,
-    "wof:lastmodified":1566583627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haydarli",
     "wof:parent_id":890464457,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.81979,40.11294,33.85979,40.15294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242657485547: \"da2d16af-7454-4b15-b5bc-5a31c5548be1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747161
+        "gn:id":747161,
+        "ovtr:id":"da2d16af-7454-4b15-b5bc-5a31c5548be1"
     },
     "wof:country":"TR",
     "wof:geomhash":"892a5181089003730791d19fd23e6024",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209021025,
-    "wof:lastmodified":1566584644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Farasli",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

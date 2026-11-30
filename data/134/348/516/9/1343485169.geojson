@@ -26,6 +26,12 @@
     "lbl:bbox":"37.275,40.5203,37.315,40.5603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414191870131: \"f6ee0d3d-e6b9-4023-8851-d884091af12b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750405
+        "gn:id":750405,
+        "ovtr:id":"f6ee0d3d-e6b9-4023-8851-d884091af12b"
     },
     "wof:country":"TR",
     "wof:geomhash":"edeefea6f4076c5a3332632b4303b94d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343485169,
-    "wof:lastmodified":1566582427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozcali",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

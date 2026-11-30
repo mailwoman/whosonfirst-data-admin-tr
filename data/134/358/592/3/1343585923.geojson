@@ -27,6 +27,12 @@
     "lbl:bbox":"27.56186,37.11706,27.60186,37.15706",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274608141484: \"64805a99-119e-4d5c-aa06-6508caa08bcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313267
+        "gn:id":313267,
+        "ovtr:id":"64805a99-119e-4d5c-aa06-6508caa08bcb"
     },
     "wof:country":"TR",
     "wof:geomhash":"1607c0e7d52cc7135eb0ac9670f0fa05",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343585923,
-    "wof:lastmodified":1566582608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guevercinlik",
     "wof:parent_id":890462453,
     "wof:placetype":"locality",

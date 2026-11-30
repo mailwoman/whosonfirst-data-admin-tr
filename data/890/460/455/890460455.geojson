@@ -18,6 +18,16 @@
     "lbl:longitude":28.972182,
     "lbl:max_zoom":12.0,
     "lbl:min_zoom":2.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890460455 name=\u03c3\u03c4\u03b7\u03bd \u03a0\u03cc\u03bb\u03b9 [stim\u02c8boli] language=ell privateuse=variant: \"The first is the Greek phrase 'to the City' with its phonetic transcription, an etymology note rather than a name, and the second carries a parenthesised transliteration inside the name string.\"",
+            "property":"name:ell_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890460455 name=\u0412\u0438\u0437\u0430\u043d\u0442\u0438\u0458\u0430 (Vizantija) language=mkd privateuse=variant: \"The first is the Greek phrase 'to the City' with its phonetic transcription, an etymology note rather than a name, and the second carries a parenthesised transliteration inside the name string.\"",
+            "property":"name:mkd_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":3.0,
@@ -206,8 +216,7 @@
         "\u0399\u03c3\u03c4\u03b1\u03bc\u03c0\u03bf\u03cd\u03bb",
         "\u0392\u03c5\u03b6\u03b1\u03bd\u03c4\u03b9\u03bf",
         "\u039a\u03c9\u03bd\u03c3\u03c4\u03b1\u03bd\u03c4\u03b9\u03bd\u03bf\u03c5\u03c0\u03bf\u03bb\u03b7",
-        "\u0399\u03c3\u03c4\u03b1\u03bc\u03c0\u03bf\u03c5\u03bb",
-        "\u03c3\u03c4\u03b7\u03bd \u03a0\u03cc\u03bb\u03b9 [stim\u02c8boli]"
+        "\u0399\u03c3\u03c4\u03b1\u03bc\u03c0\u03bf\u03c5\u03bb"
     ],
     "name:eng_ca_x_preferred":[
         "Istanbul"
@@ -540,9 +549,6 @@
     ],
     "name:mkd_x_preferred":[
         "\u0418\u0441\u0442\u0430\u043d\u0431\u0443\u043b"
-    ],
-    "name:mkd_x_variant":[
-        "\u0412\u0438\u0437\u0430\u043d\u0442\u0438\u0458\u0430 (Vizantija)"
     ],
     "name:mlg_x_preferred":[
         "Istanbul"
@@ -1041,7 +1047,7 @@
         }
     ],
     "wof:id":890460455,
-    "wof:lastmodified":1690875274,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Istanbul",
     "wof:parent_id":1108709503,

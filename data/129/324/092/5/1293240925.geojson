@@ -26,6 +26,12 @@
     "lbl:bbox":"33.49131,39.38647,33.53131,39.42647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957195150986: \"9776426c-95da-415c-82e3-ffed58416e84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299613
+        "gn:id":299613,
+        "ovtr:id":"9776426c-95da-415c-82e3-ffed58416e84"
     },
     "wof:country":"TR",
     "wof:geomhash":"eb483a3eaeab1853a2af9f5b4b0c9240",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293240925,
-    "wof:lastmodified":1566583267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatik",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

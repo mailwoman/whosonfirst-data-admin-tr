@@ -26,6 +26,12 @@
     "lbl:bbox":"33.28242,37.24375,33.32242,37.28375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627536923981: \"a1a6eabe-1463-4985-834d-b27db01cd128\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313782
+        "gn:id":313782,
+        "ovtr:id":"a1a6eabe-1463-4985-834d-b27db01cd128"
     },
     "wof:country":"TR",
     "wof:geomhash":"3c4994f6b53a4af154da8d1023003ed0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193032649,
-    "wof:lastmodified":1566584971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sazlikaya",
     "wof:parent_id":890464327,
     "wof:placetype":"locality",

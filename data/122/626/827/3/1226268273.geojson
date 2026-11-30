@@ -27,6 +27,12 @@
     "lbl:bbox":"41.59972,37.52278,41.63972,37.56278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024316311512: \"5e779fa2-978a-4602-8963-05e2af06355d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":441638
+        "gn:id":441638,
+        "ovtr:id":"5e779fa2-978a-4602-8963-05e2af06355d"
     },
     "wof:country":"TR",
     "wof:geomhash":"7556b7dcf85e3ab7ebfd9a2576815f4e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226268273,
-    "wof:lastmodified":1566587612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamezrut",
     "wof:parent_id":1108709423,
     "wof:placetype":"locality",

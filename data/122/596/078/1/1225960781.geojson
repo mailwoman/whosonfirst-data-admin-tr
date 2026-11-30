@@ -26,6 +26,12 @@
     "lbl:bbox":"32.98884,40.13818,33.02884,40.17818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177955555157: \"2f7d51d8-67e0-4051-b9bf-212974bf13b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746480
+        "gn:id":746480,
+        "ovtr:id":"2f7d51d8-67e0-4051-b9bf-212974bf13b6"
     },
     "wof:country":"TR",
     "wof:geomhash":"f1995bdc1f6e10e2ec4b003832e49bed",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225960781,
-    "wof:lastmodified":1566587873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guldarbi",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

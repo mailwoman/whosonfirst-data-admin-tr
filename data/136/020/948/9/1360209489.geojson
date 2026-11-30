@@ -26,6 +26,12 @@
     "lbl:bbox":"36.7408,41.17697,36.7808,41.21697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693739300225: \"745e47ad-9a9d-4e84-9f8c-9b159c01bc13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7701165
+        "gn:id":7701165,
+        "ovtr:id":"745e47ad-9a9d-4e84-9f8c-9b159c01bc13"
     },
     "wof:country":"TR",
     "wof:geomhash":"1646bebbca8c927f2bef9a76d04593af",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360209489,
-    "wof:lastmodified":1566585906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canli",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.55643,39.3677,37.59643,39.4077",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458786041937: \"de86d8b4-6ab5-49b5-a5ab-559b7c0a6ae9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299589
+        "gn:id":299589,
+        "ovtr:id":"de86d8b4-6ab5-49b5-a5ab-559b7c0a6ae9"
     },
     "wof:country":"TR",
     "wof:geomhash":"983aca63c3480f3c40f526eece70399c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260005061,
-    "wof:lastmodified":1566585106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatlipinar",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

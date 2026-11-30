@@ -26,6 +26,12 @@
     "lbl:bbox":"36.00228,37.3625,36.04228,37.4025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473982300286: \"7174fe11-7c14-49ca-ae0f-b9a4d3109105\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322658
+        "gn:id":322658,
+        "ovtr:id":"7174fe11-7c14-49ca-ae0f-b9a4d3109105"
     },
     "wof:country":"TR",
     "wof:geomhash":"bb0f4b50827966127782a18b8f288519",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310527059,
-    "wof:lastmodified":1566585565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azapli",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

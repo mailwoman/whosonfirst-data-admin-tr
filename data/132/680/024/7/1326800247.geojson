@@ -26,6 +26,12 @@
     "lbl:bbox":"30.65456,37.61735,30.69456,37.65735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910455135337: \"9ae22ea6-9455-4f0c-b4b2-d651b6226285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319612
+        "gn:id":319612,
+        "ovtr:id":"9ae22ea6-9455-4f0c-b4b2-d651b6226285"
     },
     "wof:country":"TR",
     "wof:geomhash":"ff8dcfed48a28326ee00c79d86a56e13",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326800247,
-    "wof:lastmodified":1566581650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camlidere",
     "wof:parent_id":890461713,
     "wof:placetype":"locality",

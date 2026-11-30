@@ -26,6 +26,12 @@
     "lbl:bbox":"35.27344,40.57156,35.31344,40.61156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036316750004: \"0ecdd82b-0f5e-4b5b-99a9-5c88859cea6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740089
+        "gn:id":740089,
+        "ovtr:id":"0ecdd82b-0f5e-4b5b-99a9-5c88859cea6f"
     },
     "wof:country":"TR",
     "wof:geomhash":"41f6aa2c512ba0ef66eb2da15793d416",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327208521,
-    "wof:lastmodified":1566582160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarihasan",
     "wof:parent_id":1108709717,
     "wof:placetype":"locality",

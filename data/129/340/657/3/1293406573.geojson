@@ -26,6 +26,12 @@
     "lbl:bbox":"30.03373,40.61746,30.07373,40.65746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821432734863: \"59003c2f-8f51-4be6-804e-2b64beb601a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740672
+        "gn:id":740672,
+        "ovtr:id":"59003c2f-8f51-4be6-804e-2b64beb601a6"
     },
     "wof:country":"TR",
     "wof:geomhash":"38c56151c4f01e038b6751f7db8b8fee",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293406573,
-    "wof:lastmodified":1566583341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pazarcayir",
     "wof:parent_id":1108709637,
     "wof:placetype":"locality",

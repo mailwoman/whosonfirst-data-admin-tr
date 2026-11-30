@@ -26,6 +26,12 @@
     "lbl:bbox":"29.86157,40.89776,29.90157,40.93776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420184611541: \"d5c343fb-bbe8-474b-9c91-d141a90d3404\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8383778
+        "gn:id":8383778,
+        "ovtr:id":"d5c343fb-bbe8-474b-9c91-d141a90d3404"
     },
     "wof:country":"TR",
     "wof:geomhash":"5cf0c9bc82f8199112ac1adb3854332a",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1360101767,
-    "wof:lastmodified":1566585964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahtali",
     "wof:parent_id":1108709439,
     "wof:placetype":"locality",

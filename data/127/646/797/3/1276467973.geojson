@@ -26,6 +26,12 @@
     "lbl:bbox":"33.29248,37.70411,33.33248,37.74411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948719574772: \"d441c132-7e11-4786-8501-55d0c1733ecd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297252
+        "gn:id":297252,
+        "ovtr:id":"d441c132-7e11-4786-8501-55d0c1733ecd"
     },
     "wof:country":"TR",
     "wof:geomhash":"23816d9cd7cbcd33b9d699ddebbdb111",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276467973,
-    "wof:lastmodified":1566584121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelekli Yayla",
     "wof:parent_id":890460133,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.9114,40.24011,32.9514,40.28011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943600789777: \"d06f9733-2cb9-48a2-b3a0-c09e2515cd24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751694
+        "gn:id":751694,
+        "ovtr:id":"d06f9733-2cb9-48a2-b3a0-c09e2515cd24"
     },
     "wof:country":"TR",
     "wof:geomhash":"1e462fd13adb3fd3623b5984fe2c9298",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260005089,
-    "wof:lastmodified":1566585106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiobruk",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.96145,41.76851,35.00145,41.80851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330582654820: \"3c58702b-3a17-4fa4-abac-6d42274ff598\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7737660
+        "gn:id":7737660,
+        "ovtr:id":"3c58702b-3a17-4fa4-abac-6d42274ff598"
     },
     "wof:country":"TR",
     "wof:geomhash":"721a93bcd2eee6a1705f904c69de1bf1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292920249,
-    "wof:lastmodified":1566583154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinciroglu",
     "wof:parent_id":890461085,
     "wof:placetype":"locality",

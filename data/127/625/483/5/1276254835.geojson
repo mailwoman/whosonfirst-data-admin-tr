@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37466,41.04904,35.41466,41.08904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775107889548: \"da7c1303-d284-4dd8-9eb2-9d186a592e4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742519
+        "gn:id":742519,
+        "ovtr:id":"da7c1303-d284-4dd8-9eb2-9d186a592e4c"
     },
     "wof:country":"TR",
     "wof:geomhash":"f06bd05a2cda8b1738d80a535eb1f9b7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276254835,
-    "wof:lastmodified":1566584047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovali",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

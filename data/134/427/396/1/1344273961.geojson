@@ -26,6 +26,12 @@
     "lbl:bbox":"35.10395,41.63147,35.14395,41.67147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156884371116: \"2b684e1a-738d-42aa-a8e2-bf0167c0d0d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7737606
+        "gn:id":7737606,
+        "ovtr:id":"2b684e1a-738d-42aa-a8e2-bf0167c0d0d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"586e425a3da86ac629e3e78375284991",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344273961,
-    "wof:lastmodified":1566582744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarimsak",
     "wof:parent_id":1108709517,
     "wof:placetype":"locality",

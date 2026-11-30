@@ -26,6 +26,12 @@
     "lbl:bbox":"32.31768,36.26128,32.35768,36.30128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800239431118: \"346f621d-e8ad-4055-a1c3-11fb5b54ed2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321207
+        "gn:id":321207,
+        "ovtr:id":"346f621d-e8ad-4055-a1c3-11fb5b54ed2b"
     },
     "wof:country":"TR",
     "wof:geomhash":"5990a6ca36f63f7d61bbbe810a1a46a7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344043103,
-    "wof:lastmodified":1566582771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beyobasi",
     "wof:parent_id":890461675,
     "wof:placetype":"locality",

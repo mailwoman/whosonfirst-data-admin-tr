@@ -26,6 +26,12 @@
     "lbl:bbox":"30.82856,40.88619,30.86856,40.92619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021055554122: \"6867163f-9d02-47c9-abac-1bcfa0c72f0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742934
+        "gn:id":742934,
+        "ovtr:id":"6867163f-9d02-47c9-abac-1bcfa0c72f0c"
     },
     "wof:country":"TR",
     "wof:geomhash":"3a5157a4833a1bd9d24b818438350bb0",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209640973,
-    "wof:lastmodified":1566584382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiziluzum",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

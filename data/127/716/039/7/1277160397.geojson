@@ -26,6 +26,12 @@
     "lbl:bbox":"31.78714,40.73614,31.82714,40.77614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994243568621: \"6fdeef99-2065-4d3e-ab9e-d1a7a5437726\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185527
+        "gn:id":8185527,
+        "ovtr:id":"6fdeef99-2065-4d3e-ab9e-d1a7a5437726"
     },
     "wof:country":"TR",
     "wof:geomhash":"30db29974ffe61202fa6dce09d6aa9ab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277160397,
-    "wof:lastmodified":1566584271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canakcilar",
     "wof:parent_id":890462577,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.3084,41.78921,34.3484,41.82921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876567522956: \"b0df3da6-db92-407e-a923-29c3e5036a0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749662
+        "gn:id":749662,
+        "ovtr:id":"b0df3da6-db92-407e-a923-29c3e5036a0f"
     },
     "wof:country":"TR",
     "wof:geomhash":"138c115578065911ad141d056c161471",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225869491,
-    "wof:lastmodified":1566587809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catakgeris",
     "wof:parent_id":1108709945,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.56389,38.42944,30.60389,38.46944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261449196562: \"d61bfb88-27b2-459f-9b39-f95d58a2e518\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322990
+        "gn:id":322990,
+        "ovtr:id":"d61bfb88-27b2-459f-9b39-f95d58a2e518"
     },
     "wof:country":"TR",
     "wof:geomhash":"0b35e67975075907cc70f034349b255c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226646683,
-    "wof:lastmodified":1566588036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atlihisar",
     "wof:parent_id":890463725,
     "wof:placetype":"locality",

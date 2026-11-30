@@ -26,6 +26,12 @@
     "lbl:bbox":"35.07215,39.72293,35.11215,39.76293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578225731302: \"1bc469aa-e7c6-4542-8981-bdcd2c3efeb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302171
+        "gn:id":302171,
+        "ovtr:id":"1bc469aa-e7c6-4542-8981-bdcd2c3efeb4"
     },
     "wof:country":"TR",
     "wof:geomhash":"201fdfcdad778984f8052a8686df3a68",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293123679,
-    "wof:lastmodified":1566583291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahmuratli",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

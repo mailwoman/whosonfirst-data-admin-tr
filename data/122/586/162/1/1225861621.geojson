@@ -26,6 +26,12 @@
     "lbl:bbox":"35.36273,40.0749,35.40273,40.1149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114913701003: \"132b9606-6d82-47e4-a2e8-435dd3ed84ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749463
+        "gn:id":749463,
+        "ovtr:id":"132b9606-6d82-47e4-a2e8-435dd3ed84ab"
     },
     "wof:country":"TR",
     "wof:geomhash":"6e6971d504cbb352d03690fdd57a03b5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225861621,
-    "wof:lastmodified":1566587812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cayirozu",
     "wof:parent_id":1108710049,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.25148,39.53774,34.29148,39.57774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563934043722: \"b551d3e3-07e1-4076-9e0b-37abc1885884\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7756310
+        "gn:id":7756310,
+        "ovtr:id":"b551d3e3-07e1-4076-9e0b-37abc1885884"
     },
     "wof:country":"TR",
     "wof:geomhash":"1d9d453f895448e776ee7170a52cdfa5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326568135,
-    "wof:lastmodified":1566581680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarihaciahmetli",
     "wof:parent_id":1108710071,
     "wof:placetype":"locality",

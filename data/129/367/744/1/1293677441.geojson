@@ -26,6 +26,12 @@
     "lbl:bbox":"28.00458,39.5591,28.04458,39.5991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625164038480: \"ff69aaa0-93a5-451f-a270-bc4d92c39262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323068
+        "gn:id":323068,
+        "ovtr:id":"ff69aaa0-93a5-451f-a270-bc4d92c39262"
     },
     "wof:country":"TR",
     "wof:geomhash":"fdf255fc12e9d1337869dc259ac1bf4e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293677441,
-    "wof:lastmodified":1566583484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aslihantepecigi",
     "wof:parent_id":890462339,
     "wof:placetype":"locality",

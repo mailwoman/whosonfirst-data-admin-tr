@@ -26,6 +26,12 @@
     "lbl:bbox":"38.94625,37.26159,38.98625,37.30159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559167240888: \"7548aa1e-69b8-42c0-a89c-6395fda240d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7539708
+        "gn:id":7539708,
+        "ovtr:id":"7548aa1e-69b8-42c0-a89c-6395fda240d3"
     },
     "wof:country":"TR",
     "wof:geomhash":"d768fc63979ddb1983ec643e7b48356f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226764281,
-    "wof:lastmodified":1566587927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikoymat",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

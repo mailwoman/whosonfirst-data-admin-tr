@@ -26,6 +26,12 @@
     "lbl:bbox":"32.31555,38.94111,32.35555,38.98111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749157868206: \"de9e3532-ff0a-4aef-b673-7a43d032940f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303322
+        "gn:id":303322,
+        "ovtr:id":"de9e3532-ff0a-4aef-b673-7a43d032940f"
     },
     "wof:country":"TR",
     "wof:geomhash":"60f1a5c322ad0bdac52040fdf37bfd34",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209832279,
-    "wof:lastmodified":1566584411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ortakisla",
     "wof:parent_id":890461887,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.64646,38.45554,27.68646,38.49554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520273178681: \"ccf30fc5-ca00-43ba-8b5f-3e95d4b945f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9986318
+        "gn:id":9986318,
+        "ovtr:id":"ccf30fc5-ca00-43ba-8b5f-3e95d4b945f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"7bb25d7f7e35232589da63dd996cc3b2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310022469,
-    "wof:lastmodified":1566585773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cepni Dere",
     "wof:parent_id":890463209,
     "wof:placetype":"locality",

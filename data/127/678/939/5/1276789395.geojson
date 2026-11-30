@@ -26,6 +26,12 @@
     "lbl:bbox":"37.38667,36.62806,37.42667,36.66806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010048997368: \"afb3e443-d5b4-4899-bbdc-5bb2d814ae9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318475
+        "gn:id":318475,
+        "ovtr:id":"afb3e443-d5b4-4899-bbdc-5bb2d814ae9d"
     },
     "wof:country":"TR",
     "wof:geomhash":"581ebcc0cbffcdc53dcf444a6e79dec2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276789395,
-    "wof:lastmodified":1566584081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cildiroba",
     "wof:parent_id":1108709473,
     "wof:placetype":"locality",

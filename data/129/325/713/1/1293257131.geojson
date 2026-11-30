@@ -26,6 +26,12 @@
     "lbl:bbox":"35.06362,40.54381,35.10362,40.58381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319824273335: \"634ca2e5-fa06-4869-b1a4-5687b851f5c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740742
+        "gn:id":740742,
+        "ovtr:id":"634ca2e5-fa06-4869-b1a4-5687b851f5c1"
     },
     "wof:country":"TR",
     "wof:geomhash":"9efee427f65d1e0f4d491445a441ebc2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293257131,
-    "wof:lastmodified":1566583383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palabiyik",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

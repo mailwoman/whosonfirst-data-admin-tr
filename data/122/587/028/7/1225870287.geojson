@@ -26,6 +26,12 @@
     "lbl:bbox":"32.79395,40.45055,32.83395,40.49055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935458757592: \"7b3d91af-3b91-413d-be0d-db38474be428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8016998
+        "gn:id":8016998,
+        "ovtr:id":"7b3d91af-3b91-413d-be0d-db38474be428"
     },
     "wof:country":"TR",
     "wof:geomhash":"e945d5d0abaa9c4e5686fd7b10456450",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225870287,
-    "wof:lastmodified":1566587845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildirimdemirciler",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

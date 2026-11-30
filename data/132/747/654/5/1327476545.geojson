@@ -26,6 +26,12 @@
     "lbl:bbox":"33.19849,41.15777,33.23849,41.19777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559358519951: \"f16374c1-c13c-423b-81f8-d4bfef9a2a99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028529
+        "gn:id":8028529,
+        "ovtr:id":"f16374c1-c13c-423b-81f8-d4bfef9a2a99"
     },
     "wof:country":"TR",
     "wof:geomhash":"59c5d7fad6b963078acdc459244e8eb0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327476545,
-    "wof:lastmodified":1566581788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camalti",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

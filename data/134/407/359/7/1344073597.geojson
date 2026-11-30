@@ -26,6 +26,12 @@
     "lbl:bbox":"32.4654,38.92189,32.5054,38.96189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149216039932: \"bf2c0e77-26b0-4ca8-96fa-c45c40921cf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298880
+        "gn:id":298880,
+        "ovtr:id":"bf2c0e77-26b0-4ca8-96fa-c45c40921cf5"
     },
     "wof:country":"TR",
     "wof:geomhash":"7413b3fc7809485e779f74e532179b01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344073597,
-    "wof:lastmodified":1566582377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tufekcipinari",
     "wof:parent_id":890460979,
     "wof:placetype":"locality",

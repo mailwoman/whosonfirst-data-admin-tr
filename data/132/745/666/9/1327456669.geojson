@@ -26,6 +26,12 @@
     "lbl:bbox":"37.49667,40.99667,37.53667,41.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614106777588: \"3473b3ee-85f1-48be-a668-089a184f974c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745926
+        "gn:id":745926,
+        "ovtr:id":"3473b3ee-85f1-48be-a668-089a184f974c"
     },
     "wof:country":"TR",
     "wof:geomhash":"f886b3d61758f10e9a3913f07d071457",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327456669,
-    "wof:lastmodified":1566582134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamlik",
     "wof:parent_id":890460187,
     "wof:placetype":"locality",

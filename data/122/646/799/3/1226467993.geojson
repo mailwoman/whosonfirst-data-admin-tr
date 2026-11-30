@@ -26,6 +26,12 @@
     "lbl:bbox":"32.72504,41.02913,32.76504,41.06913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157177094539: \"c71b747b-9cd6-485f-a41c-3fcb968df604\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739125
+        "gn:id":739125,
+        "ovtr:id":"c71b747b-9cd6-485f-a41c-3fcb968df604"
     },
     "wof:country":"TR",
     "wof:geomhash":"149a8f9293bbd3e68584f7347d269ef7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467993,
-    "wof:lastmodified":1566587971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandir",
     "wof:parent_id":890462641,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.58096,41.1492,31.62096,41.1892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205687197494: \"208d3011-db7d-461e-b0c0-55401497a402\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750982
+        "gn:id":750982,
+        "ovtr:id":"208d3011-db7d-461e-b0c0-55401497a402"
     },
     "wof:country":"TR",
     "wof:geomhash":"b4d23100816bf8916b00915b8ec58c66",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209740117,
-    "wof:lastmodified":1566584737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basorendogancilar",
     "wof:parent_id":890462743,
     "wof:placetype":"locality",

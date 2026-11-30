@@ -26,6 +26,12 @@
     "lbl:bbox":"35.73453,40.72576,35.77453,40.76576",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499776971229: \"9a4a5ff9-a8fa-46a8-b251-f3f1e5e3cb5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697190
+        "gn:id":7697190,
+        "ovtr:id":"9a4a5ff9-a8fa-46a8-b251-f3f1e5e3cb5c"
     },
     "wof:country":"TR",
     "wof:geomhash":"507d9a66a9fe4722971f49edad1886ae",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310202933,
-    "wof:lastmodified":1566585618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harmanagili",
     "wof:parent_id":890464247,
     "wof:placetype":"locality",

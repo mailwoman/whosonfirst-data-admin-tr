@@ -26,6 +26,12 @@
     "lbl:bbox":"32.23833,41.29817,32.27833,41.33817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110982659275: \"1a405e86-e3a6-4c7f-9c54-f507361a0c1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746054
+        "gn:id":746054,
+        "ovtr:id":"1a405e86-e3a6-4c7f-9c54-f507361a0c1b"
     },
     "wof:country":"TR",
     "wof:geomhash":"fa532c4769f9054fce3a1a9ca056119f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209841215,
-    "wof:lastmodified":1566584431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacimusa",
     "wof:parent_id":890463385,
     "wof:placetype":"locality",

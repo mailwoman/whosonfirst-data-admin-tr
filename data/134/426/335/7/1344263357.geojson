@@ -26,6 +26,12 @@
     "lbl:bbox":"31.27434,39.02204,31.31434,39.06204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968506153660: \"e5577aab-25cd-42e6-b313-8e1f7abb3164\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312716
+        "gn:id":312716,
+        "ovtr:id":"e5577aab-25cd-42e6-b313-8e1f7abb3164"
     },
     "wof:country":"TR",
     "wof:geomhash":"0effd784097ec5f7b455c4051583791e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344263357,
-    "wof:lastmodified":1566582677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamzahacili",
     "wof:parent_id":890462013,
     "wof:placetype":"locality",

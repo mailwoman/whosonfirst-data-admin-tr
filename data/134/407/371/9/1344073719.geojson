@@ -26,6 +26,12 @@
     "lbl:bbox":"36.04861,41.07194,36.08861,41.11194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338928941596: \"89b9de6c-a1e9-466d-8833-e1789f3d369a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746073
+        "gn:id":746073,
+        "ovtr:id":"89b9de6c-a1e9-466d-8833-e1789f3d369a"
     },
     "wof:country":"TR",
     "wof:geomhash":"dafc94bd13965432b3597cef6985b373",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344073719,
-    "wof:lastmodified":1566582375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacili",
     "wof:parent_id":890462155,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.38219,41.34022,41.42219,41.38022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335435713572: \"381b7ecd-916a-4065-99e0-2fc938854cb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8655448
+        "gn:id":8655448,
+        "ovtr:id":"381b7ecd-916a-4065-99e0-2fc938854cb3"
     },
     "wof:country":"TR",
     "wof:geomhash":"06a771f675fd90db6ca9f01daf5a7c96",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310001943,
-    "wof:lastmodified":1566585544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesiloy",
     "wof:parent_id":890463113,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.12887,37.75145,38.16887,37.79145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706000539248: \"d487d19c-d4fb-4473-8e39-7b4a997ff4c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7520146
+        "gn:id":7520146,
+        "ovtr:id":"d487d19c-d4fb-4473-8e39-7b4a997ff4c2"
     },
     "wof:country":"TR",
     "wof:geomhash":"e3eba229370c278fd0a158ea0d881712",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276336765,
-    "wof:lastmodified":1566583833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cokpinar",
     "wof:parent_id":890460579,
     "wof:placetype":"locality",

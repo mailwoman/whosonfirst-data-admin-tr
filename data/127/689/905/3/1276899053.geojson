@@ -26,6 +26,12 @@
     "lbl:bbox":"37.41544,36.77338,37.45544,36.81338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254590953873: \"3af23f4c-c42a-49c7-bc55-84b004837abf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324948
+        "gn:id":324948,
+        "ovtr:id":"3af23f4c-c42a-49c7-bc55-84b004837abf"
     },
     "wof:country":"TR",
     "wof:geomhash":"b3f565a2e07485cd5454c696b085eca7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276899053,
-    "wof:lastmodified":1566583789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akcagil",
     "wof:parent_id":1108709473,
     "wof:placetype":"locality",

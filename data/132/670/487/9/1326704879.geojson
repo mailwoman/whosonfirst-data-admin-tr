@@ -26,6 +26,12 @@
     "lbl:bbox":"34.47743,40.15391,34.51743,40.19391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409749174286: \"d4f68ad2-5ee5-47c1-8166-5e111ce78e44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743277
+        "gn:id":743277,
+        "ovtr:id":"d4f68ad2-5ee5-47c1-8166-5e111ce78e44"
     },
     "wof:country":"TR",
     "wof:geomhash":"ffa53f2c4c6311efcb5500258d357767",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326704879,
-    "wof:lastmodified":1566581972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirankisla",
     "wof:parent_id":1108709907,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.95648,41.432,34.99648,41.472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019874946942: \"758faa30-9c95-4c26-9b18-27b8d1895f55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749816
+        "gn:id":749816,
+        "ovtr:id":"758faa30-9c95-4c26-9b18-27b8d1895f55"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e0e92fe3ed9a9bb5708b7e80861fa37",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293503951,
-    "wof:lastmodified":1566583429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campasasakizi",
     "wof:parent_id":890463441,
     "wof:placetype":"locality",

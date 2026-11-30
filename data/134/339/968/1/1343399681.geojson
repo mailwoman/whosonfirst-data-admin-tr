@@ -26,6 +26,12 @@
     "lbl:bbox":"33.83627,41.26574,33.87627,41.30574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704639277776: \"6b90f5c5-66f9-43c4-9716-47990dc3731e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746064
+        "gn:id":746064,
+        "ovtr:id":"6b90f5c5-66f9-43c4-9716-47990dc3731e"
     },
     "wof:country":"TR",
     "wof:geomhash":"7b2013cd2e1afab4e495238255ff0a18",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343399681,
-    "wof:lastmodified":1566582255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damlakcay",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

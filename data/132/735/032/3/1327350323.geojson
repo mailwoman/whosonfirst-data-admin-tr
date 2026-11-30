@@ -26,6 +26,12 @@
     "lbl:bbox":"30.98397,40.864,31.02397,40.904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181539916430: \"5110c9d4-6d50-4414-a1e5-d0b54f99e96c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140672
+        "gn:id":8140672,
+        "ovtr:id":"5110c9d4-6d50-4414-a1e5-d0b54f99e96c"
     },
     "wof:country":"TR",
     "wof:geomhash":"94c5e4d1aaf4aacb8b37b2422f8b405f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327350323,
-    "wof:lastmodified":1566581906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikarakoy",
     "wof:parent_id":1108710065,
     "wof:placetype":"locality",

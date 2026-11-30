@@ -26,6 +26,12 @@
     "lbl:bbox":"30.63519,39.75244,30.67519,39.79244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851692614407: \"ac680977-e0cc-4c5a-9b32-d22014d25bf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297585
+        "gn:id":297585,
+        "ovtr:id":"ac680977-e0cc-4c5a-9b32-d22014d25bf8"
     },
     "wof:country":"TR",
     "wof:geomhash":"373b9911eb90786d8e00bf10da0f6849",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293456407,
-    "wof:lastmodified":1566583586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yassi Hoyuk",
     "wof:parent_id":1108709773,
     "wof:placetype":"locality",

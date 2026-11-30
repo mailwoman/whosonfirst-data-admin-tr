@@ -26,6 +26,12 @@
     "lbl:bbox":"36.09709,38.47887,36.13709,38.51887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105025816385: \"c6503a75-ec99-45cf-aaca-e68fb63d4da4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299968
+        "gn:id":299968,
+        "ovtr:id":"c6503a75-ec99-45cf-aaca-e68fb63d4da4"
     },
     "wof:country":"TR",
     "wof:geomhash":"4caf161f8f88e3eac7846b757050894a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310247363,
-    "wof:lastmodified":1566585393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadaoglu",
     "wof:parent_id":890461117,
     "wof:placetype":"locality",

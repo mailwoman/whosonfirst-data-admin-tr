@@ -26,6 +26,12 @@
     "lbl:bbox":"35.70261,37.0615,35.74261,37.1015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762877762307: \"eda37cf1-11a4-4048-885a-d272c8ea1780\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307428
+        "gn:id":307428,
+        "ovtr:id":"eda37cf1-11a4-4048-885a-d272c8ea1780"
     },
     "wof:country":"TR",
     "wof:geomhash":"2228ab9556240ddb57002742f042f725",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344181793,
-    "wof:lastmodified":1566582740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kivrikli",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

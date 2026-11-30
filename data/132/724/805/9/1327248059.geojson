@@ -26,6 +26,12 @@
     "lbl:bbox":"32.51583,39.79478,32.55583,39.83478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095962477058: \"b26eeeb0-02b9-4853-b765-1ef3603269fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323137
+        "gn:id":323137,
+        "ovtr:id":"b26eeeb0-02b9-4853-b765-1ef3603269fb"
     },
     "wof:country":"TR",
     "wof:geomhash":"71219bc78b726168d70cbf1aadbc1f9d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327248059,
-    "wof:lastmodified":1566581833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiyurtcu",
     "wof:parent_id":1108709499,
     "wof:placetype":"locality",

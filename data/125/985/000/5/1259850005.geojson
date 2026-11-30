@@ -26,6 +26,12 @@
     "lbl:bbox":"32.2572,40.70901,32.2972,40.74901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387197475293: \"2bf7d05d-4c08-4564-868d-37edefc30b78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743664
+        "gn:id":743664,
+        "ovtr:id":"2bf7d05d-4c08-4564-868d-37edefc30b78"
     },
     "wof:country":"TR",
     "wof:geomhash":"59751827a31e39e21acc50de782b636f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259850005,
-    "wof:lastmodified":1566587375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayikiraz",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

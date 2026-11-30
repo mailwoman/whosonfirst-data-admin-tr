@@ -26,6 +26,12 @@
     "lbl:bbox":"37.30105,41.00638,37.34105,41.04638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898808686348: \"fe2777f8-9b76-4ec3-acc9-a58ae32f0348\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744903
+        "gn:id":744903,
+        "ovtr:id":"fe2777f8-9b76-4ec3-acc9-a58ae32f0348"
     },
     "wof:country":"TR",
     "wof:geomhash":"76b667e004d7a827a6f1628fb2099ea7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293415547,
-    "wof:lastmodified":1566583228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadilar",
     "wof:parent_id":890463343,
     "wof:placetype":"locality",

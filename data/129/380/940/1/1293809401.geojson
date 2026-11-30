@@ -26,6 +26,12 @@
     "lbl:bbox":"32.69236,40.19499,32.73236,40.23499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356324524305: \"5d9252e3-a35f-4371-98f3-00b56fb73692\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746392
+        "gn:id":746392,
+        "ovtr:id":"5d9252e3-a35f-4371-98f3-00b56fb73692"
     },
     "wof:country":"TR",
     "wof:geomhash":"733da22f9f695ef34709851700ed9493",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293809401,
-    "wof:lastmodified":1566583610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunbasi",
     "wof:parent_id":890462185,
     "wof:placetype":"locality",

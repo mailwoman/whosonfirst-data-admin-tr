@@ -26,6 +26,12 @@
     "lbl:bbox":"31.12455,40.73318,31.16455,40.77318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011203660930: \"95ddf5e6-00df-47c8-909a-40f2d4c693bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743841
+        "gn:id":743841,
+        "ovtr:id":"95ddf5e6-00df-47c8-909a-40f2d4c693bf"
     },
     "wof:country":"TR",
     "wof:geomhash":"1048cc88114a09ec42e423a5688c9305",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326847025,
-    "wof:lastmodified":1566581980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kavakbicki",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

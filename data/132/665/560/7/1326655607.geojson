@@ -26,6 +26,12 @@
     "lbl:bbox":"37.20901,39.45934,37.24901,39.49934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599040241596: \"a79154e9-8e10-4414-b0ec-041d6fee42e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303105
+        "gn:id":303105,
+        "ovtr:id":"a79154e9-8e10-4414-b0ec-041d6fee42e7"
     },
     "wof:country":"TR",
     "wof:geomhash":"9622ea7e05aa01e41eac79a756993ecb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655607,
-    "wof:lastmodified":1566582045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovacik",
     "wof:parent_id":890460725,
     "wof:placetype":"locality",

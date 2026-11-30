@@ -26,6 +26,12 @@
     "lbl:bbox":"30.57602,40.44348,30.61602,40.48348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415581551129: \"9c5ee603-56f7-45f4-8342-e8e211205e9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8183424
+        "gn:id":8183424,
+        "ovtr:id":"9c5ee603-56f7-45f4-8342-e8e211205e9e"
     },
     "wof:country":"TR",
     "wof:geomhash":"a19d4f59b748cb0614e5c3480df0a91e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326603293,
-    "wof:lastmodified":1566581697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilavuzlar",
     "wof:parent_id":890461159,
     "wof:placetype":"locality",

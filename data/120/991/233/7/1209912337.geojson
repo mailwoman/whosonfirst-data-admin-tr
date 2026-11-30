@@ -26,6 +26,12 @@
     "lbl:bbox":"35.96984,40.51832,36.00984,40.55832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354311930990: \"cc8e2916-511b-4051-99f5-71acaf488507\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7693183
+        "gn:id":7693183,
+        "ovtr:id":"cc8e2916-511b-4051-99f5-71acaf488507"
     },
     "wof:country":"TR",
     "wof:geomhash":"3cce0eadc5d7dd6d2e293738e13cb9c0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209912337,
-    "wof:lastmodified":1566584327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagciaptal",
     "wof:parent_id":890463241,
     "wof:placetype":"locality",

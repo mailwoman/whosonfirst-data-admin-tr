@@ -26,6 +26,12 @@
     "lbl:bbox":"37.00372,39.26342,37.04372,39.30342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474499887484: \"f58dfb26-c547-48da-b9c6-26961f6aa97f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325410
+        "gn:id":325410,
+        "ovtr:id":"f58dfb26-c547-48da-b9c6-26961f6aa97f"
     },
     "wof:country":"TR",
     "wof:geomhash":"7b4531f6d631c7608cb9ef856233d707",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326453375,
-    "wof:lastmodified":1566581628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aciyurt",
     "wof:parent_id":890460725,
     "wof:placetype":"locality",

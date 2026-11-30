@@ -26,6 +26,12 @@
     "lbl:bbox":"33.722,41.4645,33.762,41.5045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8537796385589: \"4c5e7e0c-03fa-4990-ac83-a934901e3296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":745996,
+        "ovtr:id":"4c5e7e0c-03fa-4990-ac83-a934901e3296",
         "wk:page":"Halifekuyuca%C4%9F%C4%B1%2C_Kastamonu"
     },
     "wof:country":"TR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310044375,
-    "wof:lastmodified":1566585700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halifekuyucagi",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

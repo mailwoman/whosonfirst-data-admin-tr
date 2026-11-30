@@ -26,6 +26,12 @@
     "lbl:bbox":"32.33998,40.21323,32.37998,40.25323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243259345958: \"b5b5aa32-4a43-4cdf-a941-51538e89a6e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738588
+        "gn:id":738588,
+        "ovtr:id":"b5b5aa32-4a43-4cdf-a941-51538e89a6e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"5b15c831eca64e633d75e918d8ef26ae",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226167487,
-    "wof:lastmodified":1566587670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turnali",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.53416,37.40483,39.57416,37.44483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775658969824: \"abcedd02-d84d-4072-96f9-9ae3d63084be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296529
+        "gn:id":296529,
+        "ovtr:id":"abcedd02-d84d-4072-96f9-9ae3d63084be"
     },
     "wof:country":"TR",
     "wof:geomhash":"2304649a0211bd82044938d42de52414",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360302103,
-    "wof:lastmodified":1566585862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarialinca",
     "wof:parent_id":890460733,
     "wof:placetype":"locality",

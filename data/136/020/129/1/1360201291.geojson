@@ -26,6 +26,12 @@
     "lbl:bbox":"33.9275,40.62784,33.9675,40.66784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754626709536: \"8dbe10ed-b429-4791-8762-cbe7faa4b540\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750244
+        "gn:id":750244,
+        "ovtr:id":"8dbe10ed-b429-4791-8762-cbe7faa4b540"
     },
     "wof:country":"TR",
     "wof:geomhash":"e2636f52b916410e010a725089406e05",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360201291,
-    "wof:lastmodified":1566585908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukakseki",
     "wof:parent_id":890461571,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.96242,37.40548,31.00242,37.44548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267324943003: \"b7e1efd1-dfd0-45aa-b325-029f59d36551\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296243
+        "gn:id":296243,
+        "ovtr:id":"b7e1efd1-dfd0-45aa-b325-029f59d36551"
     },
     "wof:country":"TR",
     "wof:geomhash":"f5703dfbbc2a1704cac05b5e5e69f9c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343811973,
-    "wof:lastmodified":1566582861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarimehmetler",
     "wof:parent_id":890463435,
     "wof:placetype":"locality",

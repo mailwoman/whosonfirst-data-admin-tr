@@ -26,6 +26,12 @@
     "lbl:bbox":"32.22323,41.49177,32.26323,41.53177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299057657317: \"a4946961-50ca-4f58-b2ab-6f27964b4201\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748078
+        "gn:id":748078,
+        "ovtr:id":"a4946961-50ca-4f58-b2ab-6f27964b4201"
     },
     "wof:country":"TR",
     "wof:geomhash":"7b7577e8e3de16ca1a526e7b6ff6f029",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276900037,
-    "wof:lastmodified":1566584205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihatipoglu",
     "wof:parent_id":1108709723,
     "wof:placetype":"locality",

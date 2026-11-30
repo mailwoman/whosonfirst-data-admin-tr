@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42219,41.16751,36.46219,41.20751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691567938937: \"76fd1bf2-74ef-4757-86ed-6cf7005d475d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737358
+        "gn:id":737358,
+        "ovtr:id":"76fd1bf2-74ef-4757-86ed-6cf7005d475d"
     },
     "wof:country":"TR",
     "wof:geomhash":"e1f4e3b1546d6126e81f1f0395b737eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226367157,
-    "wof:lastmodified":1566588109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaricinik",
     "wof:parent_id":1108709921,
     "wof:placetype":"locality",

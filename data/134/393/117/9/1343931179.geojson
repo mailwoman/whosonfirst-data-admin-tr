@@ -26,6 +26,12 @@
     "lbl:bbox":"31.92998,40.85567,31.96998,40.89567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694192164867: \"7f935d43-49b8-4488-aebb-596718395c3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8194224
+        "gn:id":8194224,
+        "ovtr:id":"7f935d43-49b8-4488-aebb-596718395c3a"
     },
     "wof:country":"TR",
     "wof:geomhash":"aa32121eeebfad8c310334b3b88ba325",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343931179,
-    "wof:lastmodified":1566582654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corakkadirler",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

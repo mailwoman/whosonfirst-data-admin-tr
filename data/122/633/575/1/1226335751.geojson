@@ -26,6 +26,12 @@
     "lbl:bbox":"31.39391,36.85268,31.43391,36.89268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169108726482: \"7bc2ec0d-9a87-4114-8c28-ada3fea93f3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8069986
+        "gn:id":8069986,
+        "ovtr:id":"7bc2ec0d-9a87-4114-8c28-ada3fea93f3a"
     },
     "wof:country":"TR",
     "wof:geomhash":"68ce3f9a98429c2677711d2f4898ab81",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226335751,
-    "wof:lastmodified":1566587683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Evrenleryavsi",
     "wof:parent_id":890464359,
     "wof:placetype":"locality",

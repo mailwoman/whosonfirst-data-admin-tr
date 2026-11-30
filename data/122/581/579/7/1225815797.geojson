@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24978,40.93396,32.28978,40.97396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922693506451: \"f0c9db82-626d-443d-98a8-abecfd180f9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8196083
+        "gn:id":8196083,
+        "ovtr:id":"f0c9db82-626d-443d-98a8-abecfd180f9b"
     },
     "wof:country":"TR",
     "wof:geomhash":"2ae4aad82e86c32875f47a752faa9134",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225815797,
-    "wof:lastmodified":1566587824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarikadilar",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

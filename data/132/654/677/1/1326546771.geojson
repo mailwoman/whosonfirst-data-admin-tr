@@ -26,6 +26,12 @@
     "lbl:bbox":"37.07913,40.79846,37.11913,40.83846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885175200584: \"22cd1c4f-cd68-4a6b-8d40-b7b2d1be7a19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7579379
+        "gn:id":7579379,
+        "ovtr:id":"22cd1c4f-cd68-4a6b-8d40-b7b2d1be7a19"
     },
     "wof:country":"TR",
     "wof:geomhash":"a07ecc78cfaba712e2002e0628a29eb5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326546771,
-    "wof:lastmodified":1566582084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesilguneycik",
     "wof:parent_id":1108709261,
     "wof:placetype":"locality",

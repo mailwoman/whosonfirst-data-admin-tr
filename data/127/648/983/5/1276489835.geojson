@@ -26,6 +26,12 @@
     "lbl:bbox":"27.72686,37.96333,27.76686,38.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163879806748: \"ea202b81-a454-494a-9118-309cd9c37c19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9888464
+        "gn:id":9888464,
+        "ovtr:id":"ea202b81-a454-494a-9118-309cd9c37c19"
     },
     "wof:country":"TR",
     "wof:geomhash":"e5dd7b5c88e399068b0167b380961936",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276489835,
-    "wof:lastmodified":1566584180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torparlar",
     "wof:parent_id":890462119,
     "wof:placetype":"locality",

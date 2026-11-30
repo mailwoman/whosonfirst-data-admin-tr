@@ -26,6 +26,12 @@
     "lbl:bbox":"35.21444,39.68417,35.25444,39.72417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007468939535: \"342086ec-aa61-4903-b3a4-7deeda0d6c02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301718
+        "gn:id":301718,
+        "ovtr:id":"342086ec-aa61-4903-b3a4-7deeda0d6c02"
     },
     "wof:country":"TR",
     "wof:geomhash":"35b4a77756dd8261df373ebae4817599",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260209129,
-    "wof:lastmodified":1566585178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarihamzali",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

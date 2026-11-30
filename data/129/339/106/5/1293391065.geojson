@@ -26,6 +26,12 @@
     "lbl:bbox":"31.07303,38.57409,31.11303,38.61409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311337437725: \"541dba84-55ce-4150-a2b3-ef340b3d66d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8235647
+        "gn:id":8235647,
+        "ovtr:id":"541dba84-55ce-4150-a2b3-ef340b3d66d7"
     },
     "wof:country":"TR",
     "wof:geomhash":"2e93afb9573547e7b423e2afb83897d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293391065,
-    "wof:lastmodified":1566583089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cayirpinar",
     "wof:parent_id":1108710041,
     "wof:placetype":"locality",

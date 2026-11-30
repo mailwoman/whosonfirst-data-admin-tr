@@ -26,6 +26,12 @@
     "lbl:bbox":"31.46,38.04694,31.5,38.08694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815934772071: \"17f2d343-3861-4431-b3fc-8f9522058701\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296442
+        "gn:id":296442,
+        "ovtr:id":"17f2d343-3861-4431-b3fc-8f9522058701"
     },
     "wof:country":"TR",
     "wof:geomhash":"703170e76e24c20adb658fad3620a74f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310359405,
-    "wof:lastmodified":1566585737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaridinek",
     "wof:parent_id":890464295,
     "wof:placetype":"locality",

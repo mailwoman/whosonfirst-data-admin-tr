@@ -26,6 +26,12 @@
     "lbl:bbox":"35.45029,39.97487,35.49029,40.01487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8902824201614: \"37d40ab1-59d6-429c-93f7-531241015889\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312703
+        "gn:id":312703,
+        "ovtr:id":"37d40ab1-59d6-429c-93f7-531241015889"
     },
     "wof:country":"TR",
     "wof:geomhash":"77706bcaa9c29aca4e9af8e3a15086f9",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1260105793,
-    "wof:lastmodified":1566585225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamzali",
     "wof:parent_id":1108710049,
     "wof:placetype":"locality",

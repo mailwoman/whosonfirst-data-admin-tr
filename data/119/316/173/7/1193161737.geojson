@@ -26,6 +26,12 @@
     "lbl:bbox":"38.46193,36.98946,38.50193,37.02946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019634209018: \"807be113-46c3-4ee7-87fe-e546000e387d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7539081
+        "gn:id":7539081,
+        "ovtr:id":"807be113-46c3-4ee7-87fe-e546000e387d"
     },
     "wof:country":"TR",
     "wof:geomhash":"83a8d4630fa8d0ed0637a98811013b95",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193161737,
-    "wof:lastmodified":1566585035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyuksergen",
     "wof:parent_id":890460731,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.47903,41.26898,34.51903,41.30898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346696935717: \"0ed91bf3-16c3-4a3b-9187-34878bedf037\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742489
+        "gn:id":742489,
+        "ovtr:id":"0ed91bf3-16c3-4a3b-9187-34878bedf037"
     },
     "wof:country":"TR",
     "wof:geomhash":"5c77085d1c370624f48a3be3dfd95730",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259748141,
-    "wof:lastmodified":1566587504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koyunkiran",
     "wof:parent_id":890463351,
     "wof:placetype":"locality",

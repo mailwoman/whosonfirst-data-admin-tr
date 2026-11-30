@@ -26,6 +26,12 @@
     "lbl:bbox":"35.81761,38.47618,35.85761,38.51618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080782078226: \"3d1c4bd7-a8cd-459a-aa1d-ae753bddf2f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298835
+        "gn:id":298835,
+        "ovtr:id":"3d1c4bd7-a8cd-459a-aa1d-ae753bddf2f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"9f2c5c7a1529a3c51ee2b39803d22909",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360123005,
-    "wof:lastmodified":1566585818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turanli",
     "wof:parent_id":890461117,
     "wof:placetype":"locality",

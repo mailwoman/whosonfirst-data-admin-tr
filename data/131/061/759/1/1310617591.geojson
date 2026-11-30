@@ -26,6 +26,12 @@
     "lbl:bbox":"31.06247,40.78135,31.10247,40.82135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135509042480: \"47d10023-a398-4d44-a7cd-cedcb58bfd91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142862
+        "gn:id":8142862,
+        "ovtr:id":"47d10023-a398-4d44-a7cd-cedcb58bfd91"
     },
     "wof:country":"TR",
     "wof:geomhash":"2098f2d66bc837714e9fb4fb4759a0e8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310617591,
-    "wof:lastmodified":1566585746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kusacmasi",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.407,40.45324,30.447,40.49324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741401002405: \"1d16db57-d6bc-45c8-838f-faf3f3d4499b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8275552
+        "gn:id":8275552,
+        "ovtr:id":"1d16db57-d6bc-45c8-838f-faf3f3d4499b"
     },
     "wof:country":"TR",
     "wof:geomhash":"8e06e0ff2e727200f465a5bd7cbd1799",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293226203,
-    "wof:lastmodified":1566583365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poydalar",
     "wof:parent_id":890463571,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.15987,41.89097,33.19987,41.93097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842248524990: \"389061da-6ede-4ddb-970f-536cb7915a5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8026158
+        "gn:id":8026158,
+        "ovtr:id":"389061da-6ede-4ddb-970f-536cb7915a5d"
     },
     "wof:country":"TR",
     "wof:geomhash":"d09abbd278f1eb88ca8d5a060b1818f7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226701655,
-    "wof:lastmodified":1566587997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pehlivanli",
     "wof:parent_id":890462849,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.80611,39.07056,30.84611,39.11056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526689207331: \"b3c1d133-a788-4007-85b9-1478bed051a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304902
+        "gn:id":304902,
+        "ovtr:id":"b3c1d133-a788-4007-85b9-1478bed051a4"
     },
     "wof:country":"TR",
     "wof:geomhash":"0e038291d91e6ce157a7978f0ee93bfa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326631097,
-    "wof:lastmodified":1566582037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mallica",
     "wof:parent_id":890464245,
     "wof:placetype":"locality",

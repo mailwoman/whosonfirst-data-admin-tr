@@ -26,6 +26,12 @@
     "lbl:bbox":"34.06451,40.01822,34.10451,40.05822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236193318733: \"9dbb3629-7386-479c-af28-add065393cf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747219
+        "gn:id":747219,
+        "ovtr:id":"9dbb3629-7386-479c-af28-add065393cf2"
     },
     "wof:country":"TR",
     "wof:geomhash":"2521602482d585eefd4644e9d8417677",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327248073,
-    "wof:lastmodified":1566581836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Evliyali",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.11373,40.07738,36.15373,40.11738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391852393887: \"13405353-c035-43b4-9361-376892962f05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752700
+        "gn:id":752700,
+        "ovtr:id":"13405353-c035-43b4-9361-376892962f05"
     },
     "wof:country":"TR",
     "wof:geomhash":"69edec43535e2b8e7190543f15b4498e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243579579,
-    "wof:lastmodified":1566586931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmetdanisment",
     "wof:parent_id":890464109,
     "wof:placetype":"locality",

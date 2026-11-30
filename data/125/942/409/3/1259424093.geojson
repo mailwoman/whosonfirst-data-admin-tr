@@ -26,6 +26,12 @@
     "lbl:bbox":"33.61845,36.63551,33.65845,36.67551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632850945156: \"96b9c66c-c4db-4dce-83b7-519928264a64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303921
+        "gn:id":303921,
+        "ovtr:id":"96b9c66c-c4db-4dce-83b7-519928264a64"
     },
     "wof:country":"TR",
     "wof:geomhash":"7e6b11b33e4877dfc3538e7d4ea93d9e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259424093,
-    "wof:lastmodified":1566587544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narli",
     "wof:parent_id":890464447,
     "wof:placetype":"locality",

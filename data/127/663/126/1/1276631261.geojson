@@ -26,6 +26,12 @@
     "lbl:bbox":"27.36075,40.03124,27.40075,40.07124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757868196683: \"5eaff296-c579-48c9-9c44-b0976b4cb663\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740119
+        "gn:id":740119,
+        "ovtr:id":"5eaff296-c579-48c9-9c44-b0976b4cb663"
     },
     "wof:country":"TR",
     "wof:geomhash":"44fe06decc1eb9507da9a5297edb16de",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276631261,
-    "wof:lastmodified":1566584210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saricayir",
     "wof:parent_id":1108709985,
     "wof:placetype":"locality",

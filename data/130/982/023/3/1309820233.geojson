@@ -26,6 +26,12 @@
     "lbl:bbox":"29.30122,38.77266,29.34122,38.81266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730986887578: \"2280d044-b4ca-4662-9296-5d7e77551ba0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298068
+        "gn:id":298068,
+        "ovtr:id":"2280d044-b4ca-4662-9296-5d7e77551ba0"
     },
     "wof:country":"TR",
     "wof:geomhash":"26424f24b13d683c2ca26737dd187f29",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309820233,
-    "wof:lastmodified":1566586057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokcdal",
     "wof:parent_id":890462163,
     "wof:placetype":"locality",

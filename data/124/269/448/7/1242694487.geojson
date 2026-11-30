@@ -26,6 +26,12 @@
     "lbl:bbox":"33.579,40.07467,33.619,40.11467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088694684735: \"715eabad-c13b-4f3c-b934-b151fd7f5275\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752007
+        "gn:id":752007,
+        "ovtr:id":"715eabad-c13b-4f3c-b934-b151fd7f5275"
     },
     "wof:country":"TR",
     "wof:geomhash":"25dca0f7469081ca3715662ee9b5d41b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242694487,
-    "wof:lastmodified":1566586825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambardere",
     "wof:parent_id":1108709897,
     "wof:placetype":"locality",

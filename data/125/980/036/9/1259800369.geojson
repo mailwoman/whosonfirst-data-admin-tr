@@ -26,6 +26,12 @@
     "lbl:bbox":"32.46183,41.43284,32.50183,41.47284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661186915039: \"9ed0bdce-ef94-4a56-aa24-6d1a3d4f25e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737510
+        "gn:id":737510,
+        "ovtr:id":"9ed0bdce-ef94-4a56-aa24-6d1a3d4f25e4"
     },
     "wof:country":"TR",
     "wof:geomhash":"451872572d92751c69fa7f788eb48666",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259800369,
-    "wof:lastmodified":1566587512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yilanlar",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

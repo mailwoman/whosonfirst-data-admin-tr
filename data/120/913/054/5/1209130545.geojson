@@ -26,6 +26,12 @@
     "lbl:bbox":"33.3285,40.36751,33.3685,40.40751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450101418447: \"62d91665-6cb3-48ec-9bfb-25dda2e2ae2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743302
+        "gn:id":743302,
+        "ovtr:id":"62d91665-6cb3-48ec-9bfb-25dda2e2ae2d"
     },
     "wof:country":"TR",
     "wof:geomhash":"77b1cbd2e4dcba56c5c80f647b271279",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209130545,
-    "wof:lastmodified":1566584528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kinik",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

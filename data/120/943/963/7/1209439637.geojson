@@ -26,6 +26,12 @@
     "lbl:bbox":"30.47053,40.97998,30.51053,41.01998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287434465277: \"53ce16b3-8031-434b-ae72-1336f44bdbc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281822
+        "gn:id":8281822,
+        "ovtr:id":"53ce16b3-8031-434b-ae72-1336f44bdbc7"
     },
     "wof:country":"TR",
     "wof:geomhash":"773adaa226a7e338624a759f95938c40",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209439637,
-    "wof:lastmodified":1566584792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teberlik",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.01978,41.5062,34.05978,41.5462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223439515113: \"80116fcc-d78b-4d06-9066-abd7ffa0e73c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738342
+        "gn:id":738342,
+        "ovtr:id":"80116fcc-d78b-4d06-9066-abd7ffa0e73c"
     },
     "wof:country":"TR",
     "wof:geomhash":"da52ae1c7787c11006d2ee5bf4c54384",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327085827,
-    "wof:lastmodified":1566581554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urganci",
     "wof:parent_id":1108709917,
     "wof:placetype":"locality",

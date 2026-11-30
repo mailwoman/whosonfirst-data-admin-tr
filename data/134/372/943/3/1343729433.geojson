@@ -26,6 +26,12 @@
     "lbl:bbox":"41.23477,40.49397,41.27477,40.53397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452093347650: \"3a44be94-f37e-44c4-91c9-7fac941f0092\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737367
+        "gn:id":737367,
+        "ovtr:id":"3a44be94-f37e-44c4-91c9-7fac941f0092"
     },
     "wof:country":"TR",
     "wof:geomhash":"7c01dc92774f52f92462487c220483eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343729433,
-    "wof:lastmodified":1566582871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaricataldere",
     "wof:parent_id":1108709929,
     "wof:placetype":"locality",

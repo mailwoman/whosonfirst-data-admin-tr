@@ -26,6 +26,12 @@
     "lbl:bbox":"27.15301,40.80129,27.19301,40.84129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999020459510: \"48f89a60-afc7-4975-b7a0-370270395af8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739552
+        "gn:id":739552,
+        "ovtr:id":"48f89a60-afc7-4975-b7a0-370270395af8"
     },
     "wof:country":"TR",
     "wof:geomhash":"7f91fd42c47112111009a94af00da020",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326554881,
-    "wof:lastmodified":1566582007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirtbey",
     "wof:parent_id":1108709707,
     "wof:placetype":"locality",

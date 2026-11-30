@@ -26,6 +26,12 @@
     "lbl:bbox":"36.40397,40.0235,36.44397,40.0635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559617146529: \"e86850b3-a11e-4d31-9cbc-e156822ef2a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751523
+        "gn:id":751523,
+        "ovtr:id":"e86850b3-a11e-4d31-9cbc-e156822ef2a2"
     },
     "wof:country":"TR",
     "wof:geomhash":"361332a8a7aba90df7fcb135219622eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344081535,
-    "wof:lastmodified":1566582352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avsaragzi",
     "wof:parent_id":890463149,
     "wof:placetype":"locality",

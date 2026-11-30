@@ -26,6 +26,12 @@
     "lbl:bbox":"43.24807,39.22802,43.28807,39.26802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446277113644: \"b82343ff-dcf3-4a3b-8202-e670d5b84422\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6969101
+        "gn:id":6969101,
+        "ovtr:id":"b82343ff-dcf3-4a3b-8202-e670d5b84422"
     },
     "wof:country":"TR",
     "wof:geomhash":"83e0dacfdeb6aa2f0898ed65124e257d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209238257,
-    "wof:lastmodified":1566584493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karadogan",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

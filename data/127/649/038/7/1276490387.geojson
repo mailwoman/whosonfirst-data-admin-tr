@@ -26,6 +26,12 @@
     "lbl:bbox":"29.19209,41.094,29.23209,41.134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005299338207: \"90d5d6a4-c68e-4c39-9aa9-07b1e2a12b70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740538
+        "gn:id":740538,
+        "ovtr:id":"90d5d6a4-c68e-4c39-9aa9-07b1e2a12b70"
     },
     "wof:country":"TR",
     "wof:geomhash":"4cba1b89f0595a8769d2a5afa3852700",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276490387,
-    "wof:lastmodified":1566584067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polonez",
     "wof:parent_id":890461921,
     "wof:placetype":"locality",

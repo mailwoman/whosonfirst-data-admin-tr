@@ -26,6 +26,12 @@
     "lbl:bbox":"37.17655,40.97879,37.21655,41.01879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965884944661: \"4c62935d-b08c-4758-a226-3b9252db3fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7579747
+        "gn:id":7579747,
+        "ovtr:id":"4c62935d-b08c-4758-a226-3b9252db3fec"
     },
     "wof:country":"TR",
     "wof:geomhash":"6d8efd8e670974a5f079ede265d57e64",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209331169,
-    "wof:lastmodified":1566584673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cinarcik",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

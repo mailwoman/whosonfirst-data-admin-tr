@@ -26,6 +26,12 @@
     "lbl:bbox":"35.05572,38.42607,35.09572,38.46607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013047477354: \"6a933077-10f2-4f1f-adfd-c7d38b50ce38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313764
+        "gn:id":313764,
+        "ovtr:id":"6a933077-10f2-4f1f-adfd-c7d38b50ce38"
     },
     "wof:country":"TR",
     "wof:geomhash":"71635655e9c68ec9f319a5325e82fa48",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243596631,
-    "wof:lastmodified":1566586913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulbayir",
     "wof:parent_id":890461717,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.33384,37.70387,38.37384,37.74387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663617317131: \"d2ff1abf-81ee-40f7-8bde-afd022538d9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307293
+        "gn:id":307293,
+        "ovtr:id":"d2ff1abf-81ee-40f7-8bde-afd022538d9f"
     },
     "wof:country":"TR",
     "wof:geomhash":"e5ff143f1193af389f8b705217ebcda1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260092053,
-    "wof:lastmodified":1566585123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilcapinar",
     "wof:parent_id":890460579,
     "wof:placetype":"locality",

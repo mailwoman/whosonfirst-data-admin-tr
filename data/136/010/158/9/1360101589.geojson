@@ -26,6 +26,12 @@
     "lbl:bbox":"31.88488,40.25602,31.92488,40.29602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335713141605: \"4a334878-7453-4466-b555-a7a98211de9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7927840
+        "gn:id":7927840,
+        "ovtr:id":"4a334878-7453-4466-b555-a7a98211de9f"
     },
     "wof:country":"TR",
     "wof:geomhash":"226ca1925d84a41e1983873290253115",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360101589,
-    "wof:lastmodified":1566585949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akcali",
     "wof:parent_id":890461619,
     "wof:placetype":"locality",

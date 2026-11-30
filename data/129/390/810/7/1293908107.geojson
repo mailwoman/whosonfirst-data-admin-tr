@@ -26,6 +26,12 @@
     "lbl:bbox":"29.44639,38.47583,29.48639,38.51583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361087601922: \"f03650c8-0c76-4d6a-a9f9-a47aad87f811\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296596
+        "gn:id":296596,
+        "ovtr:id":"f03650c8-0c76-4d6a-a9f9-a47aad87f811"
     },
     "wof:country":"TR",
     "wof:geomhash":"2cc208ea09c9f33cc047f823632ce1a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293908107,
-    "wof:lastmodified":1566583118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yoncali",
     "wof:parent_id":890462163,
     "wof:placetype":"locality",

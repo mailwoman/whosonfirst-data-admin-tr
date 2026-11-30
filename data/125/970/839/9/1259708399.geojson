@@ -26,6 +26,12 @@
     "lbl:bbox":"32.06305,39.85144,32.10305,39.89144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443869571315: \"474f2b1a-1326-49fb-80e1-92f59b01b4c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301611
+        "gn:id":301611,
+        "ovtr:id":"474f2b1a-1326-49fb-80e1-92f59b01b4c3"
     },
     "wof:country":"TR",
     "wof:geomhash":"3f4fc039f5df98b62d295453969cb647",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259708399,
-    "wof:lastmodified":1566587340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarioba",
     "wof:parent_id":1108709821,
     "wof:placetype":"locality",

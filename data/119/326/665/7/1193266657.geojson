@@ -26,6 +26,12 @@
     "lbl:bbox":"27.95517,39.43953,27.99517,39.47953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947874994676: \"61edc3f1-c2ff-4de8-9e6a-b85034b619f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8549633
+        "gn:id":8549633,
+        "ovtr:id":"61edc3f1-c2ff-4de8-9e6a-b85034b619f2"
     },
     "wof:country":"TR",
     "wof:geomhash":"5bfc85313296bf38fd889d90d6e92e80",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193266657,
-    "wof:lastmodified":1566585060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukyenikoy",
     "wof:parent_id":1108709389,
     "wof:placetype":"locality",

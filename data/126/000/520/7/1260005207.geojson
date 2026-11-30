@@ -26,6 +26,12 @@
     "lbl:bbox":"32.92917,39.30125,32.96917,39.34125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106340949134: \"b379a392-efbf-40b1-a4eb-536d023b8711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324566
+        "gn:id":324566,
+        "ovtr:id":"b379a392-efbf-40b1-a4eb-536d023b8711"
     },
     "wof:country":"TR",
     "wof:geomhash":"a5362003ca5ebeee71a27a7306fb47ad",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260005207,
-    "wof:lastmodified":1566585104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akorencarsak",
     "wof:parent_id":1108709353,
     "wof:placetype":"locality",

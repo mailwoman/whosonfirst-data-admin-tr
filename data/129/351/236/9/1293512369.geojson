@@ -26,6 +26,12 @@
     "lbl:bbox":"30.9953,40.8057,31.0353,40.8457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809572951059: \"b121d729-cd7f-4491-b5a6-b9028d78a42c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8145362
+        "gn:id":8145362,
+        "ovtr:id":"b121d729-cd7f-4491-b5a6-b9028d78a42c"
     },
     "wof:country":"TR",
     "wof:geomhash":"d7f89550439097e73705353004e1d059",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293512369,
-    "wof:lastmodified":1566583470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kemeryani",
     "wof:parent_id":1108709529,
     "wof:placetype":"locality",

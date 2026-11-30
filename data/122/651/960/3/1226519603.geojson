@@ -26,6 +26,12 @@
     "lbl:bbox":"30.5651,40.21088,30.6051,40.25088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804102787184: \"2db4c8d2-b3c5-41dc-a544-4139171638d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751786
+        "gn:id":751786,
+        "ovtr:id":"2db4c8d2-b3c5-41dc-a544-4139171638d4"
     },
     "wof:country":"TR",
     "wof:geomhash":"9cbbd4c805643638ecf780804fa0e209",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1226519603,
-    "wof:lastmodified":1566587697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogaz",
     "wof:parent_id":1108709995,
     "wof:placetype":"locality",

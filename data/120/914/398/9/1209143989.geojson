@@ -26,6 +26,12 @@
     "lbl:bbox":"33.93999,39.62764,33.97999,39.66764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404078944017: \"9628b140-bf91-4c76-ba2b-1ef86fc74555\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308248
+        "gn:id":308248,
+        "ovtr:id":"9628b140-bf91-4c76-ba2b-1ef86fc74555"
     },
     "wof:country":"TR",
     "wof:geomhash":"0b9caefa5f730538296c2c8ab001c8b3",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209143989,
-    "wof:lastmodified":1566584543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelismailusagi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

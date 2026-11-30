@@ -26,6 +26,12 @@
     "lbl:bbox":"40.20615,37.05779,40.24615,37.09779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782553957227: \"ff955a7c-12cb-4698-b760-a500221a9bdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6611682
+        "gn:id":6611682,
+        "ovtr:id":"ff955a7c-12cb-4698-b760-a500221a9bdc"
     },
     "wof:country":"TR",
     "wof:geomhash":"3f45f149d41cd95d62f2720586529c52",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209440629,
-    "wof:lastmodified":1566584775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozhoyuk",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

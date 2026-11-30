@@ -27,6 +27,12 @@
     "lbl:bbox":"30.89833,38.53361,30.93833,38.57361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259289231842: \"0599ec87-6f8b-472a-bf49-bdbb9cafd497\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309492
+        "gn:id":309492,
+        "ovtr:id":"0599ec87-6f8b-472a-bf49-bdbb9cafd497"
     },
     "wof:country":"TR",
     "wof:geomhash":"381a873141b312ef4f906d743cd7447d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293590289,
-    "wof:lastmodified":1566583410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karamikkaracaoren",
     "wof:parent_id":1108710041,
     "wof:placetype":"locality",

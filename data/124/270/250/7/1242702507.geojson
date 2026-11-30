@@ -26,6 +26,12 @@
     "lbl:bbox":"41.16415,38.23762,41.20415,38.27762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181936112633: \"5017217e-962f-43e0-b1dd-65e5ad08cae8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7454657
+        "gn:id":7454657,
+        "ovtr:id":"5017217e-962f-43e0-b1dd-65e5ad08cae8"
     },
     "wof:country":"TR",
     "wof:geomhash":"663178f9323f978b2a81b017096ee306",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242702507,
-    "wof:lastmodified":1566586992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inanli",
     "wof:parent_id":890463481,
     "wof:placetype":"locality",

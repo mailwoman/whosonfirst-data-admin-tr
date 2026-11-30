@@ -26,6 +26,12 @@
     "lbl:bbox":"34.90485,38.89166,34.94485,38.93166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396728513811: \"5d55a341-f2a0-44fa-8d60-8b3313a0abcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310041
+        "gn:id":310041,
+        "ovtr:id":"5d55a341-f2a0-44fa-8d60-8b3313a0abcd"
     },
     "wof:country":"TR",
     "wof:geomhash":"078bdff0c9186d98856fd6c14ca31642",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327456797,
-    "wof:lastmodified":1566582143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karacausagi",
     "wof:parent_id":890464241,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.33701,38.07072,28.37701,38.11072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096359461645: \"5bb71e12-7911-4d35-896d-33c509d4960f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10192114
+        "gn:id":10192114,
+        "ovtr:id":"5bb71e12-7911-4d35-896d-33c509d4960f"
     },
     "wof:country":"TR",
     "wof:geomhash":"8319f5f16ba4bd555ec65b265337d67d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327422999,
-    "wof:lastmodified":1566582123,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cayli",
     "wof:parent_id":890462085,
     "wof:placetype":"locality",

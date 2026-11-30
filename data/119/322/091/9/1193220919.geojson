@@ -26,6 +26,12 @@
     "lbl:bbox":"34.22143,41.51594,34.26143,41.55594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806864137059: \"4ea4350a-e074-44a6-8bf2-cd264f8fe8f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751754
+        "gn:id":751754,
+        "ovtr:id":"4ea4350a-e074-44a6-8bf2-cd264f8fe8f6"
     },
     "wof:country":"TR",
     "wof:geomhash":"e05f53cd86182d404f55cce3fe79ac18",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193220919,
-    "wof:lastmodified":1566584955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiemerce",
     "wof:parent_id":1108709917,
     "wof:placetype":"locality",

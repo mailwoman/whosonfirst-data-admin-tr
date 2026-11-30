@@ -26,6 +26,12 @@
     "lbl:bbox":"31.10175,40.27899,31.14175,40.31899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865498093749: \"10236a99-fc11-4deb-8509-8ef6c506969c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7927822
+        "gn:id":7927822,
+        "ovtr:id":"10236a99-fc11-4deb-8509-8ef6c506969c"
     },
     "wof:country":"TR",
     "wof:geomhash":"1786ed1ad926c2c2ef61082012e455cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226772541,
-    "wof:lastmodified":1566588013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihasanlar",
     "wof:parent_id":890464031,
     "wof:placetype":"locality",

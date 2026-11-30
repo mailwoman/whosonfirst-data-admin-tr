@@ -26,6 +26,12 @@
     "lbl:bbox":"29.83111,37.4975,29.87111,37.5375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294879680751: \"054bac31-6955-4f67-b7d0-44c14380d33a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317819
+        "gn:id":317819,
+        "ovtr:id":"054bac31-6955-4f67-b7d0-44c14380d33a"
     },
     "wof:country":"TR",
     "wof:geomhash":"6223e255f6b4b99698a8223633405f29",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259666115,
-    "wof:lastmodified":1566587426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuvalli",
     "wof:parent_id":890463485,
     "wof:placetype":"locality",

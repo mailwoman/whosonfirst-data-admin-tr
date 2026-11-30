@@ -26,6 +26,12 @@
     "lbl:bbox":"42.45502,41.26679,42.49502,41.30679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815494271055: \"75194496-e112-45ac-9f04-01092de0584a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751706
+        "gn:id":751706,
+        "ovtr:id":"75194496-e112-45ac-9f04-01092de0584a"
     },
     "wof:country":"TR",
     "wof:geomhash":"f88c20e981650fcf0f05e2f8ade93c04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276221759,
-    "wof:lastmodified":1566584058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikoyunlu",
     "wof:parent_id":1108709193,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.99667,39.81155,34.03667,39.85155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293049387295: \"7f63ebdf-65e2-4fe3-a81b-d50742a1f73b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299597
+        "gn:id":299597,
+        "ovtr:id":"7f63ebdf-65e2-4fe3-a81b-d50742a1f73b"
     },
     "wof:country":"TR",
     "wof:geomhash":"aab70d503035dcad48299c994e7186f9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209030367,
-    "wof:lastmodified":1566584579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatlicak",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

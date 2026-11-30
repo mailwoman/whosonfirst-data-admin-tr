@@ -26,6 +26,12 @@
     "lbl:bbox":"30.55401,40.66142,30.59401,40.70142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591339088066: \"3ea6586f-5836-4fc8-8e53-8d2475eec19c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281564
+        "gn:id":8281564,
+        "ovtr:id":"3ea6586f-5836-4fc8-8e53-8d2475eec19c"
     },
     "wof:country":"TR",
     "wof:geomhash":"837b67eea4de432d8dcaf5da575a81c3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360110289,
-    "wof:lastmodified":1566585931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akbaglik",
     "wof:parent_id":890461599,
     "wof:placetype":"locality",

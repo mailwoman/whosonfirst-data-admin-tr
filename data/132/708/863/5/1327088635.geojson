@@ -26,6 +26,12 @@
     "lbl:bbox":"30.54936,39.40888,30.58936,39.44888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041202518941: \"46a22c80-b1f4-4220-89c9-15b84da0c064\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323189
+        "gn:id":323189,
+        "ovtr:id":"46a22c80-b1f4-4220-89c9-15b84da0c064"
     },
     "wof:country":"TR",
     "wof:geomhash":"ee20dd200008d683caf2c730b37231c3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327088635,
-    "wof:lastmodified":1566581554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Sogut Mahallesi",
     "wof:parent_id":890464477,
     "wof:placetype":"locality",

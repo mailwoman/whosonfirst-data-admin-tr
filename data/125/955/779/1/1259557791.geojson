@@ -26,6 +26,12 @@
     "lbl:bbox":"29.13944,36.91306,29.17944,36.95306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391766563301: \"35b4bf81-1c56-48f8-a351-b428627693b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310271
+        "gn:id":310271,
+        "ovtr:id":"35b4bf81-1c56-48f8-a351-b428627693b0"
     },
     "wof:country":"TR",
     "wof:geomhash":"aaa6e597bf3e4a7403d24bef104dda19",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259557791,
-    "wof:lastmodified":1566587292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karabayir",
     "wof:parent_id":1108710015,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"26.98613,38.71107,27.02613,38.75107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661474560563: \"3a190c9b-b845-4d5e-9f1c-30c3fb19aa3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324924
+        "gn:id":324924,
+        "ovtr:id":"3a190c9b-b845-4d5e-9f1c-30c3fb19aa3c"
     },
     "wof:country":"TR",
     "wof:geomhash":"b8138773ce166a5b4a65f19fff6a5479",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226694263,
-    "wof:lastmodified":1566587702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarisehitkemal",
     "wof:parent_id":890462515,
     "wof:placetype":"locality",

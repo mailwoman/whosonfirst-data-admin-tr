@@ -26,6 +26,12 @@
     "lbl:bbox":"28.78998,36.68114,28.82998,36.72114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607574514170: \"a14e186e-8a39-4d87-ae7a-a2d011e3ba61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310444
+        "gn:id":310444,
+        "ovtr:id":"a14e186e-8a39-4d87-ae7a-a2d011e3ba61"
     },
     "wof:country":"TR",
     "wof:geomhash":"ec43b4ac287cd2f5b8c8e3126a1267ce",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292929647,
-    "wof:lastmodified":1566583152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapikargin",
     "wof:parent_id":1108709417,
     "wof:placetype":"locality",

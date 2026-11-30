@@ -26,6 +26,12 @@
     "lbl:bbox":"35.25998,41.07293,35.29998,41.11293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938112826880: \"1823592d-88e6-46b1-b8b0-75d76cbf2799\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743148
+        "gn:id":743148,
+        "ovtr:id":"1823592d-88e6-46b1-b8b0-75d76cbf2799"
     },
     "wof:country":"TR",
     "wof:geomhash":"196095394930c797e0337f9d5f4b8835",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259508949,
-    "wof:lastmodified":1566587396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirma",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

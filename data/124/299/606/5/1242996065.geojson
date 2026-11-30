@@ -26,6 +26,12 @@
     "lbl:bbox":"32.06049,41.53736,32.10049,41.57736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440235655020: \"4515feee-5d06-4c30-8ae2-691ac5c70a6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041544
+        "gn:id":8041544,
+        "ovtr:id":"4515feee-5d06-4c30-8ae2-691ac5c70a6e"
     },
     "wof:country":"TR",
     "wof:geomhash":"dfcec747763b7a41a178ae1ad1af5c1b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242996065,
-    "wof:lastmodified":1566587098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiihsaniye",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

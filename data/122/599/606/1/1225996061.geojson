@@ -26,6 +26,12 @@
     "lbl:bbox":"33.39887,41.87361,33.43887,41.91361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303159122825: \"3bec9f83-c224-476f-9436-9306e34806fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748252
+        "gn:id":748252,
+        "ovtr:id":"3bec9f83-c224-476f-9436-9306e34806fc"
     },
     "wof:country":"TR",
     "wof:geomhash":"40f3e6e46fb48a3d24712fba7a533765",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225996061,
-    "wof:lastmodified":1566587851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kofunanbari",
     "wof:parent_id":890463191,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09983,40.89013,31.13983,40.93013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417946527781: \"ce0b6a34-7216-49cd-8898-3176dc8554b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8143001
+        "gn:id":8143001,
+        "ovtr:id":"ce0b6a34-7216-49cd-8898-3176dc8554b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"6082a353b6a8fe65e8f75b32778942d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327151065,
-    "wof:lastmodified":1566581812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aynali",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

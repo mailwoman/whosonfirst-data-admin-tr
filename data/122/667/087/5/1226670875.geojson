@@ -26,6 +26,12 @@
     "lbl:bbox":"37.40722,38.53778,37.44722,38.57778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866718138403: \"b161b066-aaa3-4481-9765-618ee95a66d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313326
+        "gn:id":313326,
+        "ovtr:id":"b161b066-aaa3-4481-9765-618ee95a66d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"e787f4347dea2f60e75b87a8cb76aa80",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226670875,
-    "wof:lastmodified":1566587745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurpinar",
     "wof:parent_id":890460537,
     "wof:placetype":"locality",

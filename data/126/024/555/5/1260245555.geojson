@@ -26,6 +26,12 @@
     "lbl:bbox":"28.94905,40.33562,28.98905,40.37562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929425378967: \"862e7918-a457-4692-a3b9-d41a676d3baa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752036
+        "gn:id":752036,
+        "ovtr:id":"862e7918-a457-4692-a3b9-d41a676d3baa"
     },
     "wof:country":"TR",
     "wof:geomhash":"5478a3b5575891bd096ed8bb43813a2c",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1260245555,
-    "wof:lastmodified":1566585068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altintas",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

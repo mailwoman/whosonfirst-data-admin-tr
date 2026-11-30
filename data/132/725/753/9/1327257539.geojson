@@ -26,6 +26,12 @@
     "lbl:bbox":"36.33,37.53,36.37,37.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883068246937: \"80ac1f96-d58a-4c8d-9d8a-030464a09e7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302894
+        "gn:id":302894,
+        "ovtr:id":"80ac1f96-d58a-4c8d-9d8a-030464a09e7f"
     },
     "wof:country":"TR",
     "wof:geomhash":"9908d2b6ce58cede2e04f0bd46705873",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327257539,
-    "wof:lastmodified":1566581758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altinoluk",
     "wof:parent_id":890464105,
     "wof:placetype":"locality",

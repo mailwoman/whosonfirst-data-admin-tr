@@ -26,6 +26,12 @@
     "lbl:bbox":"34.45998,38.61621,34.49998,38.65621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875492703024: \"7d654a67-7602-42f5-9d6c-36e59e1070bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299604
+        "gn:id":299604,
+        "ovtr:id":"7d654a67-7602-42f5-9d6c-36e59e1070bf"
     },
     "wof:country":"TR",
     "wof:geomhash":"ed56f30d81f8b2b388fad44b9a5538a2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343586661,
-    "wof:lastmodified":1566582616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatlarin",
     "wof:parent_id":890460835,
     "wof:placetype":"locality",

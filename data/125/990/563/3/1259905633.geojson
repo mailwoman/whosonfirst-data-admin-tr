@@ -26,6 +26,12 @@
     "lbl:bbox":"37.38406,40.96909,37.42406,41.00909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421761125126: \"b7ad2e02-98de-40fb-93cc-a3a93319b91a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751261
+        "gn:id":751261,
+        "ovtr:id":"b7ad2e02-98de-40fb-93cc-a3a93319b91a"
     },
     "wof:country":"TR",
     "wof:geomhash":"b9b0c9dbc9906698c0544332e274919d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259905633,
-    "wof:lastmodified":1566587259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaribahceler",
     "wof:parent_id":890460187,
     "wof:placetype":"locality",

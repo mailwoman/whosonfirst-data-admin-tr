@@ -26,6 +26,12 @@
     "lbl:bbox":"30.53439,41.06365,30.57439,41.10365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752868662667: \"6d904ac8-7dde-42d0-a2c3-ebb13e2cb317\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8281819
+        "gn:id":8281819,
+        "ovtr:id":"6d904ac8-7dde-42d0-a2c3-ebb13e2cb317"
     },
     "wof:country":"TR",
     "wof:geomhash":"0ff85e3a6105984853540fc33f80a576",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343484241,
-    "wof:lastmodified":1566582421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kancilar",
     "wof:parent_id":890464253,
     "wof:placetype":"locality",

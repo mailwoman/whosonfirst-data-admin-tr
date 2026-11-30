@@ -27,6 +27,12 @@
     "lbl:bbox":"35.61333,41.44667,35.65333,41.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459112175195: \"ce6d9e30-57f8-4c28-8732-b62ed188f02f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746831
+        "gn:id":746831,
+        "ovtr:id":"ce6d9e30-57f8-4c28-8732-b62ed188f02f"
     },
     "wof:country":"TR",
     "wof:geomhash":"90acf8de00795f6babc1c9ccadc852d3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259809187,
-    "wof:lastmodified":1566587533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokceagacoymagi",
     "wof:parent_id":890462397,
     "wof:placetype":"locality",

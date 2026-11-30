@@ -26,6 +26,12 @@
     "lbl:bbox":"32.75315,37.98534,32.79315,38.02534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333761040643: \"6f83c3b8-c825-4d69-aeb5-da3ca56264f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318832
+        "gn:id":318832,
+        "ovtr:id":"6f83c3b8-c825-4d69-aeb5-da3ca56264f8"
     },
     "wof:country":"TR",
     "wof:geomhash":"9f98b7ae5326eb4cca46c983dc72a75d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309931401,
-    "wof:lastmodified":1566586138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cengelti",
     "wof:parent_id":1108709627,
     "wof:placetype":"locality",

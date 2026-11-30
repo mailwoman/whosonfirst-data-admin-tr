@@ -26,6 +26,12 @@
     "lbl:bbox":"32.26913,37.13603,32.30913,37.17603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089325828959: \"81927971-2860-40de-8a38-009bda4e53c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7889323
+        "gn:id":7889323,
+        "ovtr:id":"81927971-2860-40de-8a38-009bda4e53c0"
     },
     "wof:country":"TR",
     "wof:geomhash":"a015b53ab586c2fe9f3fe693607f7d00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210042157,
-    "wof:lastmodified":1566584897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepe Arasi",
     "wof:parent_id":890460755,
     "wof:placetype":"locality",

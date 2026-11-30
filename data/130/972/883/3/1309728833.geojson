@@ -26,6 +26,12 @@
     "lbl:bbox":"38.18146,36.99603,38.22146,37.03603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704481957346: \"4f23c8e0-0ab0-4c54-b138-e5cf836de11c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":300786
+        "gn:id":300786,
+        "ovtr:id":"4f23c8e0-0ab0-4c54-b138-e5cf836de11c"
     },
     "wof:country":"TR",
     "wof:geomhash":"bc3ca96cec6e169fa043f9721bf95ef3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309728833,
-    "wof:lastmodified":1566586192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daggoren",
     "wof:parent_id":890460731,
     "wof:placetype":"locality",

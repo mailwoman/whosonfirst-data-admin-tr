@@ -26,6 +26,12 @@
     "lbl:bbox":"32.75368,41.43158,32.79368,41.47158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294105381026: \"4b38a68a-8253-41b2-a6fd-b3caeede4627\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8029669
+        "gn:id":8029669,
+        "ovtr:id":"4b38a68a-8253-41b2-a6fd-b3caeede4627"
     },
     "wof:country":"TR",
     "wof:geomhash":"01daaf8583a5723a3aba7afdd6ddeae6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277090881,
-    "wof:lastmodified":1566583697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cucahli",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.50314,36.29343,32.54314,36.33343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059868282003: \"f33b6685-eb58-42cb-ac4b-51153da6c74b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318518
+        "gn:id":318518,
+        "ovtr:id":"f33b6685-eb58-42cb-ac4b-51153da6c74b"
     },
     "wof:country":"TR",
     "wof:geomhash":"b8b222d738ffcc2d43e2edc56ed71bb2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242597811,
-    "wof:lastmodified":1566586787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciglik",
     "wof:parent_id":890461675,
     "wof:placetype":"locality",

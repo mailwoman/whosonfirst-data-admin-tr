@@ -26,6 +26,12 @@
     "lbl:bbox":"30.94084,40.79612,30.98084,40.83612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960838019795: \"a2b00bd1-0b21-4762-b5ec-89e4fab57baa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140710
+        "gn:id":8140710,
+        "ovtr:id":"a2b00bd1-0b21-4762-b5ec-89e4fab57baa"
     },
     "wof:country":"TR",
     "wof:geomhash":"1084c12f28975bb87f2f9943e8a14cb7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209029515,
-    "wof:lastmodified":1566584656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildiztepe",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

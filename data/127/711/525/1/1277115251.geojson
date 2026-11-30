@@ -26,6 +26,12 @@
     "lbl:bbox":"33.26916,41.31566,33.30916,41.35566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864386396223: \"c8bd4e95-d4bf-4358-a9c6-4ab756ddafe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744155
+        "gn:id":744155,
+        "ovtr:id":"c8bd4e95-d4bf-4358-a9c6-4ab756ddafe6"
     },
     "wof:country":"TR",
     "wof:geomhash":"c49e0928303ebb2c32674de9c402f5d5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277115251,
-    "wof:lastmodified":1566584270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karandi",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

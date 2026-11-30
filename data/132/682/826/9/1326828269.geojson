@@ -26,6 +26,12 @@
     "lbl:bbox":"35.37804,40.62843,35.41804,40.66843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955466813700: \"5c5d1023-458a-4dba-a41c-37db70aff565\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737895
+        "gn:id":737895,
+        "ovtr:id":"5c5d1023-458a-4dba-a41c-37db70aff565"
     },
     "wof:country":"TR",
     "wof:geomhash":"ccf46a092dfb46cd9844f59fc25af4ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326828269,
-    "wof:lastmodified":1566581929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaylacik",
     "wof:parent_id":890461589,
     "wof:placetype":"locality",

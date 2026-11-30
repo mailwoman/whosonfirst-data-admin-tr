@@ -26,6 +26,12 @@
     "lbl:bbox":"32.78333,39.63356,32.82333,39.67356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928760534726: \"feb77798-8395-4165-95be-b36ce3bc088f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297961
+        "gn:id":297961,
+        "ovtr:id":"feb77798-8395-4165-95be-b36ce3bc088f"
     },
     "wof:country":"TR",
     "wof:geomhash":"a0cf6d6204d608cb149dd0e90c78245c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209331167,
-    "wof:lastmodified":1566584673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaglipinar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.82591,36.74442,28.86591,36.78442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797532623006: \"281f27f5-6479-4d66-a5b0-f28abc0ca560\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309101
+        "gn:id":309101,
+        "ovtr:id":"281f27f5-6479-4d66-a5b0-f28abc0ca560"
     },
     "wof:country":"TR",
     "wof:geomhash":"10be1facbb2f7341cea7ce4f671b7410",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242602269,
-    "wof:lastmodified":1566586800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karginkure",
     "wof:parent_id":1108709417,
     "wof:placetype":"locality",

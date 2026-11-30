@@ -26,6 +26,12 @@
     "lbl:bbox":"35.09989,39.36316,35.13989,39.40316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286105610986: \"2ca8c7cf-2f73-4d6f-aeb4-c7a81591938e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302488
+        "gn:id":302488,
+        "ovtr:id":"2ca8c7cf-2f73-4d6f-aeb4-c7a81591938e"
     },
     "wof:country":"TR",
     "wof:geomhash":"7f1ddc6aacddee897afa1f7cb84bc7c4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259508905,
-    "wof:lastmodified":1566587415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poyrazli",
     "wof:parent_id":890463279,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.1565,41.52051,32.1965,41.56051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415497050526: \"d4b2da6e-fc3d-4c6b-9f83-63cc9f9447c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746041
+        "gn:id":746041,
+        "ovtr:id":"d4b2da6e-fc3d-4c6b-9f83-63cc9f9447c8"
     },
     "wof:country":"TR",
     "wof:geomhash":"92562e4dfb8db992ed4a1f1204248044",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276899117,
-    "wof:lastmodified":1566583797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciosmanoglu",
     "wof:parent_id":1108709723,
     "wof:placetype":"locality",

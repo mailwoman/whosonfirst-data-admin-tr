@@ -26,6 +26,12 @@
     "lbl:bbox":"32.87083,38.38583,32.91083,38.42583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162284499793: \"5b692209-ebb1-4ad8-ba8b-33f3b07d4867\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323983
+        "gn:id":323983,
+        "ovtr:id":"5b692209-ebb1-4ad8-ba8b-33f3b07d4867"
     },
     "wof:country":"TR",
     "wof:geomhash":"8937b711f58766d7b63c8ba5f6a10f2c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310031147,
-    "wof:lastmodified":1566585698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alkincilar",
     "wof:parent_id":890463075,
     "wof:placetype":"locality",

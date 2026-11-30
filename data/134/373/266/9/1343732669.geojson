@@ -26,6 +26,12 @@
     "lbl:bbox":"31.87383,40.97532,31.91383,41.01532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633446939078: \"d09a5f23-f518-466e-a2d6-6cd0a423e373\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742684
+        "gn:id":742684,
+        "ovtr:id":"d09a5f23-f518-466e-a2d6-6cd0a423e373"
     },
     "wof:country":"TR",
     "wof:geomhash":"d4d7b53f817bc7b77cba45916bf24199",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343732669,
-    "wof:lastmodified":1566582801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koprubasi",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

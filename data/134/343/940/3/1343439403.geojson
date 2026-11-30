@@ -26,6 +26,12 @@
     "lbl:bbox":"28.16506,39.51968,28.20506,39.55968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348973609526: \"aa38335b-9eab-4f77-a5e8-09b42f281784\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319826
+        "gn:id":319826,
+        "ovtr:id":"aa38335b-9eab-4f77-a5e8-09b42f281784"
     },
     "wof:country":"TR",
     "wof:geomhash":"1d2aef11f77c21b2151bff1e86e42cf1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343439403,
-    "wof:lastmodified":1566582878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caldere",
     "wof:parent_id":1108709389,
     "wof:placetype":"locality",

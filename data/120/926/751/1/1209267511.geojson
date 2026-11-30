@@ -26,6 +26,12 @@
     "lbl:bbox":"27.58662,38.20012,27.62662,38.24012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932952072506: \"1f1807d7-c6b7-4de4-ad7c-e92d8cdcfdc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9888504
+        "gn:id":9888504,
+        "ovtr:id":"1f1807d7-c6b7-4de4-ad7c-e92d8cdcfdc1"
     },
     "wof:country":"TR",
     "wof:geomhash":"5dfc7e5fe00fb9d626cfbdd14d73168b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209267511,
-    "wof:lastmodified":1566584753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karahalili",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

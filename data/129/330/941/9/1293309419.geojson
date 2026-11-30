@@ -27,6 +27,12 @@
     "lbl:bbox":"42.27861,37.28556,42.31861,37.32556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132057327200: \"452f360c-ca70-4403-86ed-48bf757eb821\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311977
+        "gn:id":311977,
+        "ovtr:id":"452f360c-ca70-4403-86ed-48bf757eb821"
     },
     "wof:country":"TR",
     "wof:geomhash":"0a5783d1bfd739436c40cbcc0f0cb003",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293309419,
-    "wof:lastmodified":1566583055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holan",
     "wof:parent_id":890462509,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.76619,40.88767,33.80619,40.92767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451013869534: \"d6e8bfea-fc1c-4265-ae2e-6afdc48786d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749354
+        "gn:id":749354,
+        "ovtr:id":"d6e8bfea-fc1c-4265-ae2e-6afdc48786d3"
     },
     "wof:country":"TR",
     "wof:geomhash":"ec8ac9fba62aa2e8802261e875483e32",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293217233,
-    "wof:lastmodified":1566583650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Celtikbasi",
     "wof:parent_id":890461135,
     "wof:placetype":"locality",

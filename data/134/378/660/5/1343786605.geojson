@@ -26,6 +26,12 @@
     "lbl:bbox":"31.07182,41.02644,31.11182,41.06644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440176773373: \"5eb7b682-1cb7-4528-9bf9-82a5945aa423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140599
+        "gn:id":8140599,
+        "ovtr:id":"5eb7b682-1cb7-4528-9bf9-82a5945aa423"
     },
     "wof:country":"TR",
     "wof:geomhash":"0de97760b80c446e3cb53a06d0297630",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343786605,
-    "wof:lastmodified":1566582504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arabaci",
     "wof:parent_id":890461627,
     "wof:placetype":"locality",

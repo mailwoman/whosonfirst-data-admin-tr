@@ -26,6 +26,12 @@
     "lbl:bbox":"35.89197,39.74632,35.93197,39.78632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483557827509: \"4fcd8af5-dca8-410c-bd63-1318ee877086\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311752
+        "gn:id":311752,
+        "ovtr:id":"4fcd8af5-dca8-410c-bd63-1318ee877086"
     },
     "wof:country":"TR",
     "wof:geomhash":"b413526f2a35932eef268a2d8ce2bdb2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209939557,
-    "wof:lastmodified":1566584592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibrahimaga Ciftligi",
     "wof:parent_id":1108709255,
     "wof:placetype":"locality",

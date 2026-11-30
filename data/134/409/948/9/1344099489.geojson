@@ -26,6 +26,12 @@
     "lbl:bbox":"34.15234,41.46647,34.19234,41.50647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072886420513: \"d9a817f9-4a93-4921-8990-899b22b482c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737826
+        "gn:id":737826,
+        "ovtr:id":"d9a817f9-4a93-4921-8990-899b22b482c7"
     },
     "wof:country":"TR",
     "wof:geomhash":"c0a02f28367e196ffe926d1c7b51b7c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344099489,
-    "wof:lastmodified":1566582365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yazihamit",
     "wof:parent_id":1108709917,
     "wof:placetype":"locality",

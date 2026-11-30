@@ -26,6 +26,12 @@
     "lbl:bbox":"35.76644,41.05901,35.80644,41.09901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204630964670: \"c962d980-5e3d-463b-a786-786afaa557a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738918
+        "gn:id":738918,
+        "ovtr:id":"c962d980-5e3d-463b-a786-786afaa557a0"
     },
     "wof:country":"TR",
     "wof:geomhash":"d3a6580a9e05fe13990d7c408c49436a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293711977,
-    "wof:lastmodified":1566583316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tekke Koy",
     "wof:parent_id":890461859,
     "wof:placetype":"locality",

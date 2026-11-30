@@ -26,6 +26,12 @@
     "lbl:bbox":"31.02722,37.64833,31.06722,37.68833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547258192668: \"0a4360bb-04ea-4b15-88a6-51ed0d2bd1e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322689
+        "gn:id":322689,
+        "ovtr:id":"0a4360bb-04ea-4b15-88a6-51ed0d2bd1e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"911602dc73032ab52c7eefeccb6f277b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259925245,
-    "wof:lastmodified":1566587431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayvalipinar",
     "wof:parent_id":890463435,
     "wof:placetype":"locality",

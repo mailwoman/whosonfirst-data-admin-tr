@@ -26,6 +26,12 @@
     "lbl:bbox":"34.61177,40.44097,34.65177,40.48097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654247252092: \"a3b309a0-7a30-4d9a-bd84-5df0ce346d4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7745779
+        "gn:id":7745779,
+        "ovtr:id":"a3b309a0-7a30-4d9a-bd84-5df0ce346d4a"
     },
     "wof:country":"TR",
     "wof:geomhash":"f7250bb8d51991c853744dca9911c1ba",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209179105,
-    "wof:lastmodified":1566584765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskikaradana",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

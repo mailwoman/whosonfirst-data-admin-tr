@@ -27,6 +27,12 @@
     "lbl:bbox":"30.01333,40.66333,30.05333,40.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309750307394: \"b651d0ec-c93d-41a2-be80-07b9b99da220\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739900
+        "gn:id":739900,
+        "ovtr:id":"b651d0ec-c93d-41a2-be80-07b9b99da220"
     },
     "wof:country":"TR",
     "wof:geomhash":"fd0bd5ab36c94f8f7b8ab4fe3f4bbda1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309931377,
-    "wof:lastmodified":1566586130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sefkatiye",
     "wof:parent_id":1108709637,
     "wof:placetype":"locality",

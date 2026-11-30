@@ -26,6 +26,12 @@
     "lbl:bbox":"33.92236,39.96962,33.96236,40.00962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327506865269: \"3e6f8623-7e4e-4dd9-9908-ff552eb40b8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317011
+        "gn:id":317011,
+        "ovtr:id":"3e6f8623-7e4e-4dd9-9908-ff552eb40b8a"
     },
     "wof:country":"TR",
     "wof:geomhash":"4b93a3f360a3439ccf3b1ddc255b43b7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260004321,
-    "wof:lastmodified":1566585115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derekisla",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

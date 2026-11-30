@@ -26,6 +26,12 @@
     "lbl:bbox":"35.10878,41.82389,35.14878,41.86389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831776820177: \"631dbb4b-8b81-4707-8717-9b77d627e911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737906
+        "gn:id":737906,
+        "ovtr:id":"631dbb4b-8b81-4707-8717-9b77d627e911"
     },
     "wof:country":"TR",
     "wof:geomhash":"4c68253ceac806c166d24a4f8c7ed193",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293512529,
-    "wof:lastmodified":1566583474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaykil",
     "wof:parent_id":1108709517,
     "wof:placetype":"locality",

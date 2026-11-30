@@ -26,6 +26,12 @@
     "lbl:bbox":"26.52127,40.06905,26.56127,40.10905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667398067537: \"515e3442-c3c9-4bd2-87c9-c4c7d535c3f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740141
+        "gn:id":740141,
+        "ovtr:id":"515e3442-c3c9-4bd2-87c9-c4c7d535c3f3"
     },
     "wof:country":"TR",
     "wof:geomhash":"23013c4bc29535f8921a614181225e18",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343527759,
-    "wof:lastmodified":1566582263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saribeyli",
     "wof:parent_id":890462343,
     "wof:placetype":"locality",

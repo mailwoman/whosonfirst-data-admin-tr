@@ -26,6 +26,12 @@
     "lbl:bbox":"32.34667,38.74667,32.38667,38.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937544364583: \"98178999-86ae-466d-abe4-2513b2ceb831\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320785
+        "gn:id":320785,
+        "ovtr:id":"98178999-86ae-466d-abe4-2513b2ceb831"
     },
     "wof:country":"TR",
     "wof:geomhash":"e218d7da58cd99559139c897d4be136d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243389019,
-    "wof:lastmodified":1566586602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boyali",
     "wof:parent_id":890463179,
     "wof:placetype":"locality",

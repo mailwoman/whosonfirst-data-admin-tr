@@ -26,6 +26,12 @@
     "lbl:bbox":"35.17364,41.1477,35.21364,41.1877",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834090534570: \"f53fd33f-cb38-49dc-a061-fa41d99fffb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697836
+        "gn:id":7697836,
+        "ovtr:id":"f53fd33f-cb38-49dc-a061-fa41d99fffb6"
     },
     "wof:country":"TR",
     "wof:geomhash":"322bef38f391b052d93641d8bd6cac1f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310131391,
-    "wof:lastmodified":1566585444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habibfaki",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

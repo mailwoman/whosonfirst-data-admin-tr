@@ -26,6 +26,12 @@
     "lbl:bbox":"32.7053,41.8127,32.7453,41.8527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304568310595: \"ec49845e-99db-4535-94a4-9a473ea8ed96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028547
+        "gn:id":8028547,
+        "ovtr:id":"ec49845e-99db-4535-94a4-9a473ea8ed96"
     },
     "wof:country":"TR",
     "wof:geomhash":"8174738b495338b50c2b84e986f7a421",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360310881,
-    "wof:lastmodified":1566585856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacikoy",
     "wof:parent_id":1108709687,
     "wof:placetype":"locality",

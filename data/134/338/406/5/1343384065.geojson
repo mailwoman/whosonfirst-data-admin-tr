@@ -26,6 +26,12 @@
     "lbl:bbox":"32.08238,41.37777,32.12238,41.41777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870488017264: \"70e46300-29b1-46a2-ab23-4ace4829fa0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8041586
+        "gn:id":8041586,
+        "ovtr:id":"70e46300-29b1-46a2-ab23-4ace4829fa0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"171a681945435a380c63e6f89ca87070",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343384065,
-    "wof:lastmodified":1566582177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahatli",
     "wof:parent_id":890461695,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.74591,40.42013,30.78591,40.46013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170493743924: \"ca9e5b76-b0a3-41ef-a068-401a38620594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8183432
+        "gn:id":8183432,
+        "ovtr:id":"ca9e5b76-b0a3-41ef-a068-401a38620594"
     },
     "wof:country":"TR",
     "wof:geomhash":"e7a9d19d52618bcd2f93d89360190b2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343745119,
-    "wof:lastmodified":1566582823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulanik",
     "wof:parent_id":890461159,
     "wof:placetype":"locality",

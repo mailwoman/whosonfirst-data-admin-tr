@@ -26,6 +26,12 @@
     "lbl:bbox":"35.24963,39.86208,35.28963,39.90208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002270055711: \"8c469d1e-6451-4baf-a734-65e5d3f6c572\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312839
+        "gn:id":312839,
+        "ovtr:id":"8c469d1e-6451-4baf-a734-65e5d3f6c572"
     },
     "wof:country":"TR",
     "wof:geomhash":"d7e5530dfed14269487c0afddb5fc6a3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242703289,
-    "wof:lastmodified":1566587006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halilfakili",
     "wof:parent_id":890464289,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.80134,40.38116,34.84134,40.42116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602511103910: \"7f9b04f4-5103-4283-a5eb-64954037f118\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740039
+        "gn:id":740039,
+        "ovtr:id":"7f9b04f4-5103-4283-a5eb-64954037f118"
     },
     "wof:country":"TR",
     "wof:geomhash":"ef40246a4d5c8abf482c9b28028b0ac4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277141809,
-    "wof:lastmodified":1566583983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariseyh",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

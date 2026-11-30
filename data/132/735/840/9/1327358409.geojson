@@ -26,6 +26,12 @@
     "lbl:bbox":"37.43771,37.21023,37.47771,37.25023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507655006071: \"a211cf94-94b7-47f9-9087-4be5b2b16b14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309373
+        "gn:id":309373,
+        "ovtr:id":"a211cf94-94b7-47f9-9087-4be5b2b16b14"
     },
     "wof:country":"TR",
     "wof:geomhash":"9a888528b1a516b1616cd008b7422255",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327358409,
-    "wof:lastmodified":1566581902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karasakal",
     "wof:parent_id":890460767,
     "wof:placetype":"locality",

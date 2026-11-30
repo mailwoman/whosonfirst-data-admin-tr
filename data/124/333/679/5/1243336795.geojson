@@ -26,6 +26,12 @@
     "lbl:bbox":"31.79111,40.72349,31.83111,40.76349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522407347393: \"946c8ce5-6d73-437a-b0bf-fbe3b93f31f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8185186
+        "gn:id":8185186,
+        "ovtr:id":"946c8ce5-6d73-437a-b0bf-fbe3b93f31f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"dc9405fa2033291678a833d7a483fccf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243336795,
-    "wof:lastmodified":1566586976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirha",
     "wof:parent_id":890462577,
     "wof:placetype":"locality",

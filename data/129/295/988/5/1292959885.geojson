@@ -26,6 +26,12 @@
     "lbl:bbox":"29.35178,37.95131,29.39178,37.99131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506935245617: \"ba950fd1-fc7b-4b30-882e-e89ca0e5f899\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321770
+        "gn:id":321770,
+        "ovtr:id":"ba950fd1-fc7b-4b30-882e-e89ca0e5f899"
     },
     "wof:country":"TR",
     "wof:geomhash":"f073488927ffab850a858c2ecd134dd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292959885,
-    "wof:lastmodified":1566583199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayiralan",
     "wof:parent_id":1108710013,
     "wof:placetype":"locality",

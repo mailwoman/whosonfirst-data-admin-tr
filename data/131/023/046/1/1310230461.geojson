@@ -26,6 +26,12 @@
     "lbl:bbox":"32.69111,40.43208,32.73111,40.47208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041216135480: \"0684837e-8889-467f-b872-330f54b19bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743163
+        "gn:id":743163,
+        "ovtr:id":"0684837e-8889-467f-b872-330f54b19bfe"
     },
     "wof:country":"TR",
     "wof:geomhash":"3524848e4a9b651a7a206b28b1b17ec0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310230461,
-    "wof:lastmodified":1566585396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirkoy",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

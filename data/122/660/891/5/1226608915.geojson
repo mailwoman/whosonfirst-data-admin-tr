@@ -26,6 +26,12 @@
     "lbl:bbox":"28.94833,39.70844,28.98833,39.74844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125820734164: \"316c7a93-436b-426f-af22-5bc4bcbd445d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302636
+        "gn:id":302636,
+        "ovtr:id":"316c7a93-436b-426f-af22-5bc4bcbd445d"
     },
     "wof:country":"TR",
     "wof:geomhash":"61f969da88beec700072ddc73b5a78f0",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226608915,
-    "wof:lastmodified":1566587725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinar",
     "wof:parent_id":1108709409,
     "wof:placetype":"locality",

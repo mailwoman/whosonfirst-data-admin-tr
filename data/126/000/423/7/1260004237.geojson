@@ -26,6 +26,12 @@
     "lbl:bbox":"34.99701,39.55155,35.03701,39.59155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962700497102: \"5329e398-7f3d-46ac-a0fe-0c6c49106d55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301612
+        "gn:id":301612,
+        "ovtr:id":"5329e398-7f3d-46ac-a0fe-0c6c49106d55"
     },
     "wof:country":"TR",
     "wof:geomhash":"04353136b0724363fd1109f239b4f2ba",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260004237,
-    "wof:lastmodified":1566585100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarininoren",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

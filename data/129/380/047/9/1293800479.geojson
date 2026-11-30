@@ -26,6 +26,12 @@
     "lbl:bbox":"32.93352,40.25023,32.97352,40.29023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664734617607: \"fa272ba8-9cdb-4eb6-93f0-00da6f3f767f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737259
+        "gn:id":737259,
+        "ovtr:id":"fa272ba8-9cdb-4eb6-93f0-00da6f3f767f"
     },
     "wof:country":"TR",
     "wof:geomhash":"9add46b73c7822328f065b5cc547535a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293800479,
-    "wof:lastmodified":1566583599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariobruk",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.24667,38.34667,44.28667,38.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404294912112: \"8197fbf5-b141-4f86-81fb-98b7208a5401\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317538
+        "gn:id":317538,
+        "ovtr:id":"8197fbf5-b141-4f86-81fb-98b7208a5401"
     },
     "wof:country":"TR",
     "wof:geomhash":"e1bbca0fa481473ebfee6b9212887c76",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260311779,
-    "wof:lastmodified":1566585150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Davdana",
     "wof:parent_id":890460983,
     "wof:placetype":"locality",

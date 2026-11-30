@@ -26,6 +26,12 @@
     "lbl:bbox":"34.52254,39.98039,34.56254,40.02039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945249653927: \"461eb86e-69f4-43af-b941-24d807ae71d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296420
+        "gn:id":296420,
+        "ovtr:id":"461eb86e-69f4-43af-b941-24d807ae71d1"
     },
     "wof:country":"TR",
     "wof:geomhash":"b505fef78b3b13529b121e7f5bed2ab5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259658295,
-    "wof:lastmodified":1566587216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarifindikli",
     "wof:parent_id":890461405,
     "wof:placetype":"locality",

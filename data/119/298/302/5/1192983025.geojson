@@ -26,6 +26,12 @@
     "lbl:bbox":"29.1706,37.59,29.2106,37.63",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405690210825: \"8a5da2f0-c46d-482c-8b31-d188b13c3a10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301810
+        "gn:id":301810,
+        "ovtr:id":"8a5da2f0-c46d-482c-8b31-d188b13c3a10"
     },
     "wof:country":"TR",
     "wof:geomhash":"4cba705f4f39fdbd184241b79e4389ef",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1192983025,
-    "wof:lastmodified":1566585000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariabat",
     "wof:parent_id":890461955,
     "wof:placetype":"locality",

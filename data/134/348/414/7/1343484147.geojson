@@ -26,6 +26,12 @@
     "lbl:bbox":"36.68963,39.64109,36.72963,39.68109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293744929872: \"19af5a38-c2c0-477b-a882-c10bbc501741\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297692
+        "gn:id":297692,
+        "ovtr:id":"19af5a38-c2c0-477b-a882-c10bbc501741"
     },
     "wof:country":"TR",
     "wof:geomhash":"800c99012737db9da0334d185d687fde",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343484147,
-    "wof:lastmodified":1566582419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaramis",
     "wof:parent_id":890462707,
     "wof:placetype":"locality",

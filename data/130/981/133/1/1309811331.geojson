@@ -26,6 +26,12 @@
     "lbl:bbox":"37.83663,37.78418,37.87663,37.82418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773333307284: \"e64e04c6-f087-4485-be28-cf8f476343f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304511
+        "gn:id":304511,
+        "ovtr:id":"e64e04c6-f087-4485-be28-cf8f476343f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"85962fa27c0c1164efe4bc926cca2050",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309811331,
-    "wof:lastmodified":1566586178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meryemusagi",
     "wof:parent_id":1108709935,
     "wof:placetype":"locality",

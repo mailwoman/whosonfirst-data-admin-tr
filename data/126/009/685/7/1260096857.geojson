@@ -26,6 +26,12 @@
     "lbl:bbox":"35.42607,41.03039,35.46607,41.07039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691119433415: \"69a688ae-04f3-41c8-96dc-60ddfedd8231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747633
+        "gn:id":747633,
+        "ovtr:id":"69a688ae-04f3-41c8-96dc-60ddfedd8231"
     },
     "wof:country":"TR",
     "wof:geomhash":"f3281abcfa3eca58b570e26ce951b62b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260096857,
-    "wof:lastmodified":1566585124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elaldi",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

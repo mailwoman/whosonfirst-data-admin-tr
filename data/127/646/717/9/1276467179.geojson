@@ -26,6 +26,12 @@
     "lbl:bbox":"30.21588,40.74959,30.25588,40.78959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952325025930: \"b041b8bf-d3ac-425f-8e6d-4b4c75630c75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8383897
+        "gn:id":8383897,
+        "ovtr:id":"b041b8bf-d3ac-425f-8e6d-4b4c75630c75"
     },
     "wof:country":"TR",
     "wof:geomhash":"d4944414a3a111ec1aa4f676945d4b03",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276467179,
-    "wof:lastmodified":1566584153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esmeahmediye",
     "wof:parent_id":1108709637,
     "wof:placetype":"locality",

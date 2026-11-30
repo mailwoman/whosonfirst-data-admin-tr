@@ -26,6 +26,12 @@
     "lbl:bbox":"27.36371,39.26924,27.40371,39.30924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879719235457: \"d7eac0e4-d3d9-47d7-a801-0815fb21bc14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324108
+        "gn:id":324108,
+        "ovtr:id":"d7eac0e4-d3d9-47d7-a801-0815fb21bc14"
     },
     "wof:country":"TR",
     "wof:geomhash":"810a566ca02c6606f4c040b7bd45fbbc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226195381,
-    "wof:lastmodified":1566587608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alhatli",
     "wof:parent_id":890462839,
     "wof:placetype":"locality",

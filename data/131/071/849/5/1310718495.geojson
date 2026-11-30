@@ -26,6 +26,12 @@
     "lbl:bbox":"31.03931,40.90466,31.07931,40.94466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968222525144: \"a4dd6979-f3a6-4919-b194-24f343aec305\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140674
+        "gn:id":8140674,
+        "ovtr:id":"a4dd6979-f3a6-4919-b194-24f343aec305"
     },
     "wof:country":"TR",
     "wof:geomhash":"b0e4f2f660401bff147f61daf66988df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310718495,
-    "wof:lastmodified":1566585492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hisardere",
     "wof:parent_id":1108710065,
     "wof:placetype":"locality",

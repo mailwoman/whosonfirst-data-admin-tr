@@ -26,6 +26,12 @@
     "lbl:bbox":"33.65114,41.47491,33.69114,41.51491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889360826155: \"cefbe8a2-df92-4364-a71d-4db5572af2a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":746926,
+        "ovtr:id":"cefbe8a2-df92-4364-a71d-4db5572af2a7",
         "wk:page":"Kasaba%C3%B6rencik%2C_Kastamonu"
     },
     "wof:country":"TR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1293341743,
-    "wof:lastmodified":1566583508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasabaorencik",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.1006,37.78207,28.1406,37.82207",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167741921749: \"431b748f-1d6e-4a1e-89d3-114d3d4f9a65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312724
+        "gn:id":312724,
+        "ovtr:id":"431b748f-1d6e-4a1e-89d3-114d3d4f9a65"
     },
     "wof:country":"TR",
     "wof:geomhash":"f03c3686f340d4865c43ea364273b907",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292990023,
-    "wof:lastmodified":1566583557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamzebali",
     "wof:parent_id":1108709993,
     "wof:placetype":"locality",

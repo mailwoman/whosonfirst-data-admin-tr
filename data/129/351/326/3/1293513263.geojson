@@ -26,6 +26,12 @@
     "lbl:bbox":"32.8725,40.11969,32.9125,40.15969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491215250020: \"690fbc55-20f3-4dfb-861a-ad788f055053\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743939
+        "gn:id":743939,
+        "ovtr:id":"690fbc55-20f3-4dfb-861a-ad788f055053"
     },
     "wof:country":"TR",
     "wof:geomhash":"6fe359cbf43f93ecdba9e7b2c85b12a8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293513263,
-    "wof:lastmodified":1566583479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karsiyaka",
     "wof:parent_id":1108709825,
     "wof:placetype":"locality",

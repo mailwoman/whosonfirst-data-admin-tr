@@ -26,6 +26,12 @@
     "lbl:bbox":"31.42618,41.09269,31.46618,41.13269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661870896336: \"ab31e333-43b7-4c48-ab6d-8e68fbabca56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8042684
+        "gn:id":8042684,
+        "ovtr:id":"ab31e333-43b7-4c48-ab6d-8e68fbabca56"
     },
     "wof:country":"TR",
     "wof:geomhash":"6afdee188e46689769adecbb26e233c3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259599735,
-    "wof:lastmodified":1566587441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanli",
     "wof:parent_id":890461687,
     "wof:placetype":"locality",

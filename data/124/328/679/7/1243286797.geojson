@@ -26,6 +26,12 @@
     "lbl:bbox":"32.48646,40.96041,32.52646,41.00041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872518125613: \"0fdecd2c-e795-40f0-b033-cd350de9e4f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745750
+        "gn:id":745750,
+        "ovtr:id":"0fdecd2c-e795-40f0-b033-cd350de9e4f5"
     },
     "wof:country":"TR",
     "wof:geomhash":"604950efd08c53c73383df28425376a3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243286797,
-    "wof:lastmodified":1566587155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasli",
     "wof:parent_id":890462325,
     "wof:placetype":"locality",

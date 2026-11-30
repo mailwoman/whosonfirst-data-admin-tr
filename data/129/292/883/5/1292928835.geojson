@@ -26,6 +26,12 @@
     "lbl:bbox":"32.34667,40.33293,32.38667,40.37293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262451340239: \"ac5f6fba-e4f8-4af3-a3aa-357939467069\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751739
+        "gn:id":751739,
+        "ovtr:id":"ac5f6fba-e4f8-4af3-a3aa-357939467069"
     },
     "wof:country":"TR",
     "wof:geomhash":"37f8bda4e61625ed54685a40337709a6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292928835,
-    "wof:lastmodified":1566583180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagihuyuk",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.86495,39.37737,31.90495,39.41737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809102462255: \"d6bcfede-6793-4755-bf23-f1d578930302\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8238267
+        "gn:id":8238267,
+        "ovtr:id":"d6bcfede-6793-4755-bf23-f1d578930302"
     },
     "wof:country":"TR",
     "wof:geomhash":"23571a7d62b6a56d2628f109620d0923",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226489935,
-    "wof:lastmodified":1566588020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurtler Yaylasi",
     "wof:parent_id":1108709539,
     "wof:placetype":"locality",

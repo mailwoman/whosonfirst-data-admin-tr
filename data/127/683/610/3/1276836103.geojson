@@ -26,6 +26,12 @@
     "lbl:bbox":"27.12134,40.18394,27.16134,40.22394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146113269330: \"d0621a7a-caa3-4003-9500-d7fcd0f68a05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740132
+        "gn:id":740132,
+        "ovtr:id":"d0621a7a-caa3-4003-9500-d7fcd0f68a05"
     },
     "wof:country":"TR",
     "wof:geomhash":"bd8fcff1e9c9d8a4fce3ab59372287ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276836103,
-    "wof:lastmodified":1566584173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarica",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

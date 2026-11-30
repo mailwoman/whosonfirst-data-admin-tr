@@ -26,6 +26,12 @@
     "lbl:bbox":"34.99667,41.36333,35.03667,41.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634797774588: \"6025b8be-142a-4860-afca-8c3d08f49bac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741152
+        "gn:id":741152,
+        "ovtr:id":"6025b8be-142a-4860-afca-8c3d08f49bac"
     },
     "wof:country":"TR",
     "wof:geomhash":"0a3b73f8b5b1b86d6ffefb7c6996b96d",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209122789,
-    "wof:lastmodified":1566584463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olukbasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

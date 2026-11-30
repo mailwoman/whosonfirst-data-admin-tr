@@ -26,6 +26,12 @@
     "lbl:bbox":"29.39982,38.03475,29.43982,38.07475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027253304533: \"ffcf8a8c-57b8-4a5a-9243-dcf02d3ad4bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296231
+        "gn:id":296231,
+        "ovtr:id":"ffcf8a8c-57b8-4a5a-9243-dcf02d3ad4bc"
     },
     "wof:country":"TR",
     "wof:geomhash":"764ae6335882f40a6c61c5a2a7e319ed",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293563273,
-    "wof:lastmodified":1566583455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariseyit",
     "wof:parent_id":1108710013,
     "wof:placetype":"locality",

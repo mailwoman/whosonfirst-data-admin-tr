@@ -26,6 +26,12 @@
     "lbl:bbox":"27.26343,37.0241,27.30343,37.0641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152188718038: \"c29e20a2-9bad-4475-82e6-cd98aed21ce6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7798656
+        "gn:id":7798656,
+        "ovtr:id":"c29e20a2-9bad-4475-82e6-cd98aed21ce6"
     },
     "wof:country":"TR",
     "wof:geomhash":"183203e796421f42d5f40cd988b34412",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259896469,
-    "wof:lastmodified":1566587540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derekoey",
     "wof:parent_id":890462453,
     "wof:placetype":"locality",

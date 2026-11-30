@@ -26,6 +26,12 @@
     "lbl:bbox":"27.11797,40.02457,27.15797,40.06457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695037840803: \"4710cf63-50d0-4eca-9fe2-aa3bfad56d0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748939
+        "gn:id":748939,
+        "ovtr:id":"4710cf63-50d0-4eca-9fe2-aa3bfad56d0a"
     },
     "wof:country":"TR",
     "wof:geomhash":"1190b0feb7590f6f5a509662a3f08ebb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276943755,
-    "wof:lastmodified":1566583858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comakli",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

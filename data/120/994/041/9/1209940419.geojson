@@ -26,6 +26,12 @@
     "lbl:bbox":"32.65588,40.1595,32.69588,40.1995",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319199668930: \"486770e4-5795-428e-adec-77af960da4fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6686906
+        "gn:id":6686906,
+        "ovtr:id":"486770e4-5795-428e-adec-77af960da4fb"
     },
     "wof:country":"TR",
     "wof:geomhash":"2d592b3869110b9ccab71214682d51d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209940419,
-    "wof:lastmodified":1566584622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumpinar",
     "wof:parent_id":890462185,
     "wof:placetype":"locality",

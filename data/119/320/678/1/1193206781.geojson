@@ -26,6 +26,12 @@
     "lbl:bbox":"33.92546,41.93653,33.96546,41.97653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731639835042: \"b49a943f-181a-45fd-b389-94e3c2689a7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8022035
+        "gn:id":8022035,
+        "ovtr:id":"b49a943f-181a-45fd-b389-94e3c2689a7e"
     },
     "wof:country":"TR",
     "wof:geomhash":"4d4d97573927b94762e60c2e9ca8dc07",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193206781,
-    "wof:lastmodified":1566585015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inceyazi",
     "wof:parent_id":1108709399,
     "wof:placetype":"locality",

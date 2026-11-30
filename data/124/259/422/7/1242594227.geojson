@@ -26,6 +26,12 @@
     "lbl:bbox":"31.154,41.03285,31.194,41.07285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757062984899: \"d26837f9-69df-47d4-bc66-0fbe10675242\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740923
+        "gn:id":740923,
+        "ovtr:id":"d26837f9-69df-47d4-bc66-0fbe10675242"
     },
     "wof:country":"TR",
     "wof:geomhash":"31dd79e8fc34f0f668e5a657191a1449",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242594227,
-    "wof:lastmodified":1566586777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakili",
     "wof:parent_id":890461627,
     "wof:placetype":"locality",

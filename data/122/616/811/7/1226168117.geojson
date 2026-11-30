@@ -26,6 +26,12 @@
     "lbl:bbox":"34.9043,41.83993,34.9443,41.87993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422072963527: \"81b86e22-bbca-4b21-8d2d-b50a5c487a44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739466
+        "gn:id":739466,
+        "ovtr:id":"81b86e22-bbca-4b21-8d2d-b50a5c487a44"
     },
     "wof:country":"TR",
     "wof:geomhash":"26c86cad32399185338684c575ed71c0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226168117,
-    "wof:lastmodified":1566587666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sogucali",
     "wof:parent_id":890461313,
     "wof:placetype":"locality",

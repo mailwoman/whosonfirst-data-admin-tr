@@ -26,6 +26,12 @@
     "lbl:bbox":"27.1593,40.3174,27.1993,40.3574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778507537383: \"3f93ebdf-a801-44c2-af12-1dce1ba7dcdb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746111
+        "gn:id":746111,
+        "ovtr:id":"3f93ebdf-a801-44c2-af12-1dce1ba7dcdb"
     },
     "wof:country":"TR",
     "wof:geomhash":"0667f17b354d374ab9cfa5224ebb2289",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209277673,
-    "wof:lastmodified":1566584701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihuseyinyaylasi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

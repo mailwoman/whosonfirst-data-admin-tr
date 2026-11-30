@@ -26,6 +26,12 @@
     "lbl:bbox":"33.59654,41.93204,33.63654,41.97204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233448624511: \"423ed48c-ff00-47e8-bce6-c17039bf2311\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8025313
+        "gn:id":8025313,
+        "ovtr:id":"423ed48c-ff00-47e8-bce6-c17039bf2311"
     },
     "wof:country":"TR",
     "wof:geomhash":"4dfeef253ad6a2c3cd417a5abe526dd7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225895849,
-    "wof:lastmodified":1566587830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayaelmasi",
     "wof:parent_id":890461659,
     "wof:placetype":"locality",

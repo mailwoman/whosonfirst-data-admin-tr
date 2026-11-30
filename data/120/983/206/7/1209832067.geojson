@@ -26,6 +26,12 @@
     "lbl:bbox":"35.95523,37.35056,35.99523,37.39056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524186346400: \"daedd230-7a47-4e4c-bb5f-eb1c0222e3f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639113
+        "gn:id":7639113,
+        "ovtr:id":"daedd230-7a47-4e4c-bb5f-eb1c0222e3f6"
     },
     "wof:country":"TR",
     "wof:geomhash":"f598c93d9354c457c32cf0df93afa870",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209832067,
-    "wof:lastmodified":1566584421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hardallik",
     "wof:parent_id":890461013,
     "wof:placetype":"locality",

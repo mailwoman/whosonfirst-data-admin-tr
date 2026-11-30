@@ -27,6 +27,12 @@
     "lbl:bbox":"37.16778,36.7675,37.20778,36.8075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399096511112: \"f39a653c-b73f-43f4-bbd6-2113cc684304\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":437413
+        "gn:id":437413,
+        "ovtr:id":"f39a653c-b73f-43f4-bbd6-2113cc684304"
     },
     "wof:country":"TR",
     "wof:geomhash":"9e34610a9978997494f4035d550dcdcb",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209640107,
-    "wof:lastmodified":1566584387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hizorlar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

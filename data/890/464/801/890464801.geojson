@@ -16,6 +16,12 @@
     "lbl:bbox":"40.12028,36.895,40.16028,36.935",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279574411613: \"82ac4949-9c40-4601-bccd-56cac80f08f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":296435,
+        "ovtr:id":"82ac4949-9c40-4601-bccd-56cac80f08f8",
         "qs_pg:id":547165
     },
     "wof:country":"TR",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890464801,
-    "wof:lastmodified":1566586317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukar\u0131doruklu",
     "wof:parent_id":1108709413,
     "wof:placetype":"locality",

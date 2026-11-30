@@ -26,6 +26,12 @@
     "lbl:bbox":"33.07281,41.51034,33.11281,41.55034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467705848531: \"3cd7b489-76cc-4e3b-9f96-36018cbee1d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745902
+        "gn:id":745902,
+        "ovtr:id":"3cd7b489-76cc-4e3b-9f96-36018cbee1d7"
     },
     "wof:country":"TR",
     "wof:geomhash":"8b40af75ff6626477d7a7f4f52dd507d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209858519,
-    "wof:lastmodified":1566584512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiaktas",
     "wof:parent_id":890463239,
     "wof:placetype":"locality",

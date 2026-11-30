@@ -26,6 +26,12 @@
     "lbl:bbox":"32.06333,38.11333,32.10333,38.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218298544109: \"44a09e37-bc81-4134-8b65-225d5a005f42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321459
+        "gn:id":321459,
+        "ovtr:id":"44a09e37-bc81-4134-8b65-225d5a005f42"
     },
     "wof:country":"TR",
     "wof:geomhash":"f1a120952e4ffe19e3823353e45bdf8d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259406521,
-    "wof:lastmodified":1566587362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berakmuslu",
     "wof:parent_id":1108709599,
     "wof:placetype":"locality",

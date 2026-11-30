@@ -26,6 +26,12 @@
     "lbl:bbox":"33.20434,41.68082,33.24434,41.72082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250242546370: \"2ada243d-77f2-4bd7-9615-b9d84d8ab6dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743146
+        "gn:id":743146,
+        "ovtr:id":"2ada243d-77f2-4bd7-9615-b9d84d8ab6dc"
     },
     "wof:country":"TR",
     "wof:geomhash":"f09778e4eb38e5d2da0a9c178295e8bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209854323,
-    "wof:lastmodified":1566584513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirmaci",
     "wof:parent_id":890460195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.49927,38.94835,27.53927,38.98835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438823454412: \"cb0eea08-49a0-4d09-a327-56c44a42ec3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323753
+        "gn:id":323753,
+        "ovtr:id":"cb0eea08-49a0-4d09-a327-56c44a42ec3d"
     },
     "wof:country":"TR",
     "wof:geomhash":"80ad4d77ee969810f48d06db6ecbc57a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276899079,
-    "wof:lastmodified":1566583771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arabacibozkoy",
     "wof:parent_id":890461947,
     "wof:placetype":"locality",

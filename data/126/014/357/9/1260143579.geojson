@@ -26,6 +26,12 @@
     "lbl:bbox":"26.15875,39.54041,26.19875,39.58041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755200107605: \"64afd18f-0197-40f9-9f9f-07e46d389d13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503222
+        "gn:id":7503222,
+        "ovtr:id":"64afd18f-0197-40f9-9f9f-07e46d389d13"
     },
     "wof:country":"TR",
     "wof:geomhash":"145cfdd1e4d985dd5548bab7bb9f835f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260143579,
-    "wof:lastmodified":1566585085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasagil",
     "wof:parent_id":890463243,
     "wof:placetype":"locality",

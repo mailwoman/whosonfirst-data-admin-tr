@@ -26,6 +26,12 @@
     "lbl:bbox":"35.62601,40.7397,35.66601,40.7797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880546479669: \"93b1040d-68ef-4b17-98e6-76977b6ea393\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751440
+        "gn:id":751440,
+        "ovtr:id":"93b1040d-68ef-4b17-98e6-76977b6ea393"
     },
     "wof:country":"TR",
     "wof:geomhash":"862caf533d74d347dc9f87ccb53b2456",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260383981,
-    "wof:lastmodified":1566585094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayranci",
     "wof:parent_id":890464247,
     "wof:placetype":"locality",

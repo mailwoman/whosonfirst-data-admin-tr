@@ -26,6 +26,12 @@
     "lbl:bbox":"40.91184,38.08254,40.95184,38.12254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135983783242: \"804aae36-0abf-4292-81f4-3243e062a132\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301652
+        "gn:id":301652,
+        "ovtr:id":"804aae36-0abf-4292-81f4-3243e062a132"
     },
     "wof:country":"TR",
     "wof:geomhash":"29bdc38c49521811cf075d86bb09b372",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242635903,
-    "wof:lastmodified":1566587076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayatli",
     "wof:parent_id":1108709881,
     "wof:placetype":"locality",

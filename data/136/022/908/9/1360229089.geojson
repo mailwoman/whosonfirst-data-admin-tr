@@ -26,6 +26,12 @@
     "lbl:bbox":"27.29218,39.30187,27.33218,39.34187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511856114562: \"2dd0a053-2394-499e-adb5-6b8ac9115f16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9888103
+        "gn:id":9888103,
+        "ovtr:id":"2dd0a053-2394-499e-adb5-6b8ac9115f16"
     },
     "wof:country":"TR",
     "wof:geomhash":"2f94e91f80ef0f34b967d45495eaf191",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360229089,
-    "wof:lastmodified":1566585830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaltranci",
     "wof:parent_id":890462839,
     "wof:placetype":"locality",

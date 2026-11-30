@@ -26,6 +26,12 @@
     "lbl:bbox":"28.50861,38.50333,28.54861,38.54333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758678194690: \"7fd9dea2-d604-4a8f-a246-0f70e59d5ed1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315306
+        "gn:id":315306,
+        "ovtr:id":"7fd9dea2-d604-4a8f-a246-0f70e59d5ed1"
     },
     "wof:country":"TR",
     "wof:geomhash":"4fcb6aa20050c21e122ba84206072c67",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209939483,
-    "wof:lastmodified":1566584598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esenyazi",
     "wof:parent_id":1108709679,
     "wof:placetype":"locality",

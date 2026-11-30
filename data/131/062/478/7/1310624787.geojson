@@ -26,6 +26,12 @@
     "lbl:bbox":"33.31359,39.64667,33.35359,39.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047125027562: \"ba8a46d2-455c-429b-ab95-b14ad24c16a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8535836
+        "gn:id":8535836,
+        "ovtr:id":"ba8a46d2-455c-429b-ab95-b14ad24c16a3"
     },
     "wof:country":"TR",
     "wof:geomhash":"71a66b4f08dea142886ba17244a58d5c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310624787,
-    "wof:lastmodified":1566585515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuk Sarikaya",
     "wof:parent_id":890462829,
     "wof:placetype":"locality",

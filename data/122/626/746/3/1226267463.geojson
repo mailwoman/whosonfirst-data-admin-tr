@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24528,38.3,32.28528,38.34",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801872993105: \"d5c6023a-f9fc-4fa1-a682-c0698805f96a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311023
+        "gn:id":311023,
+        "ovtr:id":"d5c6023a-f9fc-4fa1-a682-c0698805f96a"
     },
     "wof:country":"TR",
     "wof:geomhash":"e89d36a56fdf5e542820e96a5cbb71b5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226267463,
-    "wof:lastmodified":1566587619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabacali",
     "wof:parent_id":890464137,
     "wof:placetype":"locality",

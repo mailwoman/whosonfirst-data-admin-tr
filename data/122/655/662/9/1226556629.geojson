@@ -26,6 +26,12 @@
     "lbl:bbox":"35.06752,38.00185,35.10752,38.04185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246192231494: \"d7e5df97-95bd-401c-b06b-b9a6de796645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306911
+        "gn:id":306911,
+        "ovtr:id":"d7e5df97-95bd-401c-b06b-b9a6de796645"
     },
     "wof:country":"TR",
     "wof:geomhash":"48d90a3ffd917474507fff5d66d2de1b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226556629,
-    "wof:lastmodified":1566588032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocapinar",
     "wof:parent_id":890462451,
     "wof:placetype":"locality",

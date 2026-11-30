@@ -26,6 +26,12 @@
     "lbl:bbox":"33.88667,39.80509,33.92667,39.84509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418542660470: \"9016e43b-edd3-464d-9d11-55b3edafaf89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,7 +94,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319260
+        "gn:id":319260,
+        "ovtr:id":"9016e43b-edd3-464d-9d11-55b3edafaf89"
     },
     "wof:country":"TR",
     "wof:geomhash":"28a57609f55ef9932cd31b421a5ab9f6",
@@ -102,7 +109,7 @@
         }
     ],
     "wof:id":1326546759,
-    "wof:lastmodified":1566582074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karakoyunlu",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.0682,40.40947,31.1082,40.44947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461743953982: \"802c8a49-22fa-4ff8-be92-71cb875db34c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743944
+        "gn:id":743944,
+        "ovtr:id":"802c8a49-22fa-4ff8-be92-71cb875db34c"
     },
     "wof:country":"TR",
     "wof:geomhash":"a67b2040ed728072f8f0769560213d63",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226425495,
-    "wof:lastmodified":1566587640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karsikoy",
     "wof:parent_id":890463475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.74604,40.29667,31.78604,40.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890046594065: \"c42fabff-f5e5-4632-a566-75fcdb6f6dd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751746
+        "gn:id":751746,
+        "ovtr:id":"c42fabff-f5e5-4632-a566-75fcdb6f6dd0"
     },
     "wof:country":"TR",
     "wof:geomhash":"b3800b956e85fc4a49dc52451d5d07b7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327448057,
-    "wof:lastmodified":1566582094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiguney",
     "wof:parent_id":890461619,
     "wof:placetype":"locality",

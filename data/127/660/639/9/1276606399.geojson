@@ -26,6 +26,12 @@
     "lbl:bbox":"27.22613,39.25444,27.26613,39.29444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058837473174: \"e2fa9d3a-c975-4c09-b995-4b9d7c807938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302591
+        "gn:id":302591,
+        "ovtr:id":"e2fa9d3a-c975-4c09-b995-4b9d7c807938"
     },
     "wof:country":"TR",
     "wof:geomhash":"5bb0064b892a2540a645680ad91f5590",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276606399,
-    "wof:lastmodified":1566583862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pireveliler",
     "wof:parent_id":890462839,
     "wof:placetype":"locality",

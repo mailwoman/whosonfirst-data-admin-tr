@@ -26,6 +26,12 @@
     "lbl:bbox":"33.09099,41.53648,33.13099,41.57648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220202781726: \"2c5a31cb-c5ed-4137-9c69-df2dbba73b05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748689
+        "gn:id":748689,
+        "ovtr:id":"2c5a31cb-c5ed-4137-9c69-df2dbba73b05"
     },
     "wof:country":"TR",
     "wof:geomhash":"821dba3b75ba50d36d848da21e44f220",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309757575,
-    "wof:lastmodified":1566586183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutlugedik",
     "wof:parent_id":890463239,
     "wof:placetype":"locality",

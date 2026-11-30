@@ -26,6 +26,12 @@
     "lbl:bbox":"28.70389,38.59194,28.74389,38.63194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725242511137: \"55c73673-aeda-4e5a-8ff5-14675c42cfd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310683
+        "gn:id":310683,
+        "ovtr:id":"55c73673-aeda-4e5a-8ff5-14675c42cfd9"
     },
     "wof:country":"TR",
     "wof:geomhash":"fd2d4b82398ff618649fb1664b723f97",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293226237,
-    "wof:lastmodified":1566583374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalinharman",
     "wof:parent_id":1108709679,
     "wof:placetype":"locality",

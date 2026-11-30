@@ -26,6 +26,12 @@
     "lbl:bbox":"37.12465,40.93398,37.16465,40.97398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935355717190: \"194d7c9b-08f9-4746-80f1-eb3a01bc4557\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737678
+        "gn:id":737678,
+        "ovtr:id":"194d7c9b-08f9-4746-80f1-eb3a01bc4557"
     },
     "wof:country":"TR",
     "wof:geomhash":"eadc57e54410746418ead5aaedcc75c0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360010333,
-    "wof:lastmodified":1566585892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenikizilcakese",
     "wof:parent_id":890463343,
     "wof:placetype":"locality",

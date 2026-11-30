@@ -26,6 +26,12 @@
     "lbl:bbox":"35.87806,39.20646,35.91806,39.24646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735087366701: \"94ac3bee-d184-490f-8f7a-0bfe8cf5450f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":316002
+        "gn:id":316002,
+        "ovtr:id":"94ac3bee-d184-490f-8f7a-0bfe8cf5450f"
     },
     "wof:country":"TR",
     "wof:geomhash":"b74fe57b11899ad85c894db3462e685d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343599871,
-    "wof:lastmodified":1566582534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ebulhayir",
     "wof:parent_id":890462081,
     "wof:placetype":"locality",

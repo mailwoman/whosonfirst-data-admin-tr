@@ -26,6 +26,12 @@
     "lbl:bbox":"32.30081,40.79056,32.34081,40.83056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313494412489: \"5cdc02dd-5b84-4168-8b8a-854a2e97e748\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195569
+        "gn:id":8195569,
+        "ovtr:id":"5cdc02dd-5b84-4168-8b8a-854a2e97e748"
     },
     "wof:country":"TR",
     "wof:geomhash":"5677095d022fcf48125bb2d35fe634e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343431397,
-    "wof:lastmodified":1566582878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Afsartarakci",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

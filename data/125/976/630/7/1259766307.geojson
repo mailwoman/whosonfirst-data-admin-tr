@@ -26,6 +26,12 @@
     "lbl:bbox":"32.11902,40.89181,32.15902,40.93181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061532165820: \"82883bcb-95f9-4c92-802b-cc08f253be6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8196057
+        "gn:id":8196057,
+        "ovtr:id":"82883bcb-95f9-4c92-802b-cc08f253be6b"
     },
     "wof:country":"TR",
     "wof:geomhash":"d8f2d645d8bde2a1ee57e81d0862ad25",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259766307,
-    "wof:lastmodified":1566587383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nazirlar",
     "wof:parent_id":890464291,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.95861,38.06972,29.99861,38.10972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061384579030: \"2120d961-23de-449c-af82-d63bf2f7fcd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322030
+        "gn:id":322030,
+        "ovtr:id":"2120d961-23de-449c-af82-d63bf2f7fcd2"
     },
     "wof:country":"TR",
     "wof:geomhash":"406c018961b5ff7002416401fadabbbb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260086529,
-    "wof:lastmodified":1566585166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barakli",
     "wof:parent_id":890460145,
     "wof:placetype":"locality",

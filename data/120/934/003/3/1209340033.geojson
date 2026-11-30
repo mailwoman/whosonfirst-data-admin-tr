@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59361,37.10333,35.63361,37.14333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345687233976: \"dc52a2d1-1db3-4457-8c3d-75e6b8d2d9b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322955
+        "gn:id":322955,
+        "ovtr:id":"dc52a2d1-1db3-4457-8c3d-75e6b8d2d9b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"7ee4f4d3992d5ce00218cd9dab3eb0e9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209340033,
-    "wof:lastmodified":1566584669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avcilar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

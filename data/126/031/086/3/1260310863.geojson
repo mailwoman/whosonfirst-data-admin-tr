@@ -26,6 +26,12 @@
     "lbl:bbox":"38.03539,39.79045,38.07539,39.83045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753671304284: \"f16381b4-a788-43a1-9047-45bda03a4865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307079
+        "gn:id":307079,
+        "ovtr:id":"f16381b4-a788-43a1-9047-45bda03a4865"
     },
     "wof:country":"TR",
     "wof:geomhash":"a4795e269ec6a7dec6b41b316c9524f9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260310863,
-    "wof:lastmodified":1566585147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiziltepe",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

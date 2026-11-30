@@ -26,6 +26,12 @@
     "lbl:bbox":"26.43403,40.06596,26.47403,40.10596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698462401968: \"344997c4-5087-459b-8aef-24e612370da6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503209
+        "gn:id":7503209,
+        "ovtr:id":"344997c4-5087-459b-8aef-24e612370da6"
     },
     "wof:country":"TR",
     "wof:geomhash":"7a15423b81a307ac69aeeceb39707e48",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1192981839,
-    "wof:lastmodified":1566585001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagilar",
     "wof:parent_id":890462343,
     "wof:placetype":"locality",

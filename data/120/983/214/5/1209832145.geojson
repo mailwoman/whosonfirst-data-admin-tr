@@ -26,6 +26,12 @@
     "lbl:bbox":"36.10969,40.89567,36.14969,40.93567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778826162535: \"69d24d31-d03b-41d6-a28b-e672526f44f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748770
+        "gn:id":748770,
+        "ovtr:id":"69d24d31-d03b-41d6-a28b-e672526f44f9"
     },
     "wof:country":"TR",
     "wof:geomhash":"ca22dc89e6f0d8050ed108d22b596f03",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209832145,
-    "wof:lastmodified":1566584419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukalan",
     "wof:parent_id":890464145,
     "wof:placetype":"locality",

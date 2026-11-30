@@ -26,6 +26,12 @@
     "lbl:bbox":"27.58941,38.32,27.62941,38.36",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278526379169: \"55dbf6b5-9f2e-4144-a05f-e8ce65781bb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9888523
+        "gn:id":9888523,
+        "ovtr:id":"55dbf6b5-9f2e-4144-a05f-e8ce65781bb7"
     },
     "wof:country":"TR",
     "wof:geomhash":"4189838b8dc8abc06d4de3c329914987",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226802275,
-    "wof:lastmodified":1566587642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeni Kurudere",
     "wof:parent_id":890464235,
     "wof:placetype":"locality",

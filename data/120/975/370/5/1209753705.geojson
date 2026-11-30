@@ -26,6 +26,12 @@
     "lbl:bbox":"34.28343,39.1523,34.32343,39.1923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260472094459: \"fe11a83c-a6b4-4ec5-ba3f-ef57ba75deae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317721
+        "gn:id":317721,
+        "ovtr:id":"fe11a83c-a6b4-4ec5-ba3f-ef57ba75deae"
     },
     "wof:country":"TR",
     "wof:geomhash":"a850140b0cd4d078bf7d64ae9b40206d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209753705,
-    "wof:lastmodified":1566584811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalakci",
     "wof:parent_id":890460229,
     "wof:placetype":"locality",

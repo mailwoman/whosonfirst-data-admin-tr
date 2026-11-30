@@ -26,6 +26,12 @@
     "lbl:bbox":"33.56115,41.33708,33.60115,41.37708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318535379638: \"3760ad07-8f67-47cd-a914-72bac9aed74c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752723
+        "gn:id":752723,
+        "ovtr:id":"3760ad07-8f67-47cd-a914-72bac9aed74c"
     },
     "wof:country":"TR",
     "wof:geomhash":"886473cf0c361b3c0637009ab2683ebc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193216817,
-    "wof:lastmodified":1566585062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahlatcik",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

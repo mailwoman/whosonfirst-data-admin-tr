@@ -26,6 +26,12 @@
     "lbl:bbox":"31.001,39.16155,31.041,39.20155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286773126124: \"1612c100-9856-4307-a6d4-981515246bef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301697
+        "gn:id":301697,
+        "ovtr:id":"1612c100-9856-4307-a6d4-981515246bef"
     },
     "wof:country":"TR",
     "wof:geomhash":"4a33cd7155b414acc0516a9d08f75f95",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309953407,
-    "wof:lastmodified":1566586103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarikavak",
     "wof:parent_id":890464417,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.27168,38.65301,27.31168,38.69301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178832311946: \"950d1d43-1e30-4996-86c2-78e7a89ece76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297993
+        "gn:id":297993,
+        "ovtr:id":"950d1d43-1e30-4996-86c2-78e7a89ece76"
     },
     "wof:country":"TR",
     "wof:geomhash":"cc0ccc365f09b9379b52b0c806dc843a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259405745,
-    "wof:lastmodified":1566587359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagcilar",
     "wof:parent_id":890463535,
     "wof:placetype":"locality",

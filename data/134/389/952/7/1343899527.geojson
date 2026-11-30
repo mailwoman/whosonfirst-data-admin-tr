@@ -26,6 +26,12 @@
     "lbl:bbox":"33.3676,36.64471,33.4076,36.68471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485603212902: \"ed715ec4-34ac-418b-9925-a91cc9e10f49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315033
+        "gn:id":315033,
+        "ovtr:id":"ed715ec4-34ac-418b-9925-a91cc9e10f49"
     },
     "wof:country":"TR",
     "wof:geomhash":"b7c4a037ac3d5e227303814a52bba9c4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343899527,
-    "wof:lastmodified":1566582793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakirca",
     "wof:parent_id":890464447,
     "wof:placetype":"locality",

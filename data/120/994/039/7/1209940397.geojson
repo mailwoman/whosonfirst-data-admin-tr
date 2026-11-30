@@ -26,6 +26,12 @@
     "lbl:bbox":"31.14567,40.1715,31.18567,40.2115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641013620849: \"c7ec17bf-791f-4e3a-8679-c4eb561ee7a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7927825
+        "gn:id":7927825,
+        "ovtr:id":"c7ec17bf-791f-4e3a-8679-c4eb561ee7a1"
     },
     "wof:country":"TR",
     "wof:geomhash":"c79203c6f5eb49caaca4301875ae5fb2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209940397,
-    "wof:lastmodified":1566584626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meyilhacilar",
     "wof:parent_id":890464031,
     "wof:placetype":"locality",

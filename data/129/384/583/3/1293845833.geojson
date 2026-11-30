@@ -26,6 +26,12 @@
     "lbl:bbox":"34.29353,40.27784,34.33353,40.31784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994631342929: \"f591b684-f273-4ea1-9fe8-5bba92b01167\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748785
+        "gn:id":748785,
+        "ovtr:id":"f591b684-f273-4ea1-9fe8-5bba92b01167"
     },
     "wof:country":"TR",
     "wof:geomhash":"600cf448895420e86785134c21193f12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293845833,
-    "wof:lastmodified":1566583264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Culhali",
     "wof:parent_id":1108709907,
     "wof:placetype":"locality",

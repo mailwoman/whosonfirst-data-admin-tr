@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88,41.78,34.92,41.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075998559519: \"cb4e1dab-2d3c-4f98-9d4e-d89be7aac2c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740139
+        "gn:id":740139,
+        "ovtr:id":"cb4e1dab-2d3c-4f98-9d4e-d89be7aac2c2"
     },
     "wof:country":"TR",
     "wof:geomhash":"e756d6c44c2af8715fb71e3cf9fd67b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293711861,
-    "wof:lastmodified":1566583312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariboga",
     "wof:parent_id":890461313,
     "wof:placetype":"locality",

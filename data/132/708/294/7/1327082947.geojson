@@ -26,6 +26,12 @@
     "lbl:bbox":"33.47988,36.49526,33.51988,36.53526",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553833818531: \"e0698b59-9584-41b2-af5d-34e2eb18bcbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7856948
+        "gn:id":7856948,
+        "ovtr:id":"e0698b59-9584-41b2-af5d-34e2eb18bcbb"
     },
     "wof:country":"TR",
     "wof:geomhash":"4369f91f8df02506b1e39a2e7de757e1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327082947,
-    "wof:lastmodified":1566581553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kermenli",
     "wof:parent_id":890464447,
     "wof:placetype":"locality",

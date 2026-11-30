@@ -26,6 +26,12 @@
     "lbl:bbox":"38.05232,39.73226,38.09232,39.77226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236207752888: \"aaacc8e9-4c61-4564-aad5-6e4a2a6b4fbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323646
+        "gn:id":323646,
+        "ovtr:id":"aaacc8e9-4c61-4564-aad5-6e4a2a6b4fbb"
     },
     "wof:country":"TR",
     "wof:geomhash":"ac7aefa4d50c1e321baef902b7e83f3b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243579609,
-    "wof:lastmodified":1566586934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arik",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

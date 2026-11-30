@@ -26,6 +26,12 @@
     "lbl:bbox":"36.43014,38.427,36.47014,38.467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045287141059: \"f139ab4e-f1d3-43d7-88f5-e99fb7e3040f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323880
+        "gn:id":323880,
+        "ovtr:id":"f139ab4e-f1d3-43d7-88f5-e99fb7e3040f"
     },
     "wof:country":"TR",
     "wof:geomhash":"67b439f9fad4cd2ff208d39ddabbdb14",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225995805,
-    "wof:lastmodified":1566587850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altisogut",
     "wof:parent_id":1108709853,
     "wof:placetype":"locality",

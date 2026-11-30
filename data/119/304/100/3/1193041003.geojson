@@ -27,6 +27,12 @@
     "lbl:bbox":"32.94889,39.37111,32.98889,39.41111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222713058854: \"49a94a39-9731-4ec7-8e98-f8fba90c6129\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296916
+        "gn:id":296916,
+        "ovtr:id":"49a94a39-9731-4ec7-8e98-f8fba90c6129"
     },
     "wof:country":"TR",
     "wof:geomhash":"896b61ea0a66a7507ce9eaadbdb1734b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193041003,
-    "wof:lastmodified":1566584987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeniyapancarsak",
     "wof:parent_id":1108709353,
     "wof:placetype":"locality",

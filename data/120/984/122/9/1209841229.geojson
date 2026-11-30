@@ -26,6 +26,12 @@
     "lbl:bbox":"35.34416,41.04368,35.38416,41.08368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835082709469: \"975e659e-0f97-4a13-a580-ef7d0ebbfbdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7697853
+        "gn:id":7697853,
+        "ovtr:id":"975e659e-0f97-4a13-a580-ef7d0ebbfbdc"
     },
     "wof:country":"TR",
     "wof:geomhash":"2b6f7ab0b509c39b1af28236913b6ec5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209841229,
-    "wof:lastmodified":1566584442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyuk Kale",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

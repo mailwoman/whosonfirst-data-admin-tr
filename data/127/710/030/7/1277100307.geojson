@@ -26,6 +26,12 @@
     "lbl:bbox":"31.08575,40.12674,31.12575,40.16674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845003552386: \"1c3ceec8-9b17-4dc9-91be-2895b2cf9584\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737381
+        "gn:id":737381,
+        "ovtr:id":"1c3ceec8-9b17-4dc9-91be-2895b2cf9584"
     },
     "wof:country":"TR",
     "wof:geomhash":"f0bf0b3bb0b0c12d3e35cd70003803a5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277100307,
-    "wof:lastmodified":1566584260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaribagdere",
     "wof:parent_id":890464031,
     "wof:placetype":"locality",

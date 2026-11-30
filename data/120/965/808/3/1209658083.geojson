@@ -26,6 +26,12 @@
     "lbl:bbox":"33.07925,41.24287,33.11925,41.28287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058442649725: \"f878be33-9442-4207-869f-3b194a39b91d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028515
+        "gn:id":8028515,
+        "ovtr:id":"f878be33-9442-4207-869f-3b194a39b91d"
     },
     "wof:country":"TR",
     "wof:geomhash":"c48dee55bf774cf6adeafc433adf95da",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209658083,
-    "wof:lastmodified":1566584327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaricobanozu",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99725,40.92298,36.03725,40.96298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998729775680: \"be2266a6-d646-4f50-838b-f2887f25f38e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7699556
+        "gn:id":7699556,
+        "ovtr:id":"be2266a6-d646-4f50-838b-f2887f25f38e"
     },
     "wof:country":"TR",
     "wof:geomhash":"eddfd76115ca4a87b524a7eded2997e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259608053,
-    "wof:lastmodified":1566587469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariksizoglu",
     "wof:parent_id":890464145,
     "wof:placetype":"locality",

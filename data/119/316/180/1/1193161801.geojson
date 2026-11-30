@@ -26,6 +26,12 @@
     "lbl:bbox":"33.20965,39.73286,33.24965,39.77286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595157931084: \"a1f55f37-8c36-4200-8a7f-b8dae045ac71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323321
+        "gn:id":323321,
+        "ovtr:id":"a1f55f37-8c36-4200-8a7f-b8dae045ac71"
     },
     "wof:country":"TR",
     "wof:geomhash":"306022f5fc16a2ad5c6672ebc4994256",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193161801,
-    "wof:lastmodified":1566585035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikamisli",
     "wof:parent_id":890461789,
     "wof:placetype":"locality",

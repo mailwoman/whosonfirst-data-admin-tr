@@ -26,6 +26,12 @@
     "lbl:bbox":"34.98,38.31333,35.02,38.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328662226931: \"1927b0db-5b96-4b73-8c65-befe48266249\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":300528
+        "gn:id":300528,
+        "ovtr:id":"1927b0db-5b96-4b73-8c65-befe48266249"
     },
     "wof:country":"TR",
     "wof:geomhash":"f405fa576833e79ca96f0870c9068768",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293822373,
-    "wof:lastmodified":1566583331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soganli",
     "wof:parent_id":890461717,
     "wof:placetype":"locality",

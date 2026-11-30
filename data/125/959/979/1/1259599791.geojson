@@ -26,6 +26,12 @@
     "lbl:bbox":"28.75139,38.7225,28.79139,38.7625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139116799112: \"c2edac67-91de-489e-8f56-fdfb1410473a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296402
+        "gn:id":296402,
+        "ovtr:id":"c2edac67-91de-489e-8f56-fdfb1410473a"
     },
     "wof:country":"TR",
     "wof:geomhash":"521ab8e6412abca31ac8f946a7ec850a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259599791,
-    "wof:lastmodified":1566587434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukari Gulluce",
     "wof:parent_id":1108709871,
     "wof:placetype":"locality",

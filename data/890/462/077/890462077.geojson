@@ -17,6 +17,12 @@
     "lbl:bbox":"27.92167,38.15583,27.96167,38.19583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844604062614: \"ab63e106-1145-43df-aa3b-74bf3381ae70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:concordances":{
         "gn:id":309645,
         "gp:id":55966566,
+        "ovtr:id":"ab63e106-1145-43df-aa3b-74bf3381ae70",
         "qs_pg:id":970855,
         "wk:page":"Karaova Dam"
     },
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":890462077,
-    "wof:lastmodified":1566586369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaova",
     "wof:parent_id":890461543,
     "wof:placetype":"locality",

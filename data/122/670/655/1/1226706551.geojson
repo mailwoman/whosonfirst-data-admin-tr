@@ -26,6 +26,12 @@
     "lbl:bbox":"40.10305,38.20253,40.14305,38.24253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872941562232: \"49775897-3fd9-4152-86c2-622cd7f14be8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323392
+        "gn:id":323392,
+        "ovtr:id":"49775897-3fd9-4152-86c2-622cd7f14be8"
     },
     "wof:country":"TR",
     "wof:geomhash":"34e3910a690910162bb4f62f3b08ee0e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226706551,
-    "wof:lastmodified":1566587998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Dosemeler",
     "wof:parent_id":890461141,
     "wof:placetype":"locality",

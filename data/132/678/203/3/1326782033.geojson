@@ -26,6 +26,12 @@
     "lbl:bbox":"33.93118,41.60443,33.97118,41.64443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362103710934: \"4158a9c8-9626-4772-b783-e5067b17d27b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":748902
+        "gn:id":748902,
+        "ovtr:id":"4158a9c8-9626-4772-b783-e5067b17d27b"
     },
     "wof:country":"TR",
     "wof:geomhash":"61f4162e40efa78b428aff8f2794f86c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326782033,
-    "wof:lastmodified":1566581961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corbaci",
     "wof:parent_id":890461609,
     "wof:placetype":"locality",

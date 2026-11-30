@@ -26,6 +26,12 @@
     "lbl:bbox":"37.37237,39.75428,37.41237,39.79428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872963014651: \"9b47984e-cd8f-40ad-a884-706735417676\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299544
+        "gn:id":299544,
+        "ovtr:id":"9b47984e-cd8f-40ad-a884-706735417676"
     },
     "wof:country":"TR",
     "wof:geomhash":"08b5839fc4716c7fe00c0947829d6dd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310130577,
-    "wof:lastmodified":1566585448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tavsanli",
     "wof:parent_id":890463517,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.78945,40.10985,33.82945,40.14985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665918225250: \"d6088ecd-95d2-481e-9824-8ffe1d5500ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7754627
+        "gn:id":7754627,
+        "ovtr:id":"d6088ecd-95d2-481e-9824-8ffe1d5500ac"
     },
     "wof:country":"TR",
     "wof:geomhash":"76ce5e73039200e1ed9abca51dac1128",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309735829,
-    "wof:lastmodified":1566586168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalekisla",
     "wof:parent_id":1108709897,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88525,41.6421,34.92525,41.6821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592651304999: \"15a80f2d-64e1-4790-8552-555e9334ac00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745630
+        "gn:id":745630,
+        "ovtr:id":"15a80f2d-64e1-4790-8552-555e9334ac00"
     },
     "wof:country":"TR",
     "wof:geomhash":"e1c8716a449758a7102153b55fe0251d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243287597,
-    "wof:lastmodified":1566587150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hidirli",
     "wof:parent_id":1108709517,
     "wof:placetype":"locality",

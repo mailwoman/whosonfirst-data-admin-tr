@@ -26,6 +26,12 @@
     "lbl:bbox":"27.02524,39.2727,27.06524,39.3127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626060291865: \"567c2268-f881-45f7-9170-eb6a7c8538d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313066
+        "gn:id":313066,
+        "ovtr:id":"567c2268-f881-45f7-9170-eb6a7c8538d9"
     },
     "wof:country":"TR",
     "wof:geomhash":"2532f825efce865d0ea0f811750e0818",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259627605,
-    "wof:lastmodified":1566587226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacihamzalar",
     "wof:parent_id":890462839,
     "wof:placetype":"locality",

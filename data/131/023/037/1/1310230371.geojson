@@ -26,6 +26,12 @@
     "lbl:bbox":"33.29667,38.01333,33.33667,38.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022516968845: \"74ce39a2-6711-43b9-92f9-36b09bc179ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":300654
+        "gn:id":300654,
+        "ovtr:id":"74ce39a2-6711-43b9-92f9-36b09bc179ec"
     },
     "wof:country":"TR",
     "wof:geomhash":"c8b2798589cb2294755b7019864ee6fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310230371,
-    "wof:lastmodified":1566585401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sirinler Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

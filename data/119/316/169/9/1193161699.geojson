@@ -26,6 +26,12 @@
     "lbl:bbox":"36.80156,40.6399,36.84156,40.6799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539623919076: \"735aa66c-722b-4b85-b591-daa9759ebeeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743291
+        "gn:id":743291,
+        "ovtr:id":"735aa66c-722b-4b85-b591-daa9759ebeeb"
     },
     "wof:country":"TR",
     "wof:geomhash":"69304e4d70916139bf269aeef7443d99",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193161699,
-    "wof:lastmodified":1566585028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiraci",
     "wof:parent_id":1108709765,
     "wof:placetype":"locality",

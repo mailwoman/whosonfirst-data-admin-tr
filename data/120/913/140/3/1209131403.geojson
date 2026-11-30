@@ -26,6 +26,12 @@
     "lbl:bbox":"35.03468,41.9441,35.07468,41.9841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604200821992: \"9b567b19-8056-4f18-a529-d4146e54bf13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746046
+        "gn:id":746046,
+        "ovtr:id":"9b567b19-8056-4f18-a529-d4146e54bf13"
     },
     "wof:country":"TR",
     "wof:geomhash":"83e48043b65936c02a93056b524b1c2d",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209131403,
-    "wof:lastmodified":1566584543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacioglu",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

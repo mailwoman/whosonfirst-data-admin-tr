@@ -26,6 +26,12 @@
     "lbl:bbox":"28.92083,38.89417,28.96083,38.93417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678041732729: \"7aa703ef-474f-4cd5-a7e7-de24b163dd34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299320
+        "gn:id":299320,
+        "ovtr:id":"7aa703ef-474f-4cd5-a7e7-de24b163dd34"
     },
     "wof:country":"TR",
     "wof:geomhash":"cd659bb6832957da164df7f4275643a6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259800297,
-    "wof:lastmodified":1566587523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepe Eynihan",
     "wof:parent_id":1108709871,
     "wof:placetype":"locality",

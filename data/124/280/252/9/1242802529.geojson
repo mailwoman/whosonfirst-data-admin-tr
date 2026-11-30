@@ -26,6 +26,12 @@
     "lbl:bbox":"36.49667,39.56333,36.53667,39.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189049419543: \"9e1ecfe5-2175-43ca-86f9-db601c766c5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323637
+        "gn:id":323637,
+        "ovtr:id":"9e1ecfe5-2175-43ca-86f9-db601c766c5a"
     },
     "wof:country":"TR",
     "wof:geomhash":"2533a0397fcc8c6bde6400fe8f871323",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242802529,
-    "wof:lastmodified":1566586708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ariklar",
     "wof:parent_id":890460123,
     "wof:placetype":"locality",

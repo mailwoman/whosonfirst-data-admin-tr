@@ -26,6 +26,12 @@
     "lbl:bbox":"29.82233,39.71775,29.86233,39.75775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812550809375: \"643b9e45-fd6e-497a-9469-164df2b8e97b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296873
+        "gn:id":296873,
+        "ovtr:id":"643b9e45-fd6e-497a-9469-164df2b8e97b"
     },
     "wof:country":"TR",
     "wof:geomhash":"ba86fa42fcfa5dc9b32dc150ea08d50b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260260029,
-    "wof:lastmodified":1566585228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesilcukurca",
     "wof:parent_id":1108709403,
     "wof:placetype":"locality",

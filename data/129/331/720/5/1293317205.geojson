@@ -26,6 +26,12 @@
     "lbl:bbox":"30.44862,40.6632,30.48862,40.7032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066074253260: \"261d307f-86b8-4fdd-9543-25e6a90c7393\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8279684
+        "gn:id":8279684,
+        "ovtr:id":"261d307f-86b8-4fdd-9543-25e6a90c7393"
     },
     "wof:country":"TR",
     "wof:geomhash":"0a2f7c254d6556d8258aae31ec58d91e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293317205,
-    "wof:lastmodified":1566583033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karalarmemduhiye",
     "wof:parent_id":1108709489,
     "wof:placetype":"locality",

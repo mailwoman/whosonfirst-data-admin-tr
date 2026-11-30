@@ -26,6 +26,12 @@
     "lbl:bbox":"34.67654,41.30034,34.71654,41.34034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832909164010: \"e8efe145-a61b-4e56-91d1-1a8b0caba4cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751634
+        "gn:id":751634,
+        "ovtr:id":"e8efe145-a61b-4e56-91d1-1a8b0caba4cd"
     },
     "wof:country":"TR",
     "wof:geomhash":"291b28b5139abba4c15a17979824512f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242996895,
-    "wof:lastmodified":1566587082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asarcikhacikoy",
     "wof:parent_id":890461103,
     "wof:placetype":"locality",

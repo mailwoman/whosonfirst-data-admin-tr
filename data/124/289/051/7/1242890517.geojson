@@ -26,6 +26,12 @@
     "lbl:bbox":"32.82008,40.43927,32.86008,40.47927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550343493670: \"e3b81ab7-1562-4d76-89d7-b15a3774e72c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737493
+        "gn:id":737493,
+        "ovtr:id":"e3b81ab7-1562-4d76-89d7-b15a3774e72c"
     },
     "wof:country":"TR",
     "wof:geomhash":"33b1062337e6ac1eacd9905d1f7d9705",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242890517,
-    "wof:lastmodified":1566586749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildirimyaglica",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

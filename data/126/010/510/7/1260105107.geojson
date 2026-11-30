@@ -26,6 +26,12 @@
     "lbl:bbox":"34.0774,37.48678,34.1174,37.52678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813808807577: \"7d430c68-312a-4616-854a-b788f43a7c38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312980
+        "gn:id":312980,
+        "ovtr:id":"7d430c68-312a-4616-854a-b788f43a7c38"
     },
     "wof:country":"TR",
     "wof:geomhash":"aa5618f0bceaba4dea0a3a14c753eff1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260105107,
-    "wof:lastmodified":1566585209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacimemis",
     "wof:parent_id":890461839,
     "wof:placetype":"locality",

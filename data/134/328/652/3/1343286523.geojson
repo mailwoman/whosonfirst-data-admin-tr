@@ -26,6 +26,12 @@
     "lbl:bbox":"29.30968,39.6621,29.34968,39.7021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071114503246: \"ca2a4e0b-9af9-4d76-acb6-4a6059b82101\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315736
+        "gn:id":315736,
+        "ovtr:id":"ca2a4e0b-9af9-4d76-acb6-4a6059b82101"
     },
     "wof:country":"TR",
     "wof:geomhash":"86638f67a3056ba73feeb7f0d6400c40",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343286523,
-    "wof:lastmodified":1566582847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmaagaci",
     "wof:parent_id":890463043,
     "wof:placetype":"locality",

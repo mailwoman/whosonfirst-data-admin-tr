@@ -26,6 +26,12 @@
     "lbl:bbox":"33.86434,40.87036,33.90434,40.91036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627608039278: \"ac7478be-f913-40ec-b941-cdaa4d8dabc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751723
+        "gn:id":751723,
+        "ovtr:id":"ac7478be-f913-40ec-b941-cdaa4d8dabc1"
     },
     "wof:country":"TR",
     "wof:geomhash":"61ad0fbc06c538f41d24d41e74d72b32",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242628957,
-    "wof:lastmodified":1566587056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikayi",
     "wof:parent_id":1108709931,
     "wof:placetype":"locality",

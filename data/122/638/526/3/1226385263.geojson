@@ -26,6 +26,12 @@
     "lbl:bbox":"34.51887,41.55465,34.55887,41.59465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030187878248: \"0249bb1d-a08d-4a9d-864f-d337d74e49b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741481
+        "gn:id":741481,
+        "ovtr:id":"0249bb1d-a08d-4a9d-864f-d337d74e49b0"
     },
     "wof:country":"TR",
     "wof:geomhash":"746f8ccb0b17a1f5e817a0fc632d4c2f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226385263,
-    "wof:lastmodified":1566588093,
+    "wof:lastmodified":1796066469,
     "wof:name":"Demircimuezzin",
     "wof:parent_id":890463857,
     "wof:placetype":"locality",

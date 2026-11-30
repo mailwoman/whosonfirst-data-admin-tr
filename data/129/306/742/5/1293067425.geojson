@@ -26,6 +26,12 @@
     "lbl:bbox":"27.26586,40.14322,27.30586,40.18322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564666738413: \"fd44f374-8acb-48fc-abd7-72e1c18a1e81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7318646
+        "gn:id":7318646,
+        "ovtr:id":"fd44f374-8acb-48fc-abd7-72e1c18a1e81"
     },
     "wof:country":"TR",
     "wof:geomhash":"2ec83506a409e2275e68a51f376fd533",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293067425,
-    "wof:lastmodified":1566583087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isikeli",
     "wof:parent_id":890463247,
     "wof:placetype":"locality",

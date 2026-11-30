@@ -26,6 +26,12 @@
     "lbl:bbox":"35.20496,41.49846,35.24496,41.53846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853825402848: \"71a556bf-dcca-4730-9608-67690915b31a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750173
+        "gn:id":750173,
+        "ovtr:id":"71a556bf-dcca-4730-9608-67690915b31a"
     },
     "wof:country":"TR",
     "wof:geomhash":"ee03f01b492b8c144f38c361d511c2d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343484195,
-    "wof:lastmodified":1566582433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkizik",
     "wof:parent_id":890461093,
     "wof:placetype":"locality",

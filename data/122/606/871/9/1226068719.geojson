@@ -26,6 +26,12 @@
     "lbl:bbox":"33.43214,40.66276,33.47214,40.70276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520406911687: \"e8dd0e79-126d-4325-ac1d-2ba4b3a3beb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737436
+        "gn:id":737436,
+        "ovtr:id":"e8dd0e79-126d-4325-ac1d-2ba4b3a3beb3"
     },
     "wof:country":"TR",
     "wof:geomhash":"62e1b945bfe961baf8444d759708d77a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226068719,
-    "wof:lastmodified":1566588062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yolkaya",
     "wof:parent_id":1108709669,
     "wof:placetype":"locality",

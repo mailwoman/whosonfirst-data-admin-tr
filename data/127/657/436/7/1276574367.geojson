@@ -26,6 +26,12 @@
     "lbl:bbox":"36.63351,40.24922,36.67351,40.28922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319878538169: \"833c719c-d76e-4f7f-81e0-dc6ad0cd5574\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745880
+        "gn:id":745880,
+        "ovtr:id":"833c719c-d76e-4f7f-81e0-dc6ad0cd5574"
     },
     "wof:country":"TR",
     "wof:geomhash":"07a18c6a045432fd91033f43ef6a1db6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276574367,
-    "wof:lastmodified":1566583954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hanpinar",
     "wof:parent_id":890463149,
     "wof:placetype":"locality",

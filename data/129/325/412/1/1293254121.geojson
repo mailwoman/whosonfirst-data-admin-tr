@@ -26,6 +26,12 @@
     "lbl:bbox":"34.90516,40.2825,34.94516,40.3225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524195395335: \"053b1579-4ca0-4483-acf7-7a83374ec1b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7744889
+        "gn:id":7744889,
+        "ovtr:id":"053b1579-4ca0-4483-acf7-7a83374ec1b2"
     },
     "wof:country":"TR",
     "wof:geomhash":"501cdcecdf1277db45655625ec655427",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293254121,
-    "wof:lastmodified":1566583382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazibasi",
     "wof:parent_id":1108709273,
     "wof:placetype":"locality",

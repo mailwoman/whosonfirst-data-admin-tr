@@ -26,6 +26,12 @@
     "lbl:bbox":"36.77861,36.78139,36.81861,36.82139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376109296520: \"08949ebb-9173-4b4a-b38f-2e385c88124f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":437240
+        "gn:id":437240,
+        "ovtr:id":"08949ebb-9173-4b4a-b38f-2e385c88124f"
     },
     "wof:country":"TR",
     "wof:geomhash":"447bde26ab026c026d9f57eb94e421d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277100427,
-    "wof:lastmodified":1566584263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alanlikoyu",
     "wof:parent_id":1108709741,
     "wof:placetype":"locality",

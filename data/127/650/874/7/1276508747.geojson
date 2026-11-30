@@ -26,6 +26,12 @@
     "lbl:bbox":"35.07334,40.40856,35.11334,40.44856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473717849929: \"28e8b9e1-0085-4732-897e-241806cf8cc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740082
+        "gn:id":740082,
+        "ovtr:id":"28e8b9e1-0085-4732-897e-241806cf8cc5"
     },
     "wof:country":"TR",
     "wof:geomhash":"f46637540be546f28c40ba7dc1fbabfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276508747,
-    "wof:lastmodified":1566583973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarikaya",
     "wof:parent_id":890462433,
     "wof:placetype":"locality",

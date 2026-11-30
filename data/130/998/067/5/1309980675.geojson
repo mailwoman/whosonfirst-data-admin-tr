@@ -26,6 +26,12 @@
     "lbl:bbox":"34.86772,40.12209,34.90772,40.16209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403780881494: \"46f63891-72aa-43cd-9985-cab620a2c7cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7746848
+        "gn:id":7746848,
+        "ovtr:id":"46f63891-72aa-43cd-9985-cab620a2c7cc"
     },
     "wof:country":"TR",
     "wof:geomhash":"7fcc82dad4438e35b9662dba24d6a5b2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309980675,
-    "wof:lastmodified":1566586018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fakilar",
     "wof:parent_id":1108709273,
     "wof:placetype":"locality",

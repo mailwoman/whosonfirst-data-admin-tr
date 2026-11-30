@@ -26,6 +26,12 @@
     "lbl:bbox":"38.19713,39.87017,38.23713,39.91017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173057668175: \"10f60ae0-58d2-4928-bf6c-2c4a7dafbb02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323450
+        "gn:id":323450,
+        "ovtr:id":"10f60ae0-58d2-4928-bf6c-2c4a7dafbb02"
     },
     "wof:country":"TR",
     "wof:geomhash":"fc763f62a3925095dc376121846b36da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276245417,
-    "wof:lastmodified":1566584115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagibogaz",
     "wof:parent_id":890461455,
     "wof:placetype":"locality",

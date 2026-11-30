@@ -26,6 +26,12 @@
     "lbl:bbox":"30.35833,38.70861,30.39833,38.74861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351271496619: \"e90153f6-5fec-464b-922b-421083499dbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299150
+        "gn:id":299150,
+        "ovtr:id":"e90153f6-5fec-464b-922b-421083499dbb"
     },
     "wof:country":"TR",
     "wof:geomhash":"69aaa1e9146a3e061c8d83a6f4cc2e29",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209215413,
-    "wof:lastmodified":1566584759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinaztepe",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

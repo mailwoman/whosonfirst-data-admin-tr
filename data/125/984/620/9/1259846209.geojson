@@ -26,6 +26,12 @@
     "lbl:bbox":"31.3445,39.61278,31.3845,39.65278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966305745168: \"fc967f97-4787-4f03-a04e-f183d85939f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307297
+        "gn:id":307297,
+        "ovtr:id":"fc967f97-4787-4f03-a04e-f183d85939f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"d0c3e075a6610bf5a92fc34cb51fd854",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259846209,
-    "wof:lastmodified":1566587305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilcaoren",
     "wof:parent_id":1108709383,
     "wof:placetype":"locality",

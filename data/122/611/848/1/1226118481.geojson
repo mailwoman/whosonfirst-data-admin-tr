@@ -26,6 +26,12 @@
     "lbl:bbox":"26.5275,39.74861,26.5675,39.78861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313556881436: \"51200411-f726-4355-aaf2-355fdfbe8e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302663
+        "gn:id":302663,
+        "ovtr:id":"51200411-f726-4355-aaf2-355fdfbe8e3b"
     },
     "wof:country":"TR",
     "wof:geomhash":"a865cd9bc84dbbda6297a793f3599e24",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226118481,
-    "wof:lastmodified":1566587681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinarbasi",
     "wof:parent_id":890461167,
     "wof:placetype":"locality",

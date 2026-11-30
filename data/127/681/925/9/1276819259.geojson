@@ -26,6 +26,12 @@
     "lbl:bbox":"38.31723,40.67329,38.35723,40.71329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030086225985: \"59686ad4-9ffa-476c-9689-9f6b4b7a97fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,6 +71,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":737916,
+        "ovtr:id":"59686ad4-9ffa-476c-9689-9f6b4b7a97fa",
         "wk:page":"Yavuzkemal"
     },
     "wof:country":"TR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1276819259,
-    "wof:lastmodified":1566583743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yavuzkemal",
     "wof:parent_id":890462767,
     "wof:placetype":"locality",

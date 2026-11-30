@@ -26,6 +26,12 @@
     "lbl:bbox":"42.71724,38.0044,42.75724,38.0444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801624113050: \"1241b93b-f712-4f40-a27c-335bdf862b7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6969879
+        "gn:id":6969879,
+        "ovtr:id":"1241b93b-f712-4f40-a27c-335bdf862b7c"
     },
     "wof:country":"TR",
     "wof:geomhash":"2139ecdd177b04f2a8e952cda32130cf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310624857,
-    "wof:lastmodified":1566585516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuk Koy",
     "wof:parent_id":1108709347,
     "wof:placetype":"locality",

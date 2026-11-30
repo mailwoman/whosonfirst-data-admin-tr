@@ -26,6 +26,12 @@
     "lbl:bbox":"33.01986,41.23744,33.05986,41.27744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455368356864: \"80d57118-4e5c-4194-9071-401155ddfbc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028513
+        "gn:id":8028513,
+        "ovtr:id":"80d57118-4e5c-4194-9071-401155ddfbc6"
     },
     "wof:country":"TR",
     "wof:geomhash":"a7ea0e96cd7150cd0a6634b1ed236a0b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209653909,
-    "wof:lastmodified":1566584324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oycali",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

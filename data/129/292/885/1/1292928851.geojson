@@ -26,6 +26,12 @@
     "lbl:bbox":"32.57249,41.57034,32.61249,41.61034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209844858380: \"d0ee233b-04a5-46c1-a3cd-e5c4175be0c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028637
+        "gn:id":8028637,
+        "ovtr:id":"d0ee233b-04a5-46c1-a3cd-e5c4175be0c9"
     },
     "wof:country":"TR",
     "wof:geomhash":"b4b968440bdc5d8eb2c34102655b99b4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292928851,
-    "wof:lastmodified":1566583186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagidere",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

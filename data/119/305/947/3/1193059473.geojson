@@ -26,6 +26,12 @@
     "lbl:bbox":"30.93314,37.40556,30.97314,37.44556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919868652645: \"944fb348-bf9a-4697-b881-c219d3ff057f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309693
+        "gn:id":309693,
+        "ovtr:id":"944fb348-bf9a-4697-b881-c219d3ff057f"
     },
     "wof:country":"TR",
     "wof:geomhash":"2cdbcb0c75aaa128e281826522219145",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193059473,
-    "wof:lastmodified":1566584997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bekirler",
     "wof:parent_id":890463435,
     "wof:placetype":"locality",

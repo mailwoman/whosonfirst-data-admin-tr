@@ -26,6 +26,12 @@
     "lbl:bbox":"28.93828,39.42336,28.97828,39.46336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684815177266: \"922d4a42-2d0a-49c0-9989-45fac2280cc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301701
+        "gn:id":301701,
+        "ovtr:id":"922d4a42-2d0a-49c0-9989-45fac2280cc1"
     },
     "wof:country":"TR",
     "wof:geomhash":"358ab519344cdca9b8141c69b22b6372",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293124465,
-    "wof:lastmodified":1566583280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarikatlar",
     "wof:parent_id":1108709885,
     "wof:placetype":"locality",

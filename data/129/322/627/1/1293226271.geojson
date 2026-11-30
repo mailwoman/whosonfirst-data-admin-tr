@@ -26,6 +26,12 @@
     "lbl:bbox":"34.61422,41.78663,34.65422,41.82663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512424131777: \"c2ff00d2-0e30-4f49-851c-109257ea42c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751176
+        "gn:id":751176,
+        "ovtr:id":"c2ff00d2-0e30-4f49-851c-109257ea42c3"
     },
     "wof:country":"TR",
     "wof:geomhash":"0615caaa8667a48e9e7ebbf257944dec",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293226271,
-    "wof:lastmodified":1566583365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakirlizaviye",
     "wof:parent_id":1108709311,
     "wof:placetype":"locality",

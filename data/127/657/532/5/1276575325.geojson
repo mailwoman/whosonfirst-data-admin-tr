@@ -26,6 +26,12 @@
     "lbl:bbox":"33.62366,37.34366,33.66366,37.38366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995653992921: \"1a4534b8-cc18-4a03-bcf5-35ad6badc141\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":311774
+        "gn:id":311774,
+        "ovtr:id":"1a4534b8-cc18-4a03-bcf5-35ad6badc141"
     },
     "wof:country":"TR",
     "wof:geomhash":"a11c6081fd14e316c2fa2eb76315d5ac",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276575325,
-    "wof:lastmodified":1566583948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huyukburun",
     "wof:parent_id":1108709317,
     "wof:placetype":"locality",

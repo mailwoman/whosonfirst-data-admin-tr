@@ -26,6 +26,12 @@
     "lbl:bbox":"36.95844,36.89312,36.99844,36.93312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179175596232: \"80e266c7-aad7-4001-8b76-dd94858ec0f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7622976
+        "gn:id":7622976,
+        "ovtr:id":"80e266c7-aad7-4001-8b76-dd94858ec0f1"
     },
     "wof:country":"TR",
     "wof:geomhash":"e49362b904c49f2487bc374812f86053",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277007655,
-    "wof:lastmodified":1566583708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeytinbagi",
     "wof:parent_id":1108709755,
     "wof:placetype":"locality",

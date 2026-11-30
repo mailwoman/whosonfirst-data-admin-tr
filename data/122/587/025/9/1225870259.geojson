@@ -26,6 +26,12 @@
     "lbl:bbox":"37.43425,40.96614,37.47425,41.00614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045268224079: \"15a19dbf-1d0e-49dc-87f8-e749d2c8222f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7581551
+        "gn:id":7581551,
+        "ovtr:id":"15a19dbf-1d0e-49dc-87f8-e749d2c8222f"
     },
     "wof:country":"TR",
     "wof:geomhash":"fe86cbe7c04fd3d91fb0a2a55965f8e5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225870259,
-    "wof:lastmodified":1566587838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiardic",
     "wof:parent_id":890460187,
     "wof:placetype":"locality",

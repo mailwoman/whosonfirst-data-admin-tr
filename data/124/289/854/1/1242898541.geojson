@@ -26,6 +26,12 @@
     "lbl:bbox":"34.14034,39.88912,34.18034,39.92912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346886094245: \"d5815c1d-be51-4e55-b99d-9f4853a7377e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309054
+        "gn:id":309054,
+        "ovtr:id":"d5815c1d-be51-4e55-b99d-9f4853a7377e"
     },
     "wof:country":"TR",
     "wof:geomhash":"6b76758ba24e0fc4a203c1e8a069aad3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242898541,
-    "wof:lastmodified":1566586747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karli",
     "wof:parent_id":1108709999,
     "wof:placetype":"locality",

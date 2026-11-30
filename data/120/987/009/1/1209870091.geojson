@@ -26,6 +26,12 @@
     "lbl:bbox":"31.01432,38.35047,31.05432,38.39047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591600490336: \"58230e1a-4dcc-4d31-a220-d15a20464946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":304296
+        "gn:id":304296,
+        "ovtr:id":"58230e1a-4dcc-4d31-a220-d15a20464946"
     },
     "wof:country":"TR",
     "wof:geomhash":"4d386d6241ead47fc903e7292e1a4f0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209870091,
-    "wof:lastmodified":1566584711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Misirli",
     "wof:parent_id":890464741,
     "wof:placetype":"locality",

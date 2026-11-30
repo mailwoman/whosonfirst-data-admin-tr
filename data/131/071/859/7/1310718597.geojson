@@ -26,6 +26,12 @@
     "lbl:bbox":"39.16596,40.47313,39.20596,40.51313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429222524430: \"0194eafd-8ea9-43e6-a424-1ac75eb2320b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737489
+        "gn:id":737489,
+        "ovtr:id":"0194eafd-8ea9-43e6-a424-1ac75eb2320b"
     },
     "wof:country":"TR",
     "wof:geomhash":"fb8e3214c62e144dddef1175a4415ad3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310718597,
-    "wof:lastmodified":1566585486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildiz",
     "wof:parent_id":890460757,
     "wof:placetype":"locality",

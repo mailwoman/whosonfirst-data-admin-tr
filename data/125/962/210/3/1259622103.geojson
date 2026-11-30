@@ -26,6 +26,12 @@
     "lbl:bbox":"33.47041,41.8772,33.51041,41.9172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012305627096: \"3b09aad3-ec9c-42e2-b396-0bca1c112b66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751157
+        "gn:id":751157,
+        "ovtr:id":"3b09aad3-ec9c-42e2-b396-0bca1c112b66"
     },
     "wof:country":"TR",
     "wof:geomhash":"956c4c507c5c4e446a138504cbe4eec4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259622103,
-    "wof:lastmodified":1566587224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baldiran",
     "wof:parent_id":890463191,
     "wof:placetype":"locality",

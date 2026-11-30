@@ -26,6 +26,12 @@
     "lbl:bbox":"35.70134,40.88572,35.74134,40.92572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712572237539: \"d0dfe7f0-2b94-468a-88d1-a1ec47d244e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698838
+        "gn:id":7698838,
+        "ovtr:id":"d0dfe7f0-2b94-468a-88d1-a1ec47d244e3"
     },
     "wof:country":"TR",
     "wof:geomhash":"30d9c8f2b4d3c24ba265dbc5e63a391e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243280513,
-    "wof:lastmodified":1566587159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oymapinar",
     "wof:parent_id":890464145,
     "wof:placetype":"locality",

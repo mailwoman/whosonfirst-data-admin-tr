@@ -26,6 +26,12 @@
     "lbl:bbox":"37.52213,37.33063,37.56213,37.37063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049067530277: \"5fb83f80-8f10-4d08-bc5f-33d237c8536e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305929
+        "gn:id":305929,
+        "ovtr:id":"5fb83f80-8f10-4d08-bc5f-33d237c8536e"
     },
     "wof:country":"TR",
     "wof:geomhash":"4417caa02d2fc448d5a8fab16891245d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343585879,
-    "wof:lastmodified":1566582621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkarakuyu",
     "wof:parent_id":890460361,
     "wof:placetype":"locality",

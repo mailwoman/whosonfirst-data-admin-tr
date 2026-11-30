@@ -26,6 +26,12 @@
     "lbl:bbox":"43.48067,39.94135,43.52067,39.98135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005901509779: \"02efb0ae-9644-469a-980b-3a3e647faaba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7509646
+        "gn:id":7509646,
+        "ovtr:id":"02efb0ae-9644-469a-980b-3a3e647faaba"
     },
     "wof:country":"TR",
     "wof:geomhash":"820f962aefdf38ff919112189cddc88c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259599825,
-    "wof:lastmodified":1566587436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirkbulak",
     "wof:parent_id":890463299,
     "wof:placetype":"locality",

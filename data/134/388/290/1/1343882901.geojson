@@ -26,6 +26,12 @@
     "lbl:bbox":"33.46386,40.91747,33.50386,40.95747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184081866623: \"0753abac-a434-4d98-9da7-a12313437572\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743185
+        "gn:id":743185,
+        "ovtr:id":"0753abac-a434-4d98-9da7-a12313437572"
     },
     "wof:country":"TR",
     "wof:geomhash":"7aa7f6d55fad75a01f0f1aaf67f31454",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343882901,
-    "wof:lastmodified":1566582901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirislar",
     "wof:parent_id":890461135,
     "wof:placetype":"locality",

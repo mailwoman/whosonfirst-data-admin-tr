@@ -26,6 +26,12 @@
     "lbl:bbox":"32.81389,37.27972,32.85389,37.31972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022155662827: \"407647d1-6205-4c64-959f-bf77a1e9d32a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307160
+        "gn:id":307160,
+        "ovtr:id":"407647d1-6205-4c64-959f-bf77a1e9d32a"
     },
     "wof:country":"TR",
     "wof:geomhash":"68093fb5a5f4786ef4e7b48cc578356b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260096895,
-    "wof:lastmodified":1566585120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilkuyu",
     "wof:parent_id":1108709647,
     "wof:placetype":"locality",

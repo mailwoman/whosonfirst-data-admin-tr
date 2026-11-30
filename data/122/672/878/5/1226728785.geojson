@@ -26,6 +26,12 @@
     "lbl:bbox":"42.37149,38.16098,42.41149,38.20098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616047785753: \"444758de-dc21-48b2-8b22-5773fd4b4bc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317548
+        "gn:id":317548,
+        "ovtr:id":"444758de-dc21-48b2-8b22-5773fd4b4bc1"
     },
     "wof:country":"TR",
     "wof:geomhash":"15501b6c7090372768969a5c057db238",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226728785,
-    "wof:lastmodified":1566587584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikazanli",
     "wof:parent_id":890463855,
     "wof:placetype":"locality",

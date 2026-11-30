@@ -26,6 +26,12 @@
     "lbl:bbox":"28.41722,39.72436,28.45722,39.76436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712074639809: \"e9f1b71c-16f9-4f9f-8d67-bfbf411e973d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305925
+        "gn:id":305925,
+        "ovtr:id":"e9f1b71c-16f9-4f9f-8d67-bfbf411e973d"
     },
     "wof:country":"TR",
     "wof:geomhash":"588346dadbf141d9459b76a2b4742490",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293478189,
-    "wof:lastmodified":1566583348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkatranci",
     "wof:parent_id":1108709657,
     "wof:placetype":"locality",

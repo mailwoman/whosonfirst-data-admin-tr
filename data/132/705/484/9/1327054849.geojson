@@ -26,6 +26,12 @@
     "lbl:bbox":"37.94252,40.73506,37.98252,40.77506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318558538397: \"bcd3f0e2-69f8-4d12-bb59-8df7b3aa8a61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741414
+        "gn:id":741414,
+        "ovtr:id":"bcd3f0e2-69f8-4d12-bb59-8df7b3aa8a61"
     },
     "wof:country":"TR",
     "wof:geomhash":"31d6fb2884719e2fb809a2633506fe99",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327054849,
-    "wof:lastmodified":1566581857,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musakirik",
     "wof:parent_id":890462749,
     "wof:placetype":"locality",

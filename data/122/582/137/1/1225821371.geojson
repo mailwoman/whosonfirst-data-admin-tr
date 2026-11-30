@@ -26,6 +26,12 @@
     "lbl:bbox":"26.7175,39.93389,26.7575,39.97389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648970185253: \"94ad6a61-d11e-4cb9-b374-4fe5d43f5d88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":313090
+        "gn:id":313090,
+        "ovtr:id":"94ad6a61-d11e-4cb9-b374-4fe5d43f5d88"
     },
     "wof:country":"TR",
     "wof:geomhash":"b78ef5b1293d9ac7f19ea302d8dc2f58",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225821371,
-    "wof:lastmodified":1566588132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacidervisler",
     "wof:parent_id":890461167,
     "wof:placetype":"locality",

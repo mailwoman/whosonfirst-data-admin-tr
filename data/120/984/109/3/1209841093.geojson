@@ -26,6 +26,12 @@
     "lbl:bbox":"34.76469,41.30744,34.80469,41.34744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013115543943: \"e57ad2fc-bd79-48d6-835d-8a96b60092be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751803
+        "gn:id":751803,
+        "ovtr:id":"e57ad2fc-bd79-48d6-835d-8a96b60092be"
     },
     "wof:country":"TR",
     "wof:geomhash":"8cdefbfa1c19549ba1380741accfa4ad",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209841093,
-    "wof:lastmodified":1566584434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagiakpinar",
     "wof:parent_id":890461103,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.94417,36.94867,35.98417,36.98867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391035206123: \"1d748df2-cd39-468b-9d43-e219d79ece70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301624
+        "gn:id":301624,
+        "ovtr:id":"1d748df2-cd39-468b-9d43-e219d79ece70"
     },
     "wof:country":"TR",
     "wof:geomhash":"83c00234d9670ff29ae3a5cd72236d72",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276575195,
-    "wof:lastmodified":1566583959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarimazi",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

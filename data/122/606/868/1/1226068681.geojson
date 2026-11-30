@@ -26,6 +26,12 @@
     "lbl:bbox":"30.83768,40.97648,30.87768,41.01648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598196918667: \"553aa82e-95c7-4614-8aac-fbdde1a9eb47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745577
+        "gn:id":745577,
+        "ovtr:id":"553aa82e-95c7-4614-8aac-fbdde1a9eb47"
     },
     "wof:country":"TR",
     "wof:geomhash":"eda0b8789dd6dd21079fadf5bda770c2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226068681,
-    "wof:lastmodified":1566588054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovukpelit",
     "wof:parent_id":890460547,
     "wof:placetype":"locality",

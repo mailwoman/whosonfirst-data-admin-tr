@@ -26,6 +26,12 @@
     "lbl:bbox":"32.96904,39.72401,33.00904,39.76401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015778576536: \"5230757c-eb65-4cec-8d62-3114cabb430a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":309804
+        "gn:id":309804,
+        "ovtr:id":"5230757c-eb65-4cec-8d62-3114cabb430a"
     },
     "wof:country":"TR",
     "wof:geomhash":"fcc91c601820e8b34e667fce77b9677d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360110235,
-    "wof:lastmodified":1566585927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karahasanli",
     "wof:parent_id":890462517,
     "wof:placetype":"locality",

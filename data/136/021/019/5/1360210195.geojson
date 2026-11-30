@@ -26,6 +26,12 @@
     "lbl:bbox":"43.59876,39.94385,43.63876,39.98385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541644584095: \"adf61786-beca-474e-a014-0b31523a4765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312897
+        "gn:id":312897,
+        "ovtr:id":"adf61786-beca-474e-a014-0b31523a4765"
     },
     "wof:country":"TR",
     "wof:geomhash":"7037544cc12c7d942e248abbde77f120",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360210195,
-    "wof:lastmodified":1566585978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hadimli",
     "wof:parent_id":890463299,
     "wof:placetype":"locality",

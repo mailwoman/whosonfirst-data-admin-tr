@@ -26,6 +26,12 @@
     "lbl:bbox":"35.4516,40.88685,35.4916,40.92685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153753707780: \"ef68a5a4-df4c-4f8d-b2af-f941b6f70914\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745606
+        "gn:id":745606,
+        "ovtr:id":"ef68a5a4-df4c-4f8d-b2af-f941b6f70914"
     },
     "wof:country":"TR",
     "wof:geomhash":"c35474e36f5ca2e57dde775c27839ab9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242770465,
-    "wof:lastmodified":1566587019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hirka",
     "wof:parent_id":890461589,
     "wof:placetype":"locality",

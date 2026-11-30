@@ -26,6 +26,12 @@
     "lbl:bbox":"31.52376,40.97219,31.56376,41.01219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536324391554: \"ed2f2cc9-1786-45c2-a00d-0b464e178c1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8143948
+        "gn:id":8143948,
+        "ovtr:id":"ed2f2cc9-1786-45c2-a00d-0b464e178c1d"
     },
     "wof:country":"TR",
     "wof:geomhash":"781c381df07dcd82ca1447ec0d3be494",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259405759,
-    "wof:lastmodified":1566587358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydinyayla",
     "wof:parent_id":1108709961,
     "wof:placetype":"locality",

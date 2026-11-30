@@ -26,6 +26,12 @@
     "lbl:bbox":"33.40809,38.10365,33.44809,38.14365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278683334650: \"ebaebc66-fbaa-4471-b79d-ff9c2a797167\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303275
+        "gn:id":303275,
+        "ovtr:id":"ebaebc66-fbaa-4471-b79d-ff9c2a797167"
     },
     "wof:country":"TR",
     "wof:geomhash":"0cf3e65adc329812017409e82b30d7fe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276790209,
-    "wof:lastmodified":1566584161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarli Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

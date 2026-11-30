@@ -26,6 +26,12 @@
     "lbl:bbox":"37.28662,36.78445,37.32662,36.82445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070606484539: \"250d9fc1-0460-452e-a00f-a4f92a36a64b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308416
+        "gn:id":308416,
+        "ovtr:id":"250d9fc1-0460-452e-a00f-a4f92a36a64b"
     },
     "wof:country":"TR",
     "wof:geomhash":"7d89189332e17ea29292d156edf767d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277006603,
-    "wof:lastmodified":1566583712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazikli",
     "wof:parent_id":890462533,
     "wof:placetype":"locality",

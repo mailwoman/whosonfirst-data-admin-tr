@@ -26,6 +26,12 @@
     "lbl:bbox":"34.87557,37.89821,34.91557,37.93821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119150575169: \"ce75479e-1091-4d2f-b32f-6fd2549586f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":298591
+        "gn:id":298591,
+        "ovtr:id":"ce75479e-1091-4d2f-b32f-6fd2549586f4"
     },
     "wof:country":"TR",
     "wof:geomhash":"b06bc6ff9c4db8f5d7c35635b66a4229",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310617619,
-    "wof:lastmodified":1566585745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uckapili",
     "wof:parent_id":890462451,
     "wof:placetype":"locality",

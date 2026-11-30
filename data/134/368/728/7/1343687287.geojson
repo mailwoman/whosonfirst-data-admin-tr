@@ -26,6 +26,12 @@
     "lbl:bbox":"35.90379,41.02476,35.94379,41.06476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587863789484: \"b4a6113b-21a1-40c6-b2ca-05724cc6e39a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747997
+        "gn:id":747997,
+        "ovtr:id":"b4a6113b-21a1-40c6-b2ca-05724cc6e39a"
     },
     "wof:country":"TR",
     "wof:geomhash":"70e5c3656e69019035f880ff078221fd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343687287,
-    "wof:lastmodified":1566582572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ucanlar",
     "wof:parent_id":890462155,
     "wof:placetype":"locality",

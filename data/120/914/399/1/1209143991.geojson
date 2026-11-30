@@ -26,6 +26,12 @@
     "lbl:bbox":"33.96333,39.57664,34.00333,39.61664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339262049664: \"f84b181d-d3b8-45ea-af1d-f16086a647b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320320
+        "gn:id":320320,
+        "ovtr:id":"f84b181d-d3b8-45ea-af1d-f16086a647b8"
     },
     "wof:country":"TR",
     "wof:geomhash":"a0fc4c7dba28f0f30fd2796472334405",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209143991,
-    "wof:lastmodified":1566584544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukabdiusagi",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

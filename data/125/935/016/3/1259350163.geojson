@@ -26,6 +26,12 @@
     "lbl:bbox":"41.46174,39.39941,41.50174,39.43941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052724894566: \"7b50c773-4442-42ed-96ab-cbd32684563d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323358
+        "gn:id":323358,
+        "ovtr:id":"7b50c773-4442-42ed-96ab-cbd32684563d"
     },
     "wof:country":"TR",
     "wof:geomhash":"7474bcf8656b4009c3e8edde7602b5b3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259350163,
-    "wof:lastmodified":1566587447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guzeldere",
     "wof:parent_id":1108709553,
     "wof:placetype":"locality",

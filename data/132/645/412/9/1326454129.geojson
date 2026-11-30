@@ -26,6 +26,12 @@
     "lbl:bbox":"36.13176,39.21175,36.17176,39.25175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304180633717: \"afdbf4ff-c1be-44b6-b6f4-7ce27b630a3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315269
+        "gn:id":315269,
+        "ovtr:id":"afdbf4ff-c1be-44b6-b6f4-7ce27b630a3c"
     },
     "wof:country":"TR",
     "wof:geomhash":"d440d74440c1722b69d83be8ef2d5c15",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326454129,
-    "wof:lastmodified":1566581630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskicubuk",
     "wof:parent_id":1108709511,
     "wof:placetype":"locality",

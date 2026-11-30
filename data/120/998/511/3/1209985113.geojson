@@ -26,6 +26,12 @@
     "lbl:bbox":"26.80846,41.84472,26.84846,41.88472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539083484645: \"9afb46a2-8033-4900-8263-cc2a9bd61802\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740104
+        "gn:id":740104,
+        "ovtr:id":"9afb46a2-8033-4900-8263-cc2a9bd61802"
     },
     "wof:country":"TR",
     "wof:geomhash":"ddf737783c08b6ff47a999acc7f2fbe5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209985113,
-    "wof:lastmodified":1566584320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saridanisment",
     "wof:parent_id":1108709697,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.23472,36.82194,31.27472,36.86194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525696582968: \"8e9a4f87-24e4-4cf6-91f9-7b210bce7c54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307491
+        "gn:id":307491,
+        "ovtr:id":"8e9a4f87-24e4-4cf6-91f9-7b210bce7c54"
     },
     "wof:country":"TR",
     "wof:geomhash":"af5255c7ddfaf2766593fb69c8d6c615",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243283879,
-    "wof:lastmodified":1566587160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kisalar",
     "wof:parent_id":890464359,
     "wof:placetype":"locality",

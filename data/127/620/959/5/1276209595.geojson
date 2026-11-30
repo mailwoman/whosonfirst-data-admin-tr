@@ -26,6 +26,12 @@
     "lbl:bbox":"31.69139,40.37189,31.73139,40.41189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881746171211: \"7a25474b-1ae2-4774-9a61-ffe9a4eb0875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8184829
+        "gn:id":8184829,
+        "ovtr:id":"7a25474b-1ae2-4774-9a61-ffe9a4eb0875"
     },
     "wof:country":"TR",
     "wof:geomhash":"7a4a29c03940ee9221661abf67ca1031",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276209595,
-    "wof:lastmodified":1566583821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazilar",
     "wof:parent_id":890463577,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.14848,39.40186,35.18848,39.44186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512330869288: \"06ef2a9c-69e2-4a5c-aa6a-2421b9e5bcc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296244
+        "gn:id":296244,
+        "ovtr:id":"06ef2a9c-69e2-4a5c-aa6a-2421b9e5bcc9"
     },
     "wof:country":"TR",
     "wof:geomhash":"58c0b9c2294425d42c9814acb8c27eae",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226459081,
-    "wof:lastmodified":1566587630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarisarikaya",
     "wof:parent_id":1108709845,
     "wof:placetype":"locality",

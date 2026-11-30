@@ -26,6 +26,12 @@
     "lbl:bbox":"32.54151,41.55984,32.58151,41.59984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090856699661: \"512499f1-4717-4645-9efc-eb870d9288f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740099
+        "gn:id":740099,
+        "ovtr:id":"512499f1-4717-4645-9efc-eb870d9288f7"
     },
     "wof:country":"TR",
     "wof:geomhash":"b711d8a624a6e2e5c1ef6dea84524499",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655633,
-    "wof:lastmodified":1566582056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarifasil",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.27649,39.52151,35.31649,39.56151",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521601757159: \"7fa1ee96-4a9d-4097-86e4-f251fa436d45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310913
+        "gn:id":310913,
+        "ovtr:id":"7fa1ee96-4a9d-4097-86e4-f251fa436d45"
     },
     "wof:country":"TR",
     "wof:geomhash":"0eb42ef5fdb5db7495a1effd63bc3f63",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326555751,
-    "wof:lastmodified":1566582004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadili",
     "wof:parent_id":1108709845,
     "wof:placetype":"locality",

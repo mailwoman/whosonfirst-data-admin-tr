@@ -26,6 +26,12 @@
     "lbl:bbox":"29.36992,37.14336,29.40992,37.18336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672141068270: \"dafcd977-c10f-4409-9d74-f70d3acd44a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317865
+        "gn:id":317865,
+        "ovtr:id":"dafcd977-c10f-4409-9d74-f70d3acd44a4"
     },
     "wof:country":"TR",
     "wof:geomhash":"dcef9acb8d455b92e8128c5e5ca82b48",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293159839,
-    "wof:lastmodified":1566583271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cumaalani",
     "wof:parent_id":1108710015,
     "wof:placetype":"locality",

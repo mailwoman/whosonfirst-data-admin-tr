@@ -26,6 +26,12 @@
     "lbl:bbox":"32.60971,41.04198,32.64971,41.08198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661494001796: \"129df398-29ac-489c-9bfc-6327511930f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743670
+        "gn:id":743670,
+        "ovtr:id":"129df398-29ac-489c-9bfc-6327511930f0"
     },
     "wof:country":"TR",
     "wof:geomhash":"2bf410f927fa25632a1d64a1a5fb9ba9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292929565,
-    "wof:lastmodified":1566583177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayi",
     "wof:parent_id":890462641,
     "wof:placetype":"locality",

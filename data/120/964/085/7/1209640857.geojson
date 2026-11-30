@@ -26,6 +26,12 @@
     "lbl:bbox":"28.8818,38.25927,28.9218,38.29927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431821233669: \"4376b83c-07e7-4762-a833-44217000da8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10136798
+        "gn:id":10136798,
+        "ovtr:id":"4376b83c-07e7-4762-a833-44217000da8f"
     },
     "wof:country":"TR",
     "wof:geomhash":"65edac1b4039e11e927807a1304edace",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209640857,
-    "wof:lastmodified":1566584378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hazirlar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

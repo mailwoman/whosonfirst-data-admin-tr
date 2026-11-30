@@ -26,6 +26,12 @@
     "lbl:bbox":"27.21709,41.24214,27.25709,41.28214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354093979648: \"ae21bd89-1f3d-4e36-830b-66b10da7aa90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750181
+        "gn:id":750181,
+        "ovtr:id":"ae21bd89-1f3d-4e36-830b-66b10da7aa90"
     },
     "wof:country":"TR",
     "wof:geomhash":"0e9b8fe642b7bbab91903b3450d7b969",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276575229,
-    "wof:lastmodified":1566583970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkarakarli",
     "wof:parent_id":1108709583,
     "wof:placetype":"locality",

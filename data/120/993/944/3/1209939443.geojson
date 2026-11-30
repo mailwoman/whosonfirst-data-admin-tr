@@ -26,6 +26,12 @@
     "lbl:bbox":"36.46179,39.49884,36.50179,39.53884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234932432939: \"1bc1c9a6-7a92-45f7-88f8-8bef4e0e1e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325517
+        "gn:id":325517,
+        "ovtr:id":"1bc1c9a6-7a92-45f7-88f8-8bef4e0e1e1b"
     },
     "wof:country":"TR",
     "wof:geomhash":"85a0b5e239735744c1a087742132da1c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209939443,
-    "wof:lastmodified":1566584610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abdalli",
     "wof:parent_id":890460123,
     "wof:placetype":"locality",

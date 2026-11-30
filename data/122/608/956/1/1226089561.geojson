@@ -26,6 +26,12 @@
     "lbl:bbox":"31.39878,39.85193,31.43878,39.89193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003383921324: \"e7cf57bc-21f1-41f1-b509-ace0c07ce67a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":324672
+        "gn:id":324672,
+        "ovtr:id":"e7cf57bc-21f1-41f1-b509-ace0c07ce67a"
     },
     "wof:country":"TR",
     "wof:geomhash":"d4aa36ddd944650b7fddb3a5621761d5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226089561,
-    "wof:lastmodified":1566588041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydinci",
     "wof:parent_id":890463309,
     "wof:placetype":"locality",

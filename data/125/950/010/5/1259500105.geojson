@@ -26,6 +26,12 @@
     "lbl:bbox":"35.0284,41.61821,35.0684,41.65821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804045409624: \"9370a686-f9a9-4d95-a6a0-77927a90523f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7737608
+        "gn:id":7737608,
+        "ovtr:id":"9370a686-f9a9-4d95-a6a0-77927a90523f"
     },
     "wof:country":"TR",
     "wof:geomhash":"45c483472137a23faac69727cb0969d8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259500105,
-    "wof:lastmodified":1566587407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tirnali",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.65871,41.28411,32.69871,41.32411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888474078180: \"9f5d9fe9-ffea-4840-98fd-9b5bf13dfcdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737353
+        "gn:id":737353,
+        "ovtr:id":"9f5d9fe9-ffea-4840-98fd-9b5bf13dfcdc"
     },
     "wof:country":"TR",
     "wof:geomhash":"997b6d134bffc3f53014f477c4c11daf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242987375,
-    "wof:lastmodified":1566587046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaridana",
     "wof:parent_id":1108709837,
     "wof:placetype":"locality",

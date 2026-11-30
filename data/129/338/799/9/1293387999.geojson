@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0854,40.68466,36.1254,40.72466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463671771525: \"394b80c5-df52-4272-b59c-8ff4e4e5938e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737380
+        "gn:id":737380,
+        "ovtr:id":"394b80c5-df52-4272-b59c-8ff4e4e5938e"
     },
     "wof:country":"TR",
     "wof:geomhash":"c8ee663ff451988a5673c1c54041d350",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293387999,
-    "wof:lastmodified":1566582997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaribarakli",
     "wof:parent_id":890461583,
     "wof:placetype":"locality",

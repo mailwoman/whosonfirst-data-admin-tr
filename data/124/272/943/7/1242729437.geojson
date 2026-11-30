@@ -26,6 +26,12 @@
     "lbl:bbox":"33.7856,41.3447,33.8256,41.3847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249942896207: \"3a8d34e8-5997-4fd4-aee0-971e96140a7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8022983
+        "gn:id":8022983,
+        "ovtr:id":"3a8d34e8-5997-4fd4-aee0-971e96140a7f"
     },
     "wof:country":"TR",
     "wof:geomhash":"0f36a3da7de4eb5c0dfb38342c4a085b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242729437,
-    "wof:lastmodified":1566586761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikuyucak",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

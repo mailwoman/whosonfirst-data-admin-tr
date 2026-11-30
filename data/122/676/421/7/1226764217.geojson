@@ -26,6 +26,12 @@
     "lbl:bbox":"33.66516,39.06693,33.70516,39.10693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250148604666: \"703993a9-c11a-4c4f-9200-8003c854974a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7922704
+        "gn:id":7922704,
+        "ovtr:id":"703993a9-c11a-4c4f-9200-8003c854974a"
     },
     "wof:country":"TR",
     "wof:geomhash":"7e7656d17042715db88d27dc6d04f0cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226764217,
-    "wof:lastmodified":1566587926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Incebeyli",
     "wof:parent_id":1108709501,
     "wof:placetype":"locality",

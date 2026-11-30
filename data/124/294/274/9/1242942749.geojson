@@ -26,6 +26,12 @@
     "lbl:bbox":"30.42806,37.5725,30.46806,37.6125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700888712081: \"0815487b-652e-4d88-af83-6ab550148cac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":446967
+        "gn:id":446967,
+        "ovtr:id":"0815487b-652e-4d88-af83-6ab550148cac"
     },
     "wof:country":"TR",
     "wof:geomhash":"c2ebed85ce3bf955331e401a05a72eda",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242942749,
-    "wof:lastmodified":1566586793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kartalpinar",
     "wof:parent_id":890463173,
     "wof:placetype":"locality",

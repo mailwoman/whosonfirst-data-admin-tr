@@ -26,6 +26,12 @@
     "lbl:bbox":"27.7326,39.14732,27.7726,39.18732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582155170198: \"9ac527cb-7c7d-40d7-b12e-99b498ba84d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9985961
+        "gn:id":9985961,
+        "ovtr:id":"9ac527cb-7c7d-40d7-b12e-99b498ba84d6"
     },
     "wof:country":"TR",
     "wof:geomhash":"75dcaec742d15a5fc7af21043119b9e5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209029603,
-    "wof:lastmodified":1566584655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuk Yaya",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

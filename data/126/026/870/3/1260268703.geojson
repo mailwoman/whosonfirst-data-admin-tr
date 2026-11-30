@@ -26,6 +26,12 @@
     "lbl:bbox":"31.41206,36.79163,31.45206,36.83163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259837068773: \"447163e8-e287-4ecb-9b23-b5283d9ea4c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301640
+        "gn:id":301640,
+        "ovtr:id":"447163e8-e287-4ecb-9b23-b5283d9ea4c9"
     },
     "wof:country":"TR",
     "wof:geomhash":"e52ff9a7136f242c7509a404f75f0d8c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260268703,
-    "wof:lastmodified":1566585227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarilar",
     "wof:parent_id":890464359,
     "wof:placetype":"locality",

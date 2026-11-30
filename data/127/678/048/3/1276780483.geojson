@@ -26,6 +26,12 @@
     "lbl:bbox":"32.76489,41.66189,32.80489,41.70189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819309261857: \"0ed5839e-0959-4a57-a046-212141823755\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752118
+        "gn:id":752118,
+        "ovtr:id":"0ed5839e-0959-4a57-a046-212141823755"
     },
     "wof:country":"TR",
     "wof:geomhash":"12ebd02c195b9d2c5e40a3a62508be13",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276780483,
-    "wof:lastmodified":1566584082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alicli",
     "wof:parent_id":890463487,
     "wof:placetype":"locality",

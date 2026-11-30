@@ -26,6 +26,12 @@
     "lbl:bbox":"35.52487,41.20977,35.56487,41.24977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432889811042: \"90cbac27-ba1e-40a9-988e-be7f3d6e8c7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7698647
+        "gn:id":7698647,
+        "ovtr:id":"90cbac27-ba1e-40a9-988e-be7f3d6e8c7c"
     },
     "wof:country":"TR",
     "wof:geomhash":"40aa587b45d72439edeb2adc029f84a6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343287419,
-    "wof:lastmodified":1566582841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaplancik",
     "wof:parent_id":890463729,
     "wof:placetype":"locality",

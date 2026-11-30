@@ -26,6 +26,12 @@
     "lbl:bbox":"30.11653,38.3659,30.15653,38.4059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338220425044: \"7ec56ca6-073c-4fb2-914a-2791f9a226b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318079
+        "gn:id":318079,
+        "ovtr:id":"7ec56ca6-073c-4fb2-914a-2791f9a226b5"
     },
     "wof:country":"TR",
     "wof:geomhash":"73d84c2c795a94c2709f0c3d8a3b1e12",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209915143,
-    "wof:lastmodified":1566584328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Celioglu",
     "wof:parent_id":890461685,
     "wof:placetype":"locality",

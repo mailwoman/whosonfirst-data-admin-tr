@@ -26,6 +26,12 @@
     "lbl:bbox":"35.94504,38.41038,35.98504,38.45038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067494947718: \"42ad3c65-abcc-45ec-930b-e0da46ec191a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320809
+        "gn:id":320809,
+        "ovtr:id":"42ad3c65-abcc-45ec-930b-e0da46ec191a"
     },
     "wof:country":"TR",
     "wof:geomhash":"8c10cd9edbcf7b3296543c64917952a5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327476305,
-    "wof:lastmodified":1566581787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostanlik",
     "wof:parent_id":890461117,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.44417,38.34581,33.48417,38.38581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246903778389: \"74805eea-8532-4fad-9bf1-765bc85ae744\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7849350
+        "gn:id":7849350,
+        "ovtr:id":"74805eea-8532-4fad-9bf1-765bc85ae744"
     },
     "wof:country":"TR",
     "wof:geomhash":"4e0871deaa31780f3a22d4fbfbea1d43",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327158911,
-    "wof:lastmodified":1566581815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kumlu Yaylasi",
     "wof:parent_id":890462293,
     "wof:placetype":"locality",

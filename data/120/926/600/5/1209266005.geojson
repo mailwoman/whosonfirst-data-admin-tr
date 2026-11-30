@@ -26,6 +26,12 @@
     "lbl:bbox":"33.84981,41.22701,33.88981,41.26701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540925462123: \"6d105933-5449-4b65-b651-8ca85ae29539\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743901
+        "gn:id":743901,
+        "ovtr:id":"6d105933-5449-4b65-b651-8ca85ae29539"
     },
     "wof:country":"TR",
     "wof:geomhash":"7ba01c457dce7771ee6e892444c9e33a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209266005,
-    "wof:lastmodified":1566584754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kascilar",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

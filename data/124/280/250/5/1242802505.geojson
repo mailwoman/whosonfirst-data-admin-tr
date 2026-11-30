@@ -26,6 +26,12 @@
     "lbl:bbox":"30.99552,40.81517,31.03552,40.85517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986796846596: \"671c00e0-5ab9-4db2-b513-2878cebff597\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8145363
+        "gn:id":8145363,
+        "ovtr:id":"671c00e0-5ab9-4db2-b513-2878cebff597"
     },
     "wof:country":"TR",
     "wof:geomhash":"9888ae2d79ab6e57f102417359318382",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242802505,
-    "wof:lastmodified":1566586696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yayakbasi",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

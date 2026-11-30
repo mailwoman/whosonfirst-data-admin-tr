@@ -26,6 +26,12 @@
     "lbl:bbox":"40.14473,37.99864,40.18473,38.03864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240988389750: \"c8abad34-407b-422a-9d36-8311d75d48f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314558
+        "gn:id":314558,
+        "ovtr:id":"c8abad34-407b-422a-9d36-8311d75d48f0"
     },
     "wof:country":"TR",
     "wof:geomhash":"93470303d6c87d72fe32de9f7bc6cc53",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293346861,
-    "wof:lastmodified":1566583507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gevendere",
     "wof:parent_id":1108709981,
     "wof:placetype":"locality",

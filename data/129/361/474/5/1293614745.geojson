@@ -26,6 +26,12 @@
     "lbl:bbox":"38.79646,37.31273,38.83646,37.35273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688716478368: \"584fee4f-631c-44be-9d66-994e69f334e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302677
+        "gn:id":302677,
+        "ovtr:id":"584fee4f-631c-44be-9d66-994e69f334e8"
     },
     "wof:country":"TR",
     "wof:geomhash":"1d207d6e0830957f22b1ade4b10d0dff",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293614745,
-    "wof:lastmodified":1566583403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akziyaret",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

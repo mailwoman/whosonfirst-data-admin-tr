@@ -26,6 +26,12 @@
     "lbl:bbox":"33.74467,39.83801,33.78467,39.87801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781501759977: \"d55500a6-51b8-44a0-9367-86dfbcba874c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307914
+        "gn:id":307914,
+        "ovtr:id":"d55500a6-51b8-44a0-9367-86dfbcba874c"
     },
     "wof:country":"TR",
     "wof:geomhash":"6f6a0cf4165d362770e0d706b037c57f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243188889,
-    "wof:lastmodified":1566587106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilevli",
     "wof:parent_id":1108709351,
     "wof:placetype":"locality",

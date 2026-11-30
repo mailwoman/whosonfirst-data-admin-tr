@@ -26,6 +26,12 @@
     "lbl:bbox":"41.14052,41.11182,41.18052,41.15182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853441975252: \"80dc92c9-9bea-4c82-991d-432bf42399ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747307
+        "gn:id":747307,
+        "ovtr:id":"80dc92c9-9bea-4c82-991d-432bf42399ca"
     },
     "wof:country":"TR",
     "wof:geomhash":"bad5bc673cf0e382ae93fa300c27f818",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226167415,
-    "wof:lastmodified":1566587671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskiarmutluk",
     "wof:parent_id":890463175,
     "wof:placetype":"locality",

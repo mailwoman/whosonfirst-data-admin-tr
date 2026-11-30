@@ -26,6 +26,12 @@
     "lbl:bbox":"35.60713,38.20043,35.64713,38.24043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960055241115: \"b2a84ad7-6a19-426c-add4-3e1042360cb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322704
+        "gn:id":322704,
+        "ovtr:id":"b2a84ad7-6a19-426c-add4-3e1042360cb4"
     },
     "wof:country":"TR",
     "wof:geomhash":"8480989d07065656a56a8208f907d18a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276927661,
-    "wof:lastmodified":1566583914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aysepinar",
     "wof:parent_id":890462519,
     "wof:placetype":"locality",

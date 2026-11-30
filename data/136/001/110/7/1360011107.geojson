@@ -26,6 +26,12 @@
     "lbl:bbox":"32.55468,37.63796,32.59468,37.67796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041715604518: \"8eb551bc-02b4-43e2-b8d3-ff05a47062a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319381
+        "gn:id":319381,
+        "ovtr:id":"8eb551bc-02b4-43e2-b8d3-ff05a47062a3"
     },
     "wof:country":"TR",
     "wof:geomhash":"4054cb815ad9d9d32a22d54e1ad32b6e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360011107,
-    "wof:lastmodified":1566585883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cariklar",
     "wof:parent_id":890462363,
     "wof:placetype":"locality",

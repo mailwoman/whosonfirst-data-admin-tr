@@ -26,6 +26,12 @@
     "lbl:bbox":"39.15651,41.01819,39.19651,41.05819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823293329027: \"111cee65-62be-4e0d-9f98-f2d509b80cfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752006
+        "gn:id":752006,
+        "ovtr:id":"111cee65-62be-4e0d-9f98-f2d509b80cfb"
     },
     "wof:country":"TR",
     "wof:geomhash":"90cf092b7dd89677ac27d437241cc778",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209439757,
-    "wof:lastmodified":1566584808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambarli",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

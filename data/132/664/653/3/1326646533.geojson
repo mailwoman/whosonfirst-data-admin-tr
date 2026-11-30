@@ -26,6 +26,12 @@
     "lbl:bbox":"39.66698,40.89126,39.70698,40.93126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330284481001: \"267fbcda-3e0a-4838-8ecc-f7c834ebbd2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7548919
+        "gn:id":7548919,
+        "ovtr:id":"267fbcda-3e0a-4838-8ecc-f7c834ebbd2a"
     },
     "wof:country":"TR",
     "wof:geomhash":"f711fa757b00d5fc773032890f5639ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326646533,
-    "wof:lastmodified":1566582028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamislik",
     "wof:parent_id":890462527,
     "wof:placetype":"locality",

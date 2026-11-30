@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13083,36.92972,39.17083,36.96972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190115374128: \"ba54a415-e000-4990-9a2e-c0849e5f5f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305976
+        "gn:id":305976,
+        "ovtr:id":"ba54a415-e000-4990-9a2e-c0849e5f5f3b"
     },
     "wof:country":"TR",
     "wof:geomhash":"2e532d1cd1350efda8222647e6c35042",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360011291,
-    "wof:lastmodified":1566585879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyuchyuk-Dzhana",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

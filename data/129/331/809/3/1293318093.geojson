@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53028,41.22139,36.57028,41.26139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592424954601: \"20d759de-59e3-4d1f-a8f7-7a082271b5ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749056
+        "gn:id":749056,
+        "ovtr:id":"20d759de-59e3-4d1f-a8f7-7a082271b5ef"
     },
     "wof:country":"TR",
     "wof:geomhash":"2799e1c45b0ed226d4829ebb0b1ae494",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293318093,
-    "wof:lastmodified":1566583028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cinarlik",
     "wof:parent_id":890461645,
     "wof:placetype":"locality",

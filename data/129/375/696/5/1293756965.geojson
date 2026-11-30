@@ -26,6 +26,12 @@
     "lbl:bbox":"32.30837,40.72382,32.34837,40.76382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406005763264: \"584ca058-5e46-4c49-a5df-40b940e84cf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8195077
+        "gn:id":8195077,
+        "ovtr:id":"584ca058-5e46-4c49-a5df-40b940e84cf6"
     },
     "wof:country":"TR",
     "wof:geomhash":"22a4d40c151dacff494892c54643d79d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293756965,
-    "wof:lastmodified":1566583660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeyneler",
     "wof:parent_id":890462117,
     "wof:placetype":"locality",

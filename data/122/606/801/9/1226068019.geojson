@@ -26,6 +26,12 @@
     "lbl:bbox":"36.95639,39.49631,36.99639,39.53631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113776110083: \"66094c11-ba37-4a91-993b-22f3a386a40d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296539
+        "gn:id":296539,
+        "ovtr:id":"66094c11-ba37-4a91-993b-22f3a386a40d"
     },
     "wof:country":"TR",
     "wof:geomhash":"6cae8e47f975ce9ea00199a919189cb8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226068019,
-    "wof:lastmodified":1566588065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariada",
     "wof:parent_id":890460725,
     "wof:placetype":"locality",

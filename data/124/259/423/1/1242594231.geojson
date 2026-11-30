@@ -26,6 +26,12 @@
     "lbl:bbox":"37.46219,40.274,37.50219,40.314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031445085681: \"4573eef1-4cd9-48ff-8477-6ed7e227f3e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752898
+        "gn:id":752898,
+        "ovtr:id":"4573eef1-4cd9-48ff-8477-6ed7e227f3e9"
     },
     "wof:country":"TR",
     "wof:geomhash":"23be13be4be3574087697831b13ba57c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242594231,
-    "wof:lastmodified":1566586779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abdurrahmanli",
     "wof:parent_id":1108709833,
     "wof:placetype":"locality",

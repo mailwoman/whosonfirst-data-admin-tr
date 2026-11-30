@@ -26,6 +26,12 @@
     "lbl:bbox":"33.37243,40.89795,33.41243,40.93795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703867295041: \"141602e0-6fb4-4a22-bf49-7b317b045ddf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747838
+        "gn:id":747838,
+        "ovtr:id":"141602e0-6fb4-4a22-bf49-7b317b045ddf"
     },
     "wof:country":"TR",
     "wof:geomhash":"02d5609d04d69fa7c079cc1f9dfd1fd5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293614027,
-    "wof:lastmodified":1566583404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesildumlupinar",
     "wof:parent_id":890461135,
     "wof:placetype":"locality",

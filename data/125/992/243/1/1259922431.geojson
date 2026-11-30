@@ -26,6 +26,12 @@
     "lbl:bbox":"35.69571,38.8739,35.73571,38.9139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105326630000: \"85208b26-858a-4ba4-bd9d-76d8b208428b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10958954
+        "gn:id":10958954,
+        "ovtr:id":"85208b26-858a-4ba4-bd9d-76d8b208428b"
     },
     "wof:country":"TR",
     "wof:geomhash":"42e8c37f045a347efa669186831dbf16",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259922431,
-    "wof:lastmodified":1566587427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarmisakli",
     "wof:parent_id":890463863,
     "wof:placetype":"locality",

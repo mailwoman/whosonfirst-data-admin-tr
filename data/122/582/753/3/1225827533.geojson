@@ -26,6 +26,12 @@
     "lbl:bbox":"30.58805,37.26359,30.62805,37.30359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763072020182: \"dcb97a20-3925-41be-a9dd-2d4219fc7f75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8208051
+        "gn:id":8208051,
+        "ovtr:id":"dcb97a20-3925-41be-a9dd-2d4219fc7f75"
     },
     "wof:country":"TR",
     "wof:geomhash":"28f720bb39c9175ad87b9ed9f1a758f3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225827533,
-    "wof:lastmodified":1566588129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koletasi",
     "wof:parent_id":890460843,
     "wof:placetype":"locality",

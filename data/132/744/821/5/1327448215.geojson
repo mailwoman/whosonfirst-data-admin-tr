@@ -26,6 +26,12 @@
     "lbl:bbox":"34.41704,39.79156,34.45704,39.83156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703355854423: \"5c860da6-1bf2-47ed-85f7-4020312f7ce3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":312925
+        "gn:id":312925,
+        "ovtr:id":"5c860da6-1bf2-47ed-85f7-4020312f7ce3"
     },
     "wof:country":"TR",
     "wof:geomhash":"443ed236be20973848e2ad8e0093b678",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327448215,
-    "wof:lastmodified":1566582091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciusagi",
     "wof:parent_id":1108709999,
     "wof:placetype":"locality",

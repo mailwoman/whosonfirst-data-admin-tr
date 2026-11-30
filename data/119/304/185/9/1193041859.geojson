@@ -26,6 +26,12 @@
     "lbl:bbox":"38.41478,37.13888,38.45478,37.17888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527554069021: \"a1977767-855e-4737-bc05-851d85d40603\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296448
+        "gn:id":296448,
+        "ovtr:id":"a1977767-855e-4737-bc05-851d85d40603"
     },
     "wof:country":"TR",
     "wof:geomhash":"2245d63f5b9440abee11cc9142da0ace",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193041859,
-    "wof:lastmodified":1566584995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaridemirci",
     "wof:parent_id":890461643,
     "wof:placetype":"locality",

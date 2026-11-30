@@ -26,6 +26,12 @@
     "lbl:bbox":"34.04927,38.28245,34.08927,38.32245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095448141716: \"c83be2c6-62fd-4181-af1e-22fc84e1d0cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":302225
+        "gn:id":302225,
+        "ovtr:id":"c83be2c6-62fd-4181-af1e-22fc84e1d0cb"
     },
     "wof:country":"TR",
     "wof:geomhash":"4349060909eed91614c99ad48c1ca656",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310031239,
-    "wof:lastmodified":1566585695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saglik",
     "wof:parent_id":890461771,
     "wof:placetype":"locality",

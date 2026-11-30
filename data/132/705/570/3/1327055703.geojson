@@ -26,6 +26,12 @@
     "lbl:bbox":"36.58833,38.0975,36.62833,38.1375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860831273693: \"e7a773e3-b3fd-4e6f-a4e6-cfc8b893fac4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310505
+        "gn:id":310505,
+        "ovtr:id":"e7a773e3-b3fd-4e6f-a4e6-cfc8b893fac4"
     },
     "wof:country":"TR",
     "wof:geomhash":"a29f583901144e6e714eb4b32939cbff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327055703,
-    "wof:lastmodified":1566581871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanlikavak",
     "wof:parent_id":890461673,
     "wof:placetype":"locality",

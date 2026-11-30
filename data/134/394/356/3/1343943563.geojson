@@ -26,6 +26,12 @@
     "lbl:bbox":"32.29191,36.3003,32.33191,36.3403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744554417399: \"2886b760-8611-4825-8fed-1b10981febb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":310846
+        "gn:id":310846,
+        "ovtr:id":"2886b760-8611-4825-8fed-1b10981febb3"
     },
     "wof:country":"TR",
     "wof:geomhash":"49001b17d57d6f8c2f9a8ad53f4c2af8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343943563,
-    "wof:lastmodified":1566582656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calipinar",
     "wof:parent_id":890461675,
     "wof:placetype":"locality",

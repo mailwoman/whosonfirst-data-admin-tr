@@ -26,6 +26,12 @@
     "lbl:bbox":"29.64312,40.97773,29.68312,41.01773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004428110658: \"28288c35-4dc6-4375-9aa8-752162510fc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8623108
+        "gn:id":8623108,
+        "ovtr:id":"28288c35-4dc6-4375-9aa8-752162510fc5"
     },
     "wof:country":"TR",
     "wof:geomhash":"37bb537cb5bef0fde44a87ef120f821f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310359009,
-    "wof:lastmodified":1566585735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cengili",
     "wof:parent_id":890461727,
     "wof:placetype":"locality",

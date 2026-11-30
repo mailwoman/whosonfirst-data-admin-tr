@@ -26,6 +26,12 @@
     "lbl:bbox":"33.53585,40.31633,33.57585,40.35633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404504501697: \"3efdcb8c-6869-496a-b161-f770caa177a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747560
+        "gn:id":747560,
+        "ovtr:id":"3efdcb8c-6869-496a-b161-f770caa177a2"
     },
     "wof:country":"TR",
     "wof:geomhash":"8a1eea46d4c3b73c44ea263e89100108",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243479239,
-    "wof:lastmodified":1566586876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmapinar",
     "wof:parent_id":1108709611,
     "wof:placetype":"locality",

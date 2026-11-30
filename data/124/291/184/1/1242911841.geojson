@@ -27,6 +27,12 @@
     "lbl:bbox":"36.52667,38.81528,36.56667,38.85528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670175687702: \"bab7ad4c-e63f-4094-8708-a0f76808bff4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323286
+        "gn:id":323286,
+        "ovtr:id":"bab7ad4c-e63f-4094-8708-a0f76808bff4"
     },
     "wof:country":"TR",
     "wof:geomhash":"063361637a638fc782952e25fd420734",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242911841,
-    "wof:lastmodified":1566587064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagikizilcevlik",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

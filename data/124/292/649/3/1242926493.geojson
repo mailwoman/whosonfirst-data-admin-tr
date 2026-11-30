@@ -26,6 +26,12 @@
     "lbl:bbox":"27.77167,38.01768,27.81167,38.05768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994548137324: \"a4bf05ed-f348-4f57-82d7-4d25cf572036\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305920
+        "gn:id":305920,
+        "ovtr:id":"a4bf05ed-f348-4f57-82d7-4d25cf572036"
     },
     "wof:country":"TR",
     "wof:geomhash":"844a833cccfb01775b334aa4e0410a12",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242926493,
-    "wof:lastmodified":1566586773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukkemerdere",
     "wof:parent_id":890462119,
     "wof:placetype":"locality",

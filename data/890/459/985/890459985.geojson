@@ -16,6 +16,12 @@
     "lbl:bbox":"41.03472,37.84833,41.07472,37.88833",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964274272387: \"b097cd51-4f6c-4e7f-8e5a-3341e9208bfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,6 +46,7 @@
     "wof:concordances":{
         "gn:id":322076,
         "gp:id":2343786,
+        "ovtr:id":"b097cd51-4f6c-4e7f-8e5a-3341e9208bfc",
         "qs_pg:id":80139
     },
     "wof:country":"TR",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":890459985,
-    "wof:lastmodified":1566586569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balp\u0131nar",
     "wof:parent_id":1108709725,
     "wof:placetype":"locality",

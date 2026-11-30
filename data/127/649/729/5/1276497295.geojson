@@ -26,6 +26,12 @@
     "lbl:bbox":"35.78399,38.15201,35.82399,38.19201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753215833870: \"7134fec8-6d3c-4300-884a-9c46794e9fab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320162
+        "gn:id":320162,
+        "ovtr:id":"7134fec8-6d3c-4300-884a-9c46794e9fab"
     },
     "wof:country":"TR",
     "wof:geomhash":"882cef2d58b3943fb7299496723059d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276497295,
-    "wof:lastmodified":1566584069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukkunye",
     "wof:parent_id":890462519,
     "wof:placetype":"locality",

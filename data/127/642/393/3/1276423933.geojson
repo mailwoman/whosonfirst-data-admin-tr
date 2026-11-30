@@ -26,6 +26,12 @@
     "lbl:bbox":"30.88764,40.45194,30.92764,40.49194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901265502305: \"d396ac69-b5df-419b-87fd-9888c80021f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751919
+        "gn:id":751919,
+        "ovtr:id":"d396ac69-b5df-419b-87fd-9888c80021f4"
     },
     "wof:country":"TR",
     "wof:geomhash":"1437abcc2fe045ca19e20b60c5a6cf88",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276423933,
-    "wof:lastmodified":1566583770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arikcayiri",
     "wof:parent_id":890461159,
     "wof:placetype":"locality",

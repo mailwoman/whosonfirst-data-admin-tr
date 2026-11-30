@@ -26,6 +26,12 @@
     "lbl:bbox":"26.95778,39.91028,26.99778,39.95028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284556225314: \"58d91bf1-2f67-42a1-bb89-61a410b97c6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322011
+        "gn:id":322011,
+        "ovtr:id":"58d91bf1-2f67-42a1-bb89-61a410b97c6d"
     },
     "wof:country":"TR",
     "wof:geomhash":"4b5bcd9806e4534b575d658495f0d205",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226725883,
-    "wof:lastmodified":1566587583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bardakcilar",
     "wof:parent_id":890461697,
     "wof:placetype":"locality",

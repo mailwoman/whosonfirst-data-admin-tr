@@ -26,6 +26,12 @@
     "lbl:bbox":"35.06137,39.77961,35.10137,39.81961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346785158644: \"34fdcda8-7df7-41c4-88d8-34a57cea3089\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322604
+        "gn:id":322604,
+        "ovtr:id":"34fdcda8-7df7-41c4-88d8-34a57cea3089"
     },
     "wof:country":"TR",
     "wof:geomhash":"0423ee7d958eaf0b886159f79c83dbeb",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209439729,
-    "wof:lastmodified":1566584808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babali",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

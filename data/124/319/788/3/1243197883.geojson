@@ -26,6 +26,12 @@
     "lbl:bbox":"40.47205,40.98676,40.51205,41.02676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104610680724: \"6bdbaa04-652a-41dc-a3c5-adca2b3a2ec1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8641648
+        "gn:id":8641648,
+        "ovtr:id":"6bdbaa04-652a-41dc-a3c5-adca2b3a2ec1"
     },
     "wof:country":"TR",
     "wof:geomhash":"7c49e04baef9e5250fe61df8f0b2a201",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243197883,
-    "wof:lastmodified":1566587183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bildircinkoy",
     "wof:parent_id":1108709745,
     "wof:placetype":"locality",

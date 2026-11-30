@@ -26,6 +26,12 @@
     "lbl:bbox":"29.57861,38.33694,29.61861,38.37694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054816981464: \"47201818-a5c1-4583-abcc-07211f25c6ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":318176
+        "gn:id":318176,
+        "ovtr:id":"47201818-a5c1-4583-abcc-07211f25c6ae"
     },
     "wof:country":"TR",
     "wof:geomhash":"93b38c6a0cca4cc696ae9f2a5134dce8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310526959,
-    "wof:lastmodified":1566585565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cokakli",
     "wof:parent_id":1108709623,
     "wof:placetype":"locality",

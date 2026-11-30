@@ -26,6 +26,12 @@
     "lbl:bbox":"27.30928,39.79344,27.34928,39.83344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830182953548: \"ad3ba0e5-76e2-41a5-9a4e-e035bdde9477\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7503328
+        "gn:id":7503328,
+        "ovtr:id":"ad3ba0e5-76e2-41a5-9a4e-e035bdde9477"
     },
     "wof:country":"TR",
     "wof:geomhash":"8c336a73f1ceb103cce216548d5aeaa2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326493505,
-    "wof:lastmodified":1566581932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovanci",
     "wof:parent_id":1108709985,
     "wof:placetype":"locality",

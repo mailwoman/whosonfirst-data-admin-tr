@@ -26,6 +26,12 @@
     "lbl:bbox":"30.46376,38.53762,30.50376,38.57762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303205305259: \"fdda8f44-a2b1-40d5-8c16-e4788d111eb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8229844
+        "gn:id":8229844,
+        "ovtr:id":"fdda8f44-a2b1-40d5-8c16-e4788d111eb0"
     },
     "wof:country":"TR",
     "wof:geomhash":"1388fda86cc1de8d12336a358463c119",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293105127,
-    "wof:lastmodified":1566583641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocyatagi",
     "wof:parent_id":890463725,
     "wof:placetype":"locality",

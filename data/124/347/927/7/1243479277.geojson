@@ -26,6 +26,12 @@
     "lbl:bbox":"33.51333,39.63,33.55333,39.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444653800728: \"f7cf147d-d424-49d8-9e62-39e6e571cfc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":306578
+        "gn:id":306578,
+        "ovtr:id":"f7cf147d-d424-49d8-9e62-39e6e571cfc0"
     },
     "wof:country":"TR",
     "wof:geomhash":"f9c3c5f41d78c7d5081260e6b27136bb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243479277,
-    "wof:lastmodified":1566586889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konurhaciobasi",
     "wof:parent_id":890464139,
     "wof:placetype":"locality",

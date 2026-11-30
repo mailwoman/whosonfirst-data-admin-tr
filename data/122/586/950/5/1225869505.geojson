@@ -26,6 +26,12 @@
     "lbl:bbox":"30.53921,40.68576,30.57921,40.72576",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512126908370: \"1aae0624-529d-458d-bb90-0ce82f80d326\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8279694
+        "gn:id":8279694,
+        "ovtr:id":"1aae0624-529d-458d-bb90-0ce82f80d326"
     },
     "wof:country":"TR",
     "wof:geomhash":"a7a873fc1dd451d76222c8cb3734c0a8",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1225869505,
-    "wof:lastmodified":1566587809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazanci",
     "wof:parent_id":890463201,
     "wof:placetype":"locality",

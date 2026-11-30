@@ -26,6 +26,12 @@
     "lbl:bbox":"34.38404,39.92718,34.42404,39.96718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550475379946: \"3ce4f651-97bb-4907-aeeb-00b1f35e8ec9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320055
+        "gn:id":320055,
+        "ovtr:id":"3ce4f651-97bb-4907-aeeb-00b1f35e8ec9"
     },
     "wof:country":"TR",
     "wof:geomhash":"7fa3167157ec53b01205e888f2f9e99f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209439679,
-    "wof:lastmodified":1566584800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cadirardic",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

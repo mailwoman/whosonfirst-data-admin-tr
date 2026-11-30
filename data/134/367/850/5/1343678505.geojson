@@ -27,6 +27,12 @@
     "lbl:bbox":"30.34861,39.25944,30.38861,39.29944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261336667889: \"a136387d-680f-4f42-ba5c-0503bf7ffd27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317656
+        "gn:id":317656,
+        "ovtr:id":"a136387d-680f-4f42-ba5c-0503bf7ffd27"
     },
     "wof:country":"TR",
     "wof:geomhash":"a4ba7e0e3a396ec0421583c43ed1aa95",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343678505,
-    "wof:lastmodified":1566582640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damlalikaraagac",
     "wof:parent_id":890461533,
     "wof:placetype":"locality",

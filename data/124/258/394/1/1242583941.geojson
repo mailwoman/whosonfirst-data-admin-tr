@@ -26,6 +26,12 @@
     "lbl:bbox":"30.49722,38.8925,30.53722,38.9325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895400472271: \"974937f3-eb06-47d4-8451-41566f971b78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297650
+        "gn:id":297650,
+        "ovtr:id":"974937f3-eb06-47d4-8451-41566f971b78"
     },
     "wof:country":"TR",
     "wof:geomhash":"16084125bc10165ea8569d3ed8465240",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242583941,
-    "wof:lastmodified":1566586821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarimca",
     "wof:parent_id":890461281,
     "wof:placetype":"locality",

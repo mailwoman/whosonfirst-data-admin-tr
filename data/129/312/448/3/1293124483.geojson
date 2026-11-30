@@ -26,6 +26,12 @@
     "lbl:bbox":"35.78643,37.23627,35.82643,37.27627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518026208276: \"94e9270f-bb9c-4791-a098-e9a4a6922849\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7642640
+        "gn:id":7642640,
+        "ovtr:id":"94e9270f-bb9c-4791-a098-e9a4a6922849"
     },
     "wof:country":"TR",
     "wof:geomhash":"cfaad6abf61f63b3594487294febf457",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293124483,
-    "wof:lastmodified":1566583279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camizagili",
     "wof:parent_id":890460553,
     "wof:placetype":"locality",

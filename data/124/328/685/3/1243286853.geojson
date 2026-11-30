@@ -26,6 +26,12 @@
     "lbl:bbox":"30.91994,40.88896,30.95994,40.92896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533953029636: \"38dc40fb-095e-40d4-8f72-fe9ecac20710\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8140622
+        "gn:id":8140622,
+        "ovtr:id":"38dc40fb-095e-40d4-8f72-fe9ecac20710"
     },
     "wof:country":"TR",
     "wof:geomhash":"b86832219445acce828fb9d06d825162",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243286853,
-    "wof:lastmodified":1566587152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igdir",
     "wof:parent_id":890464119,
     "wof:placetype":"locality",

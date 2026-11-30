@@ -26,6 +26,12 @@
     "lbl:bbox":"41.45369,39.98206,41.49369,40.02206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001941068412: \"2e99c293-a9c0-4470-a710-1df08bcbeead\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740601
+        "gn:id":740601,
+        "ovtr:id":"2e99c293-a9c0-4470-a710-1df08bcbeead"
     },
     "wof:country":"TR",
     "wof:geomhash":"cf41fa5e126146c9695c889a42b778ab",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276837103,
-    "wof:lastmodified":1566584177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saksi",
     "wof:parent_id":1108709803,
     "wof:placetype":"locality",

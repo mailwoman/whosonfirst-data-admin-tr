@@ -26,6 +26,12 @@
     "lbl:bbox":"30.0883,38.08291,30.1283,38.12291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601582734671: \"bfa6454d-becb-4381-8ec3-3a9577608b74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8227214
+        "gn:id":8227214,
+        "ovtr:id":"bfa6454d-becb-4381-8ec3-3a9577608b74"
     },
     "wof:country":"TR",
     "wof:geomhash":"cbca5737125b2e043fb4679b7b5b13c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243455131,
-    "wof:lastmodified":1566587128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tugayli",
     "wof:parent_id":890461199,
     "wof:placetype":"locality",

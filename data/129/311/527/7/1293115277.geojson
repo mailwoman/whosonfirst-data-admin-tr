@@ -26,6 +26,12 @@
     "lbl:bbox":"44.10455,37.90508,44.14455,37.94508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807085767721: \"6d63026d-ae82-42f1-9d00-2646cc6d1ea1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323455
+        "gn:id":323455,
+        "ovtr:id":"6d63026d-ae82-42f1-9d00-2646cc6d1ea1"
     },
     "wof:country":"TR",
     "wof:geomhash":"d03fb5599a8cebe0262657f7985fe981",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293115277,
-    "wof:lastmodified":1566583569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Dikme",
     "wof:parent_id":890460983,
     "wof:placetype":"locality",

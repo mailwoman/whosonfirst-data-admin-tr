@@ -26,6 +26,12 @@
     "lbl:bbox":"37.70578,40.81867,37.74578,40.85867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088798050527: \"a46fce65-eaba-4231-94a5-2295c547bcc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747589
+        "gn:id":747589,
+        "ovtr:id":"a46fce65-eaba-4231-94a5-2295c547bcc2"
     },
     "wof:country":"TR",
     "wof:geomhash":"9e33876742e03cff1d659f2d893e0a2c",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209532285,
-    "wof:lastmodified":1566584311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmacukuru",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

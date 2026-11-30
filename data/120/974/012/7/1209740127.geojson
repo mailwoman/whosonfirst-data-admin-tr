@@ -26,6 +26,12 @@
     "lbl:bbox":"28.71309,37.25164,28.75309,37.29164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789855663244: \"c8962745-fb93-480e-88ba-8dec751dec34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296064
+        "gn:id":296064,
+        "ovtr:id":"c8962745-fb93-480e-88ba-8dec751dec34"
     },
     "wof:country":"TR",
     "wof:geomhash":"7cebb86b8392f4a6cea0d0050425d8da",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209740127,
-    "wof:lastmodified":1566584726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurukoglu",
     "wof:parent_id":890464307,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.64733,41.19234,31.68733,41.23234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271749971859: \"965f3c08-9dc0-46ca-bd3d-a111a6d3cd37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751628
+        "gn:id":751628,
+        "ovtr:id":"965f3c08-9dc0-46ca-bd3d-a111a6d3cd37"
     },
     "wof:country":"TR",
     "wof:geomhash":"fba25db2a9edbcad4b8194efe93d91cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327456607,
-    "wof:lastmodified":1566582133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asarli",
     "wof:parent_id":890462743,
     "wof:placetype":"locality",

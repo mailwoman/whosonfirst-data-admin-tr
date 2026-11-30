@@ -26,6 +26,12 @@
     "lbl:bbox":"32.44676,41.74955,32.48676,41.78955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029060336935: \"98a5a52c-9336-4612-ba62-b663e989c3ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8028594
+        "gn:id":8028594,
+        "ovtr:id":"98a5a52c-9336-4612-ba62-b663e989c3ba"
     },
     "wof:country":"TR",
     "wof:geomhash":"52df58915334a8363685bfe9b43e006d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310230523,
-    "wof:lastmodified":1566585401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakrazbuz",
     "wof:parent_id":890460803,
     "wof:placetype":"locality",

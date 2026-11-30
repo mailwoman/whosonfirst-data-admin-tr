@@ -26,6 +26,12 @@
     "lbl:bbox":"32.79623,37.77262,32.83623,37.81262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040765477123: \"a887aaa5-934d-4dd5-b562-41366cb08dc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":322260
+        "gn:id":322260,
+        "ovtr:id":"a887aaa5-934d-4dd5-b562-41366cb08dc4"
     },
     "wof:country":"TR",
     "wof:geomhash":"c9a4bc12ac6be48a1a0e07c8b51e2021",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326655723,
-    "wof:lastmodified":1566582054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakirtolu",
     "wof:parent_id":1108709627,
     "wof:placetype":"locality",

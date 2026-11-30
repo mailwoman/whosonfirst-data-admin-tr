@@ -26,6 +26,12 @@
     "lbl:bbox":"35.96468,41.03582,36.00468,41.07582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249062085530: \"de44d332-bd64-4210-8d8f-966c04bbe31d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741910
+        "gn:id":741910,
+        "ovtr:id":"de44d332-bd64-4210-8d8f-966c04bbe31d"
     },
     "wof:country":"TR",
     "wof:geomhash":"568a09fbdc2cf23a26fc2217e0b067e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327159785,
-    "wof:lastmodified":1566581805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuzualan",
     "wof:parent_id":890462155,
     "wof:placetype":"locality",

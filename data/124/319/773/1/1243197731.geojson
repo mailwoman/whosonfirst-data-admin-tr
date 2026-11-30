@@ -26,6 +26,12 @@
     "lbl:bbox":"36.98047,40.26854,37.02047,40.30854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518073800073: \"e41e9d71-d7df-42f7-9655-401b6a6cb400\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7691129
+        "gn:id":7691129,
+        "ovtr:id":"e41e9d71-d7df-42f7-9655-401b6a6cb400"
     },
     "wof:country":"TR",
     "wof:geomhash":"1d5455fc3c8979128d19a36fb638c695",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243197731,
-    "wof:lastmodified":1566587186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilelma",
     "wof:parent_id":890463229,
     "wof:placetype":"locality",

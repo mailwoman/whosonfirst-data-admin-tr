@@ -26,6 +26,12 @@
     "lbl:bbox":"32.78251,40.47439,32.82251,40.51439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384027288291: \"b749f9af-a727-46fc-ad75-2dd9cf63b830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737495
+        "gn:id":737495,
+        "ovtr:id":"b749f9af-a727-46fc-ad75-2dd9cf63b830"
     },
     "wof:country":"TR",
     "wof:geomhash":"b48a7072f62efcbe0d451cdcfad17b35",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310130589,
-    "wof:lastmodified":1566585450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildirimhacilar",
     "wof:parent_id":890464243,
     "wof:placetype":"locality",

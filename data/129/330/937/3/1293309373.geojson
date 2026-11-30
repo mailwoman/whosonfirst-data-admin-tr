@@ -26,6 +26,12 @@
     "lbl:bbox":"34.92922,39.93332,34.96922,39.97332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393786562395: \"5fd70a94-08a6-4857-8785-19168d63e4fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320159
+        "gn:id":320159,
+        "ovtr:id":"5fd70a94-08a6-4857-8785-19168d63e4fa"
     },
     "wof:country":"TR",
     "wof:geomhash":"538f88ef5336c75e9619ab2dc1e0a3ae",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293309373,
-    "wof:lastmodified":1566583054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukmahal",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

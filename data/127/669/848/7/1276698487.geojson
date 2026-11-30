@@ -26,6 +26,12 @@
     "lbl:bbox":"33.79978,41.23563,33.83978,41.27563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520413036213: \"f5cbb2b6-c9c3-4b09-9d52-b78b0b66fef0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":745741
+        "gn:id":745741,
+        "ovtr:id":"f5cbb2b6-c9c3-4b09-9d52-b78b0b66fef0"
     },
     "wof:country":"TR",
     "wof:geomhash":"faf6ebc15a7fa24df134e47347d68a0f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276698487,
-    "wof:lastmodified":1566583840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sermettin",
     "wof:parent_id":890463421,
     "wof:placetype":"locality",

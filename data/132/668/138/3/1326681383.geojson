@@ -26,6 +26,12 @@
     "lbl:bbox":"33.35701,41.27416,33.39701,41.31416",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093625949057: \"d402d4ba-c475-4e09-9955-aeaed72be90d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738558
+        "gn:id":738558,
+        "ovtr:id":"d402d4ba-c475-4e09-9955-aeaed72be90d"
     },
     "wof:country":"TR",
     "wof:geomhash":"dc6078de5a4df61cd91dd4c42033e5e3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326681383,
-    "wof:lastmodified":1566581743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuzakli",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

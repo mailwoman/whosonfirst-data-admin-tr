@@ -26,6 +26,12 @@
     "lbl:bbox":"42.10837,40.41015,42.14837,40.45015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493382293005: \"ea40174e-63c5-4d49-b584-978d40c3ff81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738332
+        "gn:id":738332,
+        "ovtr:id":"ea40174e-63c5-4d49-b584-978d40c3ff81"
     },
     "wof:country":"TR",
     "wof:geomhash":"0182de707ec7b520f3472cf871cf294c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243409077,
-    "wof:lastmodified":1566586864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dokuzdegirmen",
     "wof:parent_id":890463473,
     "wof:placetype":"locality",

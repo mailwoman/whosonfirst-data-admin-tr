@@ -26,6 +26,12 @@
     "lbl:bbox":"33.33899,41.20429,33.37899,41.24429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423604009892: \"c46eac49-7f82-4790-abe2-097018a7dc40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737218
+        "gn:id":737218,
+        "ovtr:id":"c46eac49-7f82-4790-abe2-097018a7dc40"
     },
     "wof:country":"TR",
     "wof:geomhash":"6cfab76451614b7ae605c7404818b17b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310247599,
-    "wof:lastmodified":1566585395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukariyazi",
     "wof:parent_id":890461625,
     "wof:placetype":"locality",

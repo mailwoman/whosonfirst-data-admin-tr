@@ -26,6 +26,12 @@
     "lbl:bbox":"30.2269,39.79711,30.2669,39.83711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934184635988: \"36787f82-f5cc-467a-9eb9-6115f735cd50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303613
+        "gn:id":303613,
+        "ovtr:id":"36787f82-f5cc-467a-9eb9-6115f735cd50"
     },
     "wof:country":"TR",
     "wof:geomhash":"690d801e4952bc480546bcb050506ce9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310172109,
-    "wof:lastmodified":1566585659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oklubali",
     "wof:parent_id":1108709213,
     "wof:placetype":"locality",

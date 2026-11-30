@@ -26,6 +26,12 @@
     "lbl:bbox":"31.21829,41.07346,31.25829,41.11346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324052025476: \"0f916beb-c5af-46e1-9755-5b8f71193f40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739029
+        "gn:id":739029,
+        "ovtr:id":"0f916beb-c5af-46e1-9755-5b8f71193f40"
     },
     "wof:country":"TR",
     "wof:geomhash":"0e40b02d405eca25c31b55a1644d51e7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225968953,
-    "wof:lastmodified":1566587875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayhanli",
     "wof:parent_id":890461627,
     "wof:placetype":"locality",

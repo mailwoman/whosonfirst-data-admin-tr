@@ -26,6 +26,12 @@
     "lbl:bbox":"35.57537,40.23709,35.61537,40.27709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618685427887: \"e8410ca4-8df6-4e2b-bc62-476abb1c9595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":750908
+        "gn:id":750908,
+        "ovtr:id":"e8410ca4-8df6-4e2b-bc62-476abb1c9595"
     },
     "wof:country":"TR",
     "wof:geomhash":"7f21af31f9bdbfca7e92b6f8c8375fa6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209840383,
-    "wof:lastmodified":1566584426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskiderbent",
     "wof:parent_id":890461509,
     "wof:placetype":"locality",

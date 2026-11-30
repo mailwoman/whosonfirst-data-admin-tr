@@ -26,6 +26,12 @@
     "lbl:bbox":"32.45594,40.90961,32.49594,40.94961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051358907062: \"cddd3bda-3277-4e60-bfd7-00936226fdd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737910
+        "gn:id":737910,
+        "ovtr:id":"cddd3bda-3277-4e60-bfd7-00936226fdd9"
     },
     "wof:country":"TR",
     "wof:geomhash":"b03e0669fa5d997a8d876843541bcb4d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343286491,
-    "wof:lastmodified":1566582844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukyayalar",
     "wof:parent_id":890462325,
     "wof:placetype":"locality",

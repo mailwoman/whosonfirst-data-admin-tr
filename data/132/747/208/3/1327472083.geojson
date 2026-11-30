@@ -26,6 +26,12 @@
     "lbl:bbox":"33.83801,39.22737,33.87801,39.26737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504662279341: \"c2abe12d-1217-4fe2-a468-d024ed57f600\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320044
+        "gn:id":320044,
+        "ovtr:id":"c2abe12d-1217-4fe2-a468-d024ed57f600"
     },
     "wof:country":"TR",
     "wof:geomhash":"922af028645892e4b106c1a2bd20f157",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327472083,
-    "wof:lastmodified":1566581788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cadirlikormehmet",
     "wof:parent_id":890461851,
     "wof:placetype":"locality",

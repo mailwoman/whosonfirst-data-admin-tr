@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42207,38.60317,36.46207,38.64317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605993664282: \"2ae068dc-fa88-48d7-add5-4826b8165a3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":296508
+        "gn:id":296508,
+        "ovtr:id":"2ae068dc-fa88-48d7-add5-4826b8165a3d"
     },
     "wof:country":"TR",
     "wof:geomhash":"5ef402cf7ab5a9dd670ee04f56c04307",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225982981,
-    "wof:lastmodified":1566587901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukaribeycayiri",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

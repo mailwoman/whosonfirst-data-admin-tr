@@ -26,6 +26,12 @@
     "lbl:bbox":"36.21814,40.02659,36.25814,40.06659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542065693629: \"662fa749-cce3-413f-8dca-e1e071481c49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":747974
+        "gn:id":747974,
+        "ovtr:id":"662fa749-cce3-413f-8dca-e1e071481c49"
     },
     "wof:country":"TR",
     "wof:geomhash":"7c47223c5af9376fa793e4c47b9109a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276683519,
-    "wof:lastmodified":1566583938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doglacik",
     "wof:parent_id":890464169,
     "wof:placetype":"locality",

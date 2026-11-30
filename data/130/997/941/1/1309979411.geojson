@@ -26,6 +26,12 @@
     "lbl:bbox":"31.09889,40.49661,31.13889,40.53661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165421413199: \"b876f464-afdd-435b-a436-0783c58c417f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":744112
+        "gn:id":744112,
+        "ovtr:id":"b876f464-afdd-435b-a436-0783c58c417f"
     },
     "wof:country":"TR",
     "wof:geomhash":"320621e03a430667671620ba5cb218be",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309979411,
-    "wof:lastmodified":1566586027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karapinarkavagi",
     "wof:parent_id":890463475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.47336,41.27346,42.51336,41.31346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596713823581: \"04b913b0-3551-47cb-9a65-2df7bc45a789\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737282
+        "gn:id":737282,
+        "ovtr:id":"04b913b0-3551-47cb-9a65-2df7bc45a789"
     },
     "wof:country":"TR",
     "wof:geomhash":"8fd62e302b28daa78ce43e40e55f29d1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344241537,
-    "wof:lastmodified":1566582323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukarikoyunlu",
     "wof:parent_id":1108709193,
     "wof:placetype":"locality",

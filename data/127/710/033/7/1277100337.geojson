@@ -26,6 +26,12 @@
     "lbl:bbox":"40.37532,41.00105,40.41532,41.04105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377510159647: \"70da5542-9997-412f-9b97-054576c086a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -33,7 +39,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740240
+        "gn:id":740240,
+        "ovtr:id":"70da5542-9997-412f-9b97-054576c086a3"
     },
     "wof:country":"TR",
     "wof:geomhash":"b0682fd1a8b24aa7ad99338ba2f2accf",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1277100337,
-    "wof:lastmodified":1566584267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandiktas",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.85984,40.42804,32.89984,40.46804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418233332032: \"37424031-480b-4499-b4c4-4b528f0e113e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7924326
+        "gn:id":7924326,
+        "ovtr:id":"37424031-480b-4499-b4c4-4b528f0e113e"
     },
     "wof:country":"TR",
     "wof:geomhash":"fb459d3bc8c425681dfb339e8192b724",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210032969,
-    "wof:lastmodified":1566584881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yildirmevci",
     "wof:parent_id":890464379,
     "wof:placetype":"locality",

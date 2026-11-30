@@ -26,6 +26,12 @@
     "lbl:bbox":"34.69841,39.7218,34.73841,39.7618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279166325333: \"0f867888-0040-47fa-a0c9-3ff11ac1dd89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":321945
+        "gn:id":321945,
+        "ovtr:id":"0f867888-0040-47fa-a0c9-3ff11ac1dd89"
     },
     "wof:country":"TR",
     "wof:geomhash":"8ac4d947b0d6a6f258e966bf21aacf01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293414455,
-    "wof:lastmodified":1566583228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basibuyuklu",
     "wof:parent_id":890461841,
     "wof:placetype":"locality",

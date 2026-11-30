@@ -26,6 +26,12 @@
     "lbl:bbox":"43.58356,40.09922,43.62356,40.13922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698923350665: \"612ed531-48d6-4256-8762-59da7273ce87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10007042
+        "gn:id":10007042,
+        "ovtr:id":"612ed531-48d6-4256-8762-59da7273ce87"
     },
     "wof:country":"TR",
     "wof:geomhash":"b58b1e106c2d80479bb2cbd477eb794c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193210387,
-    "wof:lastmodified":1566585064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asagi Ciyrikli",
     "wof:parent_id":890463299,
     "wof:placetype":"locality",

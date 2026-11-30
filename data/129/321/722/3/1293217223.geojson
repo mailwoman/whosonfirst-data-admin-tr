@@ -26,6 +26,12 @@
     "lbl:bbox":"34.74996,38.98028,34.78996,39.02028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911827181589: \"3f55b03a-21a6-4f73-ba25-184894b829cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":307374
+        "gn:id":307374,
+        "ovtr:id":"3f55b03a-21a6-4f73-ba25-184894b829cb"
     },
     "wof:country":"TR",
     "wof:geomhash":"1ab26198eefabf50b3f39c4cd720727f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293217223,
-    "wof:lastmodified":1566583647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizilagil",
     "wof:parent_id":890460573,
     "wof:placetype":"locality",

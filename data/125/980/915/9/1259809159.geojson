@@ -26,6 +26,12 @@
     "lbl:bbox":"32.16389,39.51667,32.20389,39.55667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556571904618: \"70187d1c-28b4-4450-ac46-aa622eb5bca7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":315205
+        "gn:id":315205,
+        "ovtr:id":"70187d1c-28b4-4450-ac46-aa622eb5bca7"
     },
     "wof:country":"TR",
     "wof:geomhash":"e7e5507c72ca5350916c3290c9db96f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259809159,
-    "wof:lastmodified":1566587515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eskipolatli",
     "wof:parent_id":1108709821,
     "wof:placetype":"locality",

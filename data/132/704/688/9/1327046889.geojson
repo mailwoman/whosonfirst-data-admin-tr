@@ -26,6 +26,12 @@
     "lbl:bbox":"29.96099,40.8782,30.00099,40.9182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819656895178: \"11fd53ac-63a9-4180-8e44-79ea9f0a8e2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741035
+        "gn:id":741035,
+        "ovtr:id":"11fd53ac-63a9-4180-8e44-79ea9f0a8e2f"
     },
     "wof:country":"TR",
     "wof:geomhash":"061c9605e85a467219eea45c44269a56",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327046889,
-    "wof:lastmodified":1566581919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakaniye",
     "wof:parent_id":1108709225,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.60362,39.39266,37.64362,39.43266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146758427348: \"3425b118-22a4-465b-b93d-13d69a3599ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320002
+        "gn:id":320002,
+        "ovtr:id":"3425b118-22a4-465b-b93d-13d69a3599ad"
     },
     "wof:country":"TR",
     "wof:geomhash":"de2efdf15bcaa158e6e701e3d7a4c7fe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242996941,
-    "wof:lastmodified":1566587086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caglicaveran",
     "wof:parent_id":890460067,
     "wof:placetype":"locality",

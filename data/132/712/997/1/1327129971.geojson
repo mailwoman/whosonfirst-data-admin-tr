@@ -26,6 +26,12 @@
     "lbl:bbox":"31.04958,37.04114,31.08958,37.08114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966227803090: \"db4731c4-d9e3-4d28-bb4b-c5cc73151acf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8073392
+        "gn:id":8073392,
+        "ovtr:id":"db4731c4-d9e3-4d28-bb4b-c5cc73151acf"
     },
     "wof:country":"TR",
     "wof:geomhash":"50642aeb8e1bb0620505600bc3511e8a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327129971,
-    "wof:lastmodified":1566581824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokcepinar",
     "wof:parent_id":890463871,
     "wof:placetype":"locality",

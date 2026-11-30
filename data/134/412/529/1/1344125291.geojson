@@ -26,6 +26,12 @@
     "lbl:bbox":"39.10295,38.64631,39.14295,38.68631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526272585508: \"612f3c89-ea1c-42ae-b352-70da70edb912\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":301775
+        "gn:id":301775,
+        "ovtr:id":"612f3c89-ea1c-42ae-b352-70da70edb912"
     },
     "wof:country":"TR",
     "wof:geomhash":"56f5c09c72a9efa2559509cc2c637b02",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344125291,
-    "wof:lastmodified":1566582319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saricabuk",
     "wof:parent_id":890462513,
     "wof:placetype":"locality",

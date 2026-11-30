@@ -26,6 +26,12 @@
     "lbl:bbox":"34.20222,39.57943,34.24222,39.61943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663581328428: \"f18b6da9-f603-4e6f-8e60-6e0fc23ee8c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7756308
+        "gn:id":7756308,
+        "ovtr:id":"f18b6da9-f603-4e6f-8e60-6e0fc23ee8c7"
     },
     "wof:country":"TR",
     "wof:geomhash":"1a4be853698a143de0ce3edc391d62ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326472797,
-    "wof:lastmodified":1566581957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halacli",
     "wof:parent_id":1108710071,
     "wof:placetype":"locality",

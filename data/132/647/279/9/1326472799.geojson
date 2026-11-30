@@ -26,6 +26,12 @@
     "lbl:bbox":"33.8376,39.47522,33.8776,39.51522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901750472123: \"57012bf6-7841-4643-8525-691b32c4c879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":319811
+        "gn:id":319811,
+        "ovtr:id":"57012bf6-7841-4643-8525-691b32c4c879"
     },
     "wof:country":"TR",
     "wof:geomhash":"b0f9761fa95958b572a4cb6d79cdc627",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326472799,
-    "wof:lastmodified":1566581957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caliburnu",
     "wof:parent_id":890460539,
     "wof:placetype":"locality",

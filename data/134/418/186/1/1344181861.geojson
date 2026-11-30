@@ -26,6 +26,12 @@
     "lbl:bbox":"32.98256,40.08184,33.02256,40.12184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000308478834: \"1f4bee99-8702-463b-82d1-4a94c675676c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":751138
+        "gn:id":751138,
+        "ovtr:id":"1f4bee99-8702-463b-82d1-4a94c675676c"
     },
     "wof:country":"TR",
     "wof:geomhash":"bf6140bf7f60003c12ab9f4d330273b9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344181861,
-    "wof:lastmodified":1566582726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balikhisar",
     "wof:parent_id":1108709265,
     "wof:placetype":"locality",

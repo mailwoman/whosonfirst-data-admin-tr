@@ -26,6 +26,12 @@
     "lbl:bbox":"27.22574,41.37278,27.26574,41.41278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802370945761: \"d40a5b74-39f5-48ca-b37e-2c860ef352c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":740122
+        "gn:id":740122,
+        "ovtr:id":"d40a5b74-39f5-48ca-b37e-2c860ef352c0"
     },
     "wof:country":"TR",
     "wof:geomhash":"567929c66198a73a5ed8a72528fec14e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293512567,
-    "wof:lastmodified":1566583462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saricali",
     "wof:parent_id":890463081,
     "wof:placetype":"locality",

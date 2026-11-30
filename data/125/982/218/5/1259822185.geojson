@@ -26,6 +26,12 @@
     "lbl:bbox":"33.45232,41.92507,33.49232,41.96507",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065751593969: \"74d96f3d-0963-492d-8a74-725f129ecf75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8025421
+        "gn:id":8025421,
+        "ovtr:id":"74d96f3d-0963-492d-8a74-725f129ecf75"
     },
     "wof:country":"TR",
     "wof:geomhash":"0218a867c3001efb3e369ec15061e5c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259822185,
-    "wof:lastmodified":1566587379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yassakisla",
     "wof:parent_id":890463191,
     "wof:placetype":"locality",

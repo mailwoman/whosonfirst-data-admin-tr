@@ -26,6 +26,12 @@
     "lbl:bbox":"34.65038,41.54588,34.69038,41.58588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206643051160: \"91119e82-3e5d-4675-a60e-3867a4b8a42a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":746149
+        "gn:id":746149,
+        "ovtr:id":"91119e82-3e5d-4675-a60e-3867a4b8a42a"
     },
     "wof:country":"TR",
     "wof:geomhash":"2e900e64510c8dfdb4d4661ffa57a4dd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326953905,
-    "wof:lastmodified":1566581723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haciahmetli",
     "wof:parent_id":1108709393,
     "wof:placetype":"locality",

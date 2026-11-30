@@ -26,6 +26,12 @@
     "lbl:bbox":"30.52396,41.09505,30.56396,41.13505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253847662123: \"36951f15-249a-48eb-9597-4abfb308c7f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":752892
+        "gn:id":752892,
+        "ovtr:id":"36951f15-249a-48eb-9597-4abfb308c7f4"
     },
     "wof:country":"TR",
     "wof:geomhash":"85dc70670c4e608b6293bc7f8013ac61",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326954053,
-    "wof:lastmodified":1566581732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karamuezzinlar",
     "wof:parent_id":890464253,
     "wof:placetype":"locality",

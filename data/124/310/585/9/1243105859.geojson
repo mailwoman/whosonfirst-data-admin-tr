@@ -26,6 +26,12 @@
     "lbl:bbox":"36.35067,38.7141,36.39067,38.7541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497564461180: \"adf550bc-fd6a-4b60-9a9d-04d6479d93ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320135
+        "gn:id":320135,
+        "ovtr:id":"adf550bc-fd6a-4b60-9a9d-04d6479d93ba"
     },
     "wof:country":"TR",
     "wof:geomhash":"2365e98e51994b45ccc10c526d675151",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243105859,
-    "wof:lastmodified":1566587165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukpotuklu",
     "wof:parent_id":890460627,
     "wof:placetype":"locality",

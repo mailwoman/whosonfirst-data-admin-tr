@@ -26,6 +26,12 @@
     "lbl:bbox":"35.08077,41.74519,35.12077,41.78519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207057477414: \"ab02fe47-adcc-4963-9a0c-40bea279c4d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":739983
+        "gn:id":739983,
+        "ovtr:id":"ab02fe47-adcc-4963-9a0c-40bea279c4d1"
     },
     "wof:country":"TR",
     "wof:geomhash":"732c8d1b53554fefadbf54f630bdfc1b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343475491,
-    "wof:lastmodified":1566582494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarnic",
     "wof:parent_id":1108709517,
     "wof:placetype":"locality",

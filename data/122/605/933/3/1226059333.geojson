@@ -26,6 +26,12 @@
     "lbl:bbox":"35.95428,37.4025,35.99428,37.4425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432703972944: \"92d35bc4-070c-4e10-a0ab-61aa596bdf41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":305968
+        "gn:id":305968,
+        "ovtr:id":"92d35bc4-070c-4e10-a0ab-61aa596bdf41"
     },
     "wof:country":"TR",
     "wof:geomhash":"cbb44fa8c28796275be4abc7788d2934",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226059333,
-    "wof:lastmodified":1566587694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukcinar",
     "wof:parent_id":1108709905,
     "wof:placetype":"locality",

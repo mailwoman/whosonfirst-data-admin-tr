@@ -26,6 +26,12 @@
     "lbl:bbox":"32.55328,37.68474,32.59328,37.72474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492983455294: \"0b51099a-3e0d-4392-a941-e64f2f378ff0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308905
+        "gn:id":308905,
+        "ovtr:id":"0b51099a-3e0d-4392-a941-e64f2f378ff0"
     },
     "wof:country":"TR",
     "wof:geomhash":"975c127addb9b7270b6ad68428e82556",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209439607,
-    "wof:lastmodified":1566584802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasinhani",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

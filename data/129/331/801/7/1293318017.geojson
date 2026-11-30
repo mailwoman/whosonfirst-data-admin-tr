@@ -26,6 +26,12 @@
     "lbl:bbox":"32.23668,38.1303,32.27668,38.1703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094464941702: \"27e2e892-6e48-43c6-b278-2fd6606d5142\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":308002
+        "gn:id":308002,
+        "ovtr:id":"27e2e892-6e48-43c6-b278-2fd6606d5142"
     },
     "wof:country":"TR",
     "wof:geomhash":"3e6651f8c372561aae9d7018b23539fa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293318017,
-    "wof:lastmodified":1566583029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beykayagi",
     "wof:parent_id":890464137,
     "wof:placetype":"locality",

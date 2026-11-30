@@ -26,6 +26,12 @@
     "lbl:bbox":"36.19055,39.59685,36.23055,39.63685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536724491872: \"b5ee701d-6228-40bf-a9da-ae907888ce8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":297914
+        "gn:id":297914,
+        "ovtr:id":"b5ee701d-6228-40bf-a9da-ae907888ce8e"
     },
     "wof:country":"TR",
     "wof:geomhash":"d10a0f022571e9704537997090f4c604",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209237377,
-    "wof:lastmodified":1566584469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yahyali",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

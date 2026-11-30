@@ -26,6 +26,12 @@
     "lbl:bbox":"31.19861,40.81711,31.23861,40.85711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752907956283: \"ef5ae92d-1581-447a-bb48-37980006accc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8142926
+        "gn:id":8142926,
+        "ovtr:id":"ef5ae92d-1581-447a-bb48-37980006accc"
     },
     "wof:country":"TR",
     "wof:geomhash":"09c3d15b998c8ffa7d3b6b7a77541e98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310430845,
-    "wof:lastmodified":1566585641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gundolamasi",
     "wof:parent_id":1108709733,
     "wof:placetype":"locality",

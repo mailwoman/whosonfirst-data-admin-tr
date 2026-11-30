@@ -26,6 +26,12 @@
     "lbl:bbox":"36.68431,38.50512,36.72431,38.54512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260493467454: \"06a7905f-da18-4201-a43f-3e8ba1414c7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":320144
+        "gn:id":320144,
+        "ovtr:id":"06a7905f-da18-4201-a43f-3e8ba1414c7b"
     },
     "wof:country":"TR",
     "wof:geomhash":"e546d3745cfe9446e4ac175862b0b54c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343512627,
-    "wof:lastmodified":1566582605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukortulu",
     "wof:parent_id":1108709853,
     "wof:placetype":"locality",

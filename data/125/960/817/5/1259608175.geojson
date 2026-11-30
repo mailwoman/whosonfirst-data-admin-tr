@@ -26,6 +26,12 @@
     "lbl:bbox":"34.27561,41.7938,34.31561,41.8338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392791296518: \"47bbc2ee-6077-4890-958c-42e6f177dbad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749661
+        "gn:id":749661,
+        "ovtr:id":"47bbc2ee-6077-4890-958c-42e6f177dbad"
     },
     "wof:country":"TR",
     "wof:geomhash":"5cf60c507eb651d3c92c0de7a13a1543",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259608175,
-    "wof:lastmodified":1566587464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catakguney",
     "wof:parent_id":1108709945,
     "wof:placetype":"locality",

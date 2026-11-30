@@ -27,6 +27,12 @@
     "lbl:bbox":"27.00806,41.255,27.04806,41.295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030759566981: \"eae48f20-6909-4e35-a67d-ea678e86f3de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749272
+        "gn:id":749272,
+        "ovtr:id":"eae48f20-6909-4e35-a67d-ea678e86f3de"
     },
     "wof:country":"TR",
     "wof:geomhash":"69f876de5bc06dd6fb225a054cc7fef6",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209639921,
-    "wof:lastmodified":1566584362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerkezmusellim",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

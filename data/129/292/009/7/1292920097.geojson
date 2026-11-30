@@ -26,6 +26,12 @@
     "lbl:bbox":"33.82897,38.64526,33.86897,38.68526",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481477151300: \"de0e6499-1aeb-48e3-ac19-fa2c5fd8fa9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":320224,
+        "ovtr:id":"de0e6499-1aeb-48e3-ac19-fa2c5fd8fa9a",
         "wk:page":"B%C3%BCy%C3%BCkg%C3%BCve%2C_Aksaray"
     },
     "wof:country":"TR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292920097,
-    "wof:lastmodified":1566583167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buyukguve",
     "wof:parent_id":890461771,
     "wof:placetype":"locality",

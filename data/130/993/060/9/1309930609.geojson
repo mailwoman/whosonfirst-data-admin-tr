@@ -26,6 +26,12 @@
     "lbl:bbox":"30.97125,40.91106,31.01125,40.95106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271550505272: \"27eb5222-8a78-40a5-a3e6-f22f3ca5f6c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741517
+        "gn:id":741517,
+        "ovtr:id":"27eb5222-8a78-40a5-a3e6-f22f3ca5f6c8"
     },
     "wof:country":"TR",
     "wof:geomhash":"a2c72b70915a77ea715f4103536ca3d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309930609,
-    "wof:lastmodified":1566586136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Misirlik",
     "wof:parent_id":890464119,
     "wof:placetype":"locality",

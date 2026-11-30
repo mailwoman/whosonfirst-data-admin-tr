@@ -26,6 +26,12 @@
     "lbl:bbox":"33.69736,41.00194,33.73736,41.04194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765973707915: \"4170169b-b4f0-4f7d-bca5-bc08658c3cf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,7 +75,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":737726
+        "gn:id":737726,
+        "ovtr:id":"4170169b-b4f0-4f7d-bca5-bc08658c3cf7"
     },
     "wof:country":"TR",
     "wof:geomhash":"e7d61053ecd5e84f7d247c9729f4dcdf",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1242996799,
-    "wof:lastmodified":1566587094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenice",
     "wof:parent_id":890461135,
     "wof:placetype":"locality",

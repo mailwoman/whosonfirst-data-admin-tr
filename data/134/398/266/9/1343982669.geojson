@@ -26,6 +26,12 @@
     "lbl:bbox":"33.96901,40.03685,34.00901,40.07685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155778292277: \"da20d3c0-58bd-46f7-9ea2-bca847483209\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":742411
+        "gn:id":742411,
+        "ovtr:id":"da20d3c0-58bd-46f7-9ea2-bca847483209"
     },
     "wof:country":"TR",
     "wof:geomhash":"06304475aadb0897e73577846f7bf0a1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343982669,
-    "wof:lastmodified":1566582223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucukafsar",
     "wof:parent_id":1108709427,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53641,40.92765,36.57641,40.96765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540615076585: \"f3be770d-df7a-479b-854a-56d818dc18d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7700577
+        "gn:id":7700577,
+        "ovtr:id":"f3be770d-df7a-479b-854a-56d818dc18d8"
     },
     "wof:country":"TR",
     "wof:geomhash":"ca0d281ce29cf0fb2b301d1306efd153",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226467193,
-    "wof:lastmodified":1566587986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karsidongel",
     "wof:parent_id":1108709319,
     "wof:placetype":"locality",

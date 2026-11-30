@@ -26,6 +26,12 @@
     "lbl:bbox":"30.72472,38.75167,30.76472,38.79167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577125524114: \"0c277342-c360-44c5-bb55-6bf9ff275271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":314804
+        "gn:id":314804,
+        "ovtr:id":"0c277342-c360-44c5-bb55-6bf9ff275271"
     },
     "wof:country":"TR",
     "wof:geomhash":"5575256fbfc4f82f0507c4d600b7fc59",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243270351,
-    "wof:lastmodified":1566587116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gebeciler",
     "wof:parent_id":890461281,
     "wof:placetype":"locality",

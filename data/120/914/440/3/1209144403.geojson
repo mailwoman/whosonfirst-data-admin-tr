@@ -26,6 +26,12 @@
     "lbl:bbox":"33.87834,41.22413,33.91834,41.26413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508846146407: \"2ae87765-6490-4cb9-9fbc-b0782bbf6973\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":743094
+        "gn:id":743094,
+        "ovtr:id":"2ae87765-6490-4cb9-9fbc-b0782bbf6973"
     },
     "wof:country":"TR",
     "wof:geomhash":"e3631078cfa0f836f5d8155c8ccdbb5c",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209144403,
-    "wof:lastmodified":1566584544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiyik",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

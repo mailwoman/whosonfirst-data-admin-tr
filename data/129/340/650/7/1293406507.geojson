@@ -26,6 +26,12 @@
     "lbl:bbox":"33.67534,39.71401,33.71534,39.75401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331598198254: \"7a90b266-a253-48b4-8229-7c854353ba00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":317739
+        "gn:id":317739,
+        "ovtr:id":"7a90b266-a253-48b4-8229-7c854353ba00"
     },
     "wof:country":"TR",
     "wof:geomhash":"f06485f1298ddc038df95280b90c8544",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293406507,
-    "wof:lastmodified":1566583341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dagsolaklisi",
     "wof:parent_id":890464139,
     "wof:placetype":"locality",

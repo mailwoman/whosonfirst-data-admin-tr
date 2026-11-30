@@ -26,6 +26,12 @@
     "lbl:bbox":"28.41663,38.12811,28.45663,38.16811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291888945263: \"b0954fd1-ad82-450e-a248-81076fc3c73f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":299049
+        "gn:id":299049,
+        "ovtr:id":"b0954fd1-ad82-450e-a248-81076fc3c73f"
     },
     "wof:country":"TR",
     "wof:geomhash":"b0eaa83a2a931a813c970a681df1c2c0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209969827,
-    "wof:lastmodified":1566584329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tombullar",
     "wof:parent_id":1108709661,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.46014,40.74312,34.50014,40.78312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149286208476: \"0734bd5b-7bac-4ba5-81a9-3712dbaa0eb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7750650
+        "gn:id":7750650,
+        "ovtr:id":"0734bd5b-7bac-4ba5-81a9-3712dbaa0eb4"
     },
     "wof:country":"TR",
     "wof:geomhash":"7682ae7bf7b3431a24cfb2b0f64a650e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209289089,
-    "wof:lastmodified":1566584766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Derekargin",
     "wof:parent_id":85632393,
     "wof:placetype":"locality",

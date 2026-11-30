@@ -26,6 +26,12 @@
     "lbl:bbox":"30.7079,40.21929,30.7479,40.25929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525093599932: \"94eb8e9a-2328-46f0-ab59-d17decc0ba78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741951
+        "gn:id":741951,
+        "ovtr:id":"94eb8e9a-2328-46f0-ab59-d17decc0ba78"
     },
     "wof:country":"TR",
     "wof:geomhash":"ebfb6673f259f7ab4a5bd9c8f5f1b571",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310584291,
-    "wof:lastmodified":1566585801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuyupinar",
     "wof:parent_id":890461159,
     "wof:placetype":"locality",

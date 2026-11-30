@@ -26,6 +26,12 @@
     "lbl:bbox":"42.22698,40.86018,42.26698,40.90018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784575100295: \"ba4a8df9-a24e-46ee-a979-eb162f531ce2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":741679
+        "gn:id":741679,
+        "ovtr:id":"ba4a8df9-a24e-46ee-a979-eb162f531ce2"
     },
     "wof:country":"TR",
     "wof:geomhash":"8bf48b66f084fa27855c71a1459c1492",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292968045,
-    "wof:lastmodified":1566583546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altinkaya",
     "wof:parent_id":1108709777,
     "wof:placetype":"locality",

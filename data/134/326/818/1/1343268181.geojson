@@ -26,6 +26,12 @@
     "lbl:bbox":"31.07457,38.80248,31.11457,38.84248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299185804965: \"2fe92a03-df61-4bf9-8257-7126f0488a91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8231770
+        "gn:id":8231770,
+        "ovtr:id":"2fe92a03-df61-4bf9-8257-7126f0488a91"
     },
     "wof:country":"TR",
     "wof:geomhash":"be8ff056a8b464f48899e30b4b1c34ca",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343268181,
-    "wof:lastmodified":1566582853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taslidere",
     "wof:parent_id":890461843,
     "wof:placetype":"locality",

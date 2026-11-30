@@ -26,6 +26,12 @@
     "lbl:bbox":"32.31488,41.24965,32.35488,41.28965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156968300362: \"cb521764-4f70-4f9b-9760-270bb0c60e24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":749620
+        "gn:id":749620,
+        "ovtr:id":"cb521764-4f70-4f9b-9760-270bb0c60e24"
     },
     "wof:country":"TR",
     "wof:geomhash":"d5b5b79d7ecb7caaab5ecc82612a78aa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243197925,
-    "wof:lastmodified":1566587181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cakillar",
     "wof:parent_id":1108709987,
     "wof:placetype":"locality",

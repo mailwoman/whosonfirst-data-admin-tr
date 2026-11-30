@@ -26,6 +26,12 @@
     "lbl:bbox":"33.25467,40.26051,33.29467,40.30051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187171991644: \"0c820f17-2bc6-4e15-91df-7fd82201955b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":738966
+        "gn:id":738966,
+        "ovtr:id":"0c820f17-2bc6-4e15-91df-7fd82201955b"
     },
     "wof:country":"TR",
     "wof:geomhash":"4f5c76dffae4a0127e4ddf45d53b2e40",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326554863,
-    "wof:lastmodified":1566582008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tavsancik",
     "wof:parent_id":1108709611,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.32871,37.06665,39.36871,37.10665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984762431924: \"90f1b77b-cc2d-4e81-9e5b-6e73daef4094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7544085
+        "gn:id":7544085,
+        "ovtr:id":"90f1b77b-cc2d-4e81-9e5b-6e73daef4094"
     },
     "wof:country":"TR",
     "wof:geomhash":"e116f8042950ef374eaf8185147e56ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276565173,
-    "wof:lastmodified":1566583845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kucuksenemagara",
     "wof:parent_id":890461365,
     "wof:placetype":"locality",

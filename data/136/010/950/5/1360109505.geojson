@@ -26,6 +26,12 @@
     "lbl:bbox":"29.14031,39.18911,29.18031,39.22911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492638029204: \"7872cddc-39f2-4a39-b010-294e9c72ef98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":323698
+        "gn:id":323698,
+        "ovtr:id":"7872cddc-39f2-4a39-b010-294e9c72ef98"
     },
     "wof:country":"TR",
     "wof:geomhash":"e994d773838c5b74cf65c2c2e3b2df05",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360109505,
-    "wof:lastmodified":1566585958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeni Pinar",
     "wof:parent_id":1108709589,
     "wof:placetype":"locality",

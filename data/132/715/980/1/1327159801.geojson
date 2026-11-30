@@ -26,6 +26,12 @@
     "lbl:bbox":"37.60598,39.40411,37.64598,39.44411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775665966357: \"a8ee7cb2-41b0-4e70-a370-18f70226f679\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":303684
+        "gn:id":303684,
+        "ovtr:id":"a8ee7cb2-41b0-4e70-a370-18f70226f679"
     },
     "wof:country":"TR",
     "wof:geomhash":"371225ab6bb57b8d9ceea0aca15f0cfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327159801,
-    "wof:lastmodified":1566581820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oglakli",
     "wof:parent_id":890462009,
     "wof:placetype":"locality",

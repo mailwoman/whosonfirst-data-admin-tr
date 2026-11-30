@@ -26,6 +26,12 @@
     "lbl:bbox":"35.78709,39.07252,35.82709,39.11252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851711157567: \"b6c13ba0-5d02-41ff-b365-799424554eeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7663583
+        "gn:id":7663583,
+        "ovtr:id":"b6c13ba0-5d02-41ff-b365-799424554eeb"
     },
     "wof:country":"TR",
     "wof:geomhash":"12623477599cc8301c09cba553622180",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343896619,
-    "wof:lastmodified":1566582796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abdaloren",
     "wof:parent_id":890464157,
     "wof:placetype":"locality",
